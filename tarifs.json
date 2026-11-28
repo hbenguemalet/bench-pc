@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:08:58Z",
+ "updated": "2026-11-28T20:59:25Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 35,
-     "nb_stock": 8,
+     "nb_stock": 9,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 AMP Extreme INFINITY, Carte graphique",
       "prix": 2052.0,
