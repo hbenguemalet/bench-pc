@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:58:01Z",
+ "updated": "2026-11-28T13:08:58Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -103,11 +103,11 @@
      "lu": true,
      "erreur": null,
      "nb": 15,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 GAMING OC 12G",
-      "prix": 1059.99,
-      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-gaming-oc-12g-151709"
+      "nom": "PNY GeForce RTX 5070 12GB ARGB Overclocked Triple Fan DLSS 4",
+      "prix": 999.99,
+      "url": "https://www.grosbill.com/pny-geforce-rtx-5070-12gb-argb-overclocked-triple-fan-dlss-4-150250"
      },
      "moins_cher_hors_stock": null
     }
@@ -336,11 +336,11 @@
      "lu": true,
      "erreur": null,
      "nb": 35,
-     "nb_stock": 10,
+     "nb_stock": 8,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
-      "prix": 1939.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363"
+      "nom": "ZOTAC GeForce RTX 5080 AMP Extreme INFINITY, Carte graphique",
+      "prix": 2052.0,
+      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-AMP-Extreme-INFINITY-Carte-graphique/html/product/100107996"
      },
      "moins_cher_hors_stock": null
     },
@@ -374,7 +374,7 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 16,
+     "nb": 15,
      "nb_stock": 0,
      "meilleur": null,
      "moins_cher_hors_stock": {
