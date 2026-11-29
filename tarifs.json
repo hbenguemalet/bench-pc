@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:11:14Z",
+ "updated": "2026-11-29T10:32:54Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 14,
+     "nb": 13,
      "nb_stock": 9,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 26,
-     "nb_stock": 16,
+     "nb_stock": 15,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 933.0,
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 35,
-     "nb_stock": 8,
+     "nb_stock": 9,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 AMP Extreme INFINITY, Carte graphique",
       "prix": 2052.0,
