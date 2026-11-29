@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:32:54Z",
+ "updated": "2026-11-29T19:21:36Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -336,11 +336,11 @@
      "lu": true,
      "erreur": null,
      "nb": 35,
-     "nb_stock": 9,
+     "nb_stock": 7,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5080 AMP Extreme INFINITY, Carte graphique",
-      "prix": 2052.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-AMP-Extreme-INFINITY-Carte-graphique/html/product/100107996"
+      "nom": "INNO3D GeForce RTX 5080 X3 OC, Carte graphique",
+      "prix": 2125.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5080-X3-OC-Carte-graphique/html/product/100109393"
      },
      "moins_cher_hors_stock": null
     },
