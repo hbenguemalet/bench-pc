@@ -11,19 +11,20 @@ var TABS=[["config","Ma config"],["objectif","Objectif"],["compo","Pièces"],["b
 function save(k,v){S[k]=v;ls.set(k,v)}
 var TIER=["RTX 5070 Ti","RTX 5080","RTX 5090"];
 function slug(n){return n.toLowerCase().replace(/[^a-z0-9]+/g,"-")}
+function tbest(n){var e=T.cartes&&T.cartes[n],b=null;if(!e)return null;e.offres.forEach(function(o){if(o.meilleur&&(!b||o.meilleur.prix<b.prix))b={prix:o.meilleur.prix,site:o.site,url:o.meilleur.url}});return b}
 function manual(n){return +ls.get("gpuprice:"+n,0)||0}
 function G(n){return C.cartes.filter(function(c){return c.n===n})[0]}
 function item(p,k){for(var i=0;i<p.items.length;i++){var id=p.items[i].id;if(id.slice(-k.length-1)==="-"+k)return p.items[i]}return null}
 /* l'ensemble d'achat dépend de la carte choisie : paliers du document pour 5070 Ti/5080/5090, sinon même base avec l'alim conseillée */
 function pal(){var n=S.card,ti=TIER.indexOf(n);if(ti>=0)return D.paliers[ti];
-  var g=G(n)||G(TIER[0]),mp=manual(g.n),psuP=D.paliers[g.psu<=750?0:g.psu<=850?1:2];
+  var g=G(n)||G(TIER[0]),mp=manual(g.n),tb=tbest(g.n),pr0=mp||(tb?tb.prix:0),psuP=D.paliers[g.psu<=750?0:g.psu<=850?1:2];
   return {id:0,nom:g.n,sous:g.vram+" Go "+g.type,cible:"à calculer",accent:"#8fd3ff",custom:true,alt:null,
     items:D.paliers[0].items.map(function(it){
-      if(it.k==="Carte graphique")return {id:"x-"+slug(g.n)+"-gpu",k:"Carte graphique",n:g.n,lo:mp,hi:mp,s:mp?"prix saisi par toi":"prix à relever",u:null,inconnu:!mp};
+      if(it.k==="Carte graphique")return {id:"x-"+slug(g.n)+"-gpu",k:"Carte graphique",n:g.n,lo:pr0,hi:pr0,s:mp?"prix saisi par toi":tb?"meilleur prix en stock : "+tb.site+" (relevé)":T.updated?"aucune offre neuve en stock chez Alternate, LDLC, Materiel.net, Grosbill":"prix à relever",u:mp?null:(tb?tb.url:null),inconnu:!pr0};
       if(it.k==="Alimentation")return psuP.items[1];
       return it})}}
 /* prix : valeur relevée si dispo, sinon valeur du document */
-function pr(it){if(it.inconnu)return{lo:0,hi:0,live:false,unknown:true};var r=P.items[it.id];
+function pr(it){if(it.inconnu)return{lo:0,hi:0,live:false,unknown:true};var r=it.w?null:P.items[it.id];
   if(it.lo!==it.hi&&!(r&&r.source==="site"))return{lo:it.lo,hi:it.hi,live:false};
   if(r&&r.source==="site")return{lo:r.price,hi:r.price,live:true,stock:r.stock,checked:r.checked};
   return{lo:it.lo,hi:it.hi,live:false}}
@@ -35,7 +36,7 @@ function fmtDate(iso){return new Date(iso).toLocaleString("fr-FR",{day:"2-digit"
 function seg(arr,cur,key,cls){return '<div class="seg '+(cls||"")+'">'+arr.map(function(a){return '<button data-k="'+key+'" data-v="'+a[0]+'" class="'+(String(a[0])===String(cur)?"on":"")+'">'+a[1]+'</button>'}).join("")+'</div>'}
 function bars(){requestAnimationFrame(function(){requestAnimationFrame(function(){document.querySelectorAll(".view.on .fill").forEach(function(f){f.style.width=f.dataset.w+"%"})})})}
 function palSeg(){return seg(C.cartes.filter(function(c){return !c.actuel}).map(function(c){return [c.n,c.n]}),S.card,"card")}
-function gpuInput(p){return p.custom?'<div class="row2"><span>Prix de la '+p.nom+' (€), à saisir</span><input id="gpuprice" type="number" inputmode="numeric" min="0" placeholder="0" value="'+(manual(p.nom)||"")+'" style="width:100px;background:#101217;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--fg);font-size:16px"></div>':""}
+function gpuInput(p){return p.custom?'<div class="row2"><span>Ton prix pour la '+p.nom+' (€), facultatif</span><input id="gpuprice" type="number" inputmode="numeric" min="0" placeholder="0" value="'+(manual(p.nom)||"")+'" style="width:100px;background:#101217;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--fg);font-size:16px"></div>':""}
 
 /* ===== Ma config ===== */
 function vConfig(){
@@ -46,7 +47,7 @@ function vConfig(){
 /* ===== Objectif ===== */
 function vObjectif(){var p=pal(),t=total(p);var r=S.resale;var net={lo:Math.max(0,t.lo-r),hi:Math.max(0,t.hi-r)};
   return '<h2>Ce que je dois avoir</h2><p class="sub">Choisis une carte : tout le site se cale dessus (alimentation comprise).</p>'+palSeg()+
-  '<div class="card"><div class="mute small">'+(p.custom?(manual(p.nom)?'Total avec la carte à ton prix':'Total hors carte graphique, tant que son prix n\'est pas saisi'):'Budget annoncé '+p.cible)+'</div><div class="big" style="color:'+p.accent+'">'+tl(p,t)+'</div><div class="mute small">total estimé · '+p.sous+'</div>'+gpuInput(p)+
+  '<div class="card"><div class="mute small">'+(p.custom?(p.items.some(function(i){return i.inconnu})?'Total hors carte graphique : aucun prix en stock trouvé, saisis le tien':(manual(p.nom)?'Total avec la carte à ton prix':'Total avec la carte à son meilleur prix en stock')):'Budget annoncé '+p.cible)+'</div><div class="big" style="color:'+p.accent+'">'+tl(p,t)+'</div><div class="mute small">total estimé · '+p.sous+'</div>'+gpuInput(p)+
   '<div class="row2" style="margin-top:14px"><span>Revente de la 1070 et de l\'alim (€)</span><input id="resale" type="number" inputmode="numeric" min="0" placeholder="0" value="'+(r||"")+'" style="width:100px;background:#101217;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--fg);font-size:16px"></div>'+
   (r?'<div class="row2"><span>Total après revente</span><span class="r"><b>'+tl(p,net)+'</b></span></div>':'')+'</div>'+
   '<h2 style="margin-top:26px;font-size:20px">À acheter</h2><div class="grid">'+p.items.map(function(it){var x=pr(it);
@@ -58,7 +59,7 @@ function vCompo(){var p=pal(),it=item(p,S.comp),m=C.ma.filter(function(c){return
   var h='<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre ce que je dois avoir.</p>'+palSeg()+seg(COMPS,S.comp,"comp");
   h+='<div class="vs"><div class="c"><small>Actuel</small><b>'+(S.comp==="gpu"?C.ma[1].val:S.comp==="psu"?C.ma[2].val:m.val)+'</b><span class="mute small">'+(S.comp==="gpu"?C.ma[1].detail:S.comp==="psu"?C.ma[2].detail:m.detail)+'</span></div><div class="c t"><small>Cible</small><b>'+it.n+'</b><span class="mute small">'+it.s+'</span></div></div>';
   h+='<div class="card" style="margin-top:12px"><div class="price-line" style="margin-top:0"><span class="big">'+(it.inconnu?'À relever':it.lo===it.hi?eur(x.lo):"env. "+eur(it.lo)+" à "+eur(it.hi))+'</span><span class="pill '+(x.live?"good":"mid")+'">'+(x.live?"Relevé "+ago(x.checked):"Prix du document")+'</span></div>'+
-  (S.comp==='gpu'?gpuInput(p):'')+(it.w?'<div class="note">⚠ '+it.w+'</div>':'')+(it.u?'<a class="btn" href="'+it.u+'" target="_blank" rel="noopener">Voir l\'offre →</a>':'<p class="mute small" style="margin-top:12px">'+(S.comp==='gpu'?'Aucun lien : prix et stock à relever chez Alternate, LDLC ou Topachat.':'Pas encore choisi : à chercher.')+'</p>')+'</div>';
+  (S.comp==='gpu'?gpuInput(p):'')+(it.w?'<div class="note">⚠ '+it.w+'</div>':'')+(it.u?'<a class="btn" href="'+it.u+'" target="_blank" rel="noopener">Voir l\'offre →</a>':'<p class="mute small" style="margin-top:12px">'+(S.comp==='gpu'?'Aucune offre neuve en stock trouvée chez Alternate, LDLC, Materiel.net et Grosbill : saisis le prix que tu trouves ailleurs.':'Pas encore choisi : à chercher.')+'</p>')+'</div>';
   var al=S.comp==="gpu"&&p.alt;if(al)h+='<div class="card" style="margin-top:12px"><div class="mute small">Alternative</div><b>'+al.n+'</b> · '+eur(prAlt(al))+'<p class="mute small" style="margin:4px 0">'+al.s+'. '+al.note+'</p><a class="lnk" href="'+al.u+'" target="_blank" rel="noopener">Voir →</a></div>';
   var tips={gpu:"Vérifier la longueur de la carte dans le boîtier. "+G(S.card).vram+" Go de mémoire vidéo ("+G(S.card).type+"), "+G(S.card).w+" W.",psu:"Puissance recommandée par le fabricant : "+G(S.card).psu+" W minimum pour cette carte.",case:"Mesurer la hauteur maximale de ventirad et la longueur maximale de carte avant de commander.",cooler:"Le Peerless Assassin mesure 155 mm de haut : à comparer à la limite du boîtier.",fans:"Pack de 5 : prévoir le sens du flux (entrée devant, sortie derrière et dessus).",paste:"Refaire la pâte lors du changement de ventirad."};
   return h+'<div class="note ok">'+tips[S.comp]+'</div>'}
