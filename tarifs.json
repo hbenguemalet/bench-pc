@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:21:36Z",
+ "updated": "2026-11-30T01:58:30Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 13,
+     "nb": 14,
      "nb_stock": 9,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -103,7 +103,7 @@
      "lu": true,
      "erreur": null,
      "nb": 15,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "PNY GeForce RTX 5070 12GB ARGB Overclocked Triple Fan DLSS 4",
       "prix": 999.99,
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 35,
-     "nb_stock": 7,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5080 X3 OC, Carte graphique",
       "prix": 2125.0,
