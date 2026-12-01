@@ -3,7 +3,7 @@ window.BENCH2 = {
   ma: [
     { id: "cpu", nom: "Processeur", val: "Intel Core i5-14600KF", detail: "14 cœurs (6 P + 8 E), puissance max 181 W", statut: "garde", note: "Suffisant pour le 4K : le GPU est le facteur limitant." },
     { id: "gpu", nom: "Carte graphique", val: "GTX 1070 · 8 Go GDDR5", detail: "150 W, architecture Pascal (2016), sans DLSS ni ray tracing matériel", statut: "change", note: "Le maillon faible pour le 4K." },
-    { id: "psu", nom: "Alimentation", val: "Corsair 650 W", detail: "Marge trop juste avec une RTX 5070 Ti ou plus", statut: "change", note: "À remplacer en même temps que la carte." },
+    { id: "psu", nom: "Alimentation", val: "Corsair CX750 · 750 W", detail: "Suffisante pour une RTX 5070 Ti (750 W conseillés) ; trop juste pour une 5080 ou plus", statut: "garde", note: "À remplacer seulement avec une RTX 5080 (850 W) ou une 5090 (1000 W)." },
     { id: "ram", nom: "Mémoire", val: "32 Go DDR5", detail: "Largement suffisant pour le jeu", statut: "garde", note: "Pas de changement." },
     { id: "mb", nom: "Carte mère", val: "Chipset B760", detail: "BIOS à jour (stabilité des 13e/14e générations)", statut: "garde", note: "Rien à faire." },
     { id: "case", nom: "Boîtier", val: "Actuel", detail: "Dimensions à mesurer : longueur de carte, hauteur de ventirad", statut: "change", note: "Remplacé dans le plan." },

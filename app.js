@@ -88,14 +88,14 @@ function vGardes(){var sel=C.gardes.filter(function(g){return g.id===S.garde})[0
   return h}
 
 /* ===== Goulot ===== */
-function vGoulot(){var spec=C.cartes[Math.min(S.gpu,C.cartes.length-1)],g=spec.n,cur=!!spec.actuel,psu=650;
+function vGoulot(){var spec=C.cartes[Math.min(S.gpu,C.cartes.length-1)],g=spec.n,cur=!!spec.actuel,psu=750;
   var load=spec.w+C.cpuW+C.autresW,pct=Math.round(load/psu*100);var pc=pct>85?"bad":pct>75?"mid":"good";
   var res=S.res;var strong=spec.perf!=null&&spec.perf>=114;
   var gpuBound=res==="4k"||(res==="1440p"&&!strong)||(res==="1080p"&&cur);
   var items=[];
   items.push({t:"Carte graphique",c:gpuBound?(cur?"bad":"mid"):"good",d:gpuBound?(cur?"La carte limite presque tout en "+res.toUpperCase()+" : le processeur attend la GTX 1070.":"En "+res.toUpperCase()+", c'est la carte qui fixe les FPS, pas le processeur. C'est le comportement voulu."):"En "+res.toUpperCase()+" avec la "+g+", le processeur peut commencer à limiter. Règle générale, pas une mesure."});
   items.push({t:"Mémoire vidéo ("+spec.vram+" Go)",c:spec.vram<=8?"bad":spec.vram<16?"mid":"good",d:spec.vram<=8?"8 Go est souvent insuffisant en 4K avec textures élevées : risque de saccades.":spec.vram<16?"12 Go : juste pour le 4K, et sous ton minimum de 16 Go.":"Suffisant pour le 4K sur les jeux actuels."});
-  items.push({t:"Alimentation actuelle (650 W)",c:pc,d:"Charge estimée "+load+" W ("+spec.w+" carte + "+C.cpuW+" processeur max + "+C.autresW+" reste) soit "+pct+" % de l'alim. "+(spec.psu>650?"Le fabricant conseille "+spec.psu+" W : à remplacer.":"Marge correcte.")});
+  items.push({t:"Alimentation actuelle (750 W)",c:pc,d:"Charge estimée "+load+" W ("+spec.w+" carte + "+C.cpuW+" processeur max + "+C.autresW+" reste) soit "+pct+" % de l'alim. "+(spec.psu>750?"Le fabricant conseille "+spec.psu+" W : à remplacer.":"Marge correcte.")});
   items.push({t:"Processeur i5-14600KF",c:"good",d:"14 cœurs, largement suffisant pour le 4K. À surveiller seulement en 1080p avec une carte très rapide."});
   items.push({t:"Mémoire DDR5 32 Go",c:"good",d:"Aucun frein pour le jeu. Vérifie que XMP/EXPO est activé."});
   items.push({t:"Carte mère B760",c:"good",d:"Pas un frein de performance. BIOS à jour : la stabilité des 13e/14e générations est couverte."});
