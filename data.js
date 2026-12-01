@@ -16,10 +16,9 @@ window.BENCH = {
     { nom: "RTX 5090", vram: 32, type: "GDDR7", bus: 512, w: 575 }
   ],
   paliers: [
-    { id: 1, nom: "RTX 5070 Ti", sous: "16 Go · le bon rapport", cible: "~1 860 à 1 950 €", accent: "#8fd3ff",
+    { id: 1, nom: "RTX 5070 Ti", sous: "16 Go · le bon rapport", cible: "~1 750 à 1 820 €", accent: "#8fd3ff",
       items: [
         { id: "p1-gpu", k: "Carte graphique", n: "MSI RTX 5070 Ti VENTUS 3X OC (16 Go)", lo: 1553, hi: 1553, s: "en stock, Alternate", u: "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973" },
-        { id: "p1-psu", k: "Alimentation", n: "be quiet! Pure Power 12 750 W, 80+ Gold", lo: 109.95, hi: 109.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
         { id: "p1-case", k: "Boîtier", n: "Fractal Design Meshify 2 Compact", lo: 110, hi: 180, s: "plus de 10 en stock, Galaxus", u: "https://www.galaxus.fr/fr/s1/product/fractal-meshify-2-compact-atx-matx-mini-itx-boitier-pc-14654476" },
         { id: "p1-cooler", k: "Refroidissement CPU", n: "Thermalright Peerless Assassin 120 SE ARGB Blanc", lo: 49.99, hi: 49.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html" },
         { id: "p1-fans", k: "Ventilateurs", n: "Arctic P12, pack de 5", lo: 24.95, hi: 24.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00658862.html" },
