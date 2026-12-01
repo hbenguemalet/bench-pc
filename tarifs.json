@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:22:01Z",
+ "updated": "2026-12-01T21:19:24Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -37,7 +37,7 @@
      "nb_stock": 2,
      "meilleur": {
       "nom": "Gainward GeForce RTX 5060 Ti Ghost OC 16 Go - Occasion",
-      "prix": 899.96,
+      "prix": 917.95,
       "url": "https://www.materiel.net/produit/202601080066.html"
      },
      "moins_cher_hors_stock": null
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 26,
-     "nb_stock": 16,
+     "nb_stock": 15,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 933.0,
@@ -77,7 +77,7 @@
      "lu": true,
      "erreur": null,
      "nb": 14,
-     "nb_stock": 10,
+     "nb_stock": 9,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 EAGLE OC ICE SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 1099.95,
@@ -319,7 +319,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "Asus PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition",
       "prix": 1649.9,
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 34,
-     "nb_stock": 8,
+     "nb_stock": 7,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5080 X3 OC, Carte graphique",
       "prix": 2125.0,
