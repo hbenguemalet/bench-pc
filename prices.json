@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:18:36Z",
+ "updated": "2026-12-02T17:29:57Z",
  "note": "Valeurs initiales du document. Le workflow bench-prix remplace price/stock/checked quand la lecture réussit.",
  "items": {
   "p1-gpu": {
@@ -7,7 +7,7 @@
    "ref": 1553,
    "price": 1553.0,
    "stock": true,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -21,8 +21,8 @@
    "url": "https://www.ldlc.com/fiche/PB00652458.html",
    "ref": 109.95,
    "price": 119.95,
-   "stock": false,
-   "checked": "2026-12-01T21:18:36Z",
+   "stock": true,
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -47,7 +47,7 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -62,7 +62,7 @@
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -86,7 +86,7 @@
    "ref": 1385,
    "price": 1385.0,
    "stock": false,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -101,7 +101,7 @@
    "ref": 1939,
    "price": 2067.0,
    "stock": false,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -119,8 +119,8 @@
    "url": "https://www.ldlc.com/fiche/PB00652458.html",
    "ref": 119.95,
    "price": 119.95,
-   "stock": false,
-   "checked": "2026-12-01T21:18:36Z",
+   "stock": true,
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -145,7 +145,7 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -160,7 +160,7 @@
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -184,7 +184,7 @@
    "ref": 2205,
    "price": 2205.0,
    "stock": true,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -199,7 +199,7 @@
    "ref": 9199.99,
    "price": 9199.99,
    "stock": true,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -213,8 +213,8 @@
    "url": "https://www.ldlc.com/fiche/PB00652458.html",
    "ref": 149.95,
    "price": 119.95,
-   "stock": false,
-   "checked": "2026-12-01T21:18:36Z",
+   "stock": true,
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -239,7 +239,7 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -254,7 +254,7 @@
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-01T21:18:36Z",
+   "checked": "2026-12-02T17:29:57Z",
    "status": "live",
    "source": "site",
    "hist": [
