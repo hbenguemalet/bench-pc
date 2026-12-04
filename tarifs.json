@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:17:57Z",
+ "updated": "2026-12-04T19:46:12Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -8,10 +8,10 @@
      "lu": true,
      "erreur": null,
      "nb": 13,
-     "nb_stock": 9,
+     "nb_stock": 8,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
-      "prix": 887.0,
+      "prix": 891.0,
       "url": "https://www.alternate.fr/ASUS/DUAL-GeForce-RTX-5060-Ti-OC-16G-Carte-graphique/html/product/100124310"
      },
      "moins_cher_hors_stock": null
@@ -47,7 +47,7 @@
      "lu": true,
      "erreur": null,
      "nb": 4,
-     "nb_stock": 2,
+     "nb_stock": 4,
      "meilleur": {
       "nom": "MSI ! MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
       "prix": 969.99,
@@ -67,7 +67,7 @@
      "nb_stock": 14,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
-      "prix": 933.0,
+      "prix": 938.0,
       "url": "https://www.alternate.fr/ASUS/DUAL-GeForce-RTX-5070-OC-Carte-graphique/html/product/100132495"
      },
      "moins_cher_hors_stock": null
@@ -102,12 +102,12 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 15,
-     "nb_stock": 4,
+     "nb": 16,
+     "nb_stock": 6,
      "meilleur": {
-      "nom": "PNY GeForce RTX 5070 12GB ARGB Overclocked Triple Fan DLSS 4",
+      "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
       "prix": 999.99,
-      "url": "https://www.grosbill.com/pny-geforce-rtx-5070-12gb-argb-overclocked-triple-fan-dlss-4-150250"
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-151718"
      },
      "moins_cher_hors_stock": null
     }
@@ -280,10 +280,10 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
-      "prix": 1553.0,
+      "prix": 1561.0,
       "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
      },
      "moins_cher_hors_stock": null
@@ -336,10 +336,10 @@
      "lu": true,
      "erreur": null,
      "nb": 34,
-     "nb_stock": 9,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
-      "prix": 2027.0,
+      "prix": 2036.0,
       "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
      },
      "moins_cher_hors_stock": null
@@ -394,9 +394,9 @@
      "nb": 23,
      "nb_stock": 7,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5090 ICHILL FROSTBITE PRO, Carte graphique",
-      "prix": 8572.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5090-ICHILL-FROSTBITE-PRO-Carte-graphique/html/product/100160943"
+      "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
+      "prix": 8106.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5090-X3-Carte-graphique/html/product/100109380"
      },
      "moins_cher_hors_stock": null
     },
