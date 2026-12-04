@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:34:23Z",
+ "updated": "2026-12-04T10:17:57Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -103,7 +103,7 @@
      "lu": true,
      "erreur": null,
      "nb": 15,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
       "nom": "PNY GeForce RTX 5070 12GB ARGB Overclocked Triple Fan DLSS 4",
       "prix": 999.99,
@@ -336,11 +336,11 @@
      "lu": true,
      "erreur": null,
      "nb": 34,
-     "nb_stock": 7,
+     "nb_stock": 9,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5080 X3 OC, Carte graphique",
-      "prix": 2125.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5080-X3-OC-Carte-graphique/html/product/100109393"
+      "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
+      "prix": 2027.0,
+      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
      },
      "moins_cher_hors_stock": null
     },
