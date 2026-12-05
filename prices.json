@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:44:35Z",
+ "updated": "2026-12-05T02:28:46Z",
  "note": "Valeurs initiales du document. Le workflow bench-prix remplace price/stock/checked quand la lecture réussit.",
  "items": {
   "p1-gpu": {
@@ -7,7 +7,7 @@
    "ref": 1553,
    "price": 1561.0,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -26,16 +26,15 @@
    "ref": 109.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-04T10:17:10Z",
-   "status": "stale",
+   "checked": "2026-12-05T02:28:46Z",
+   "status": "live",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      119.95
     ]
-   ],
-   "erreur": "URLError"
+   ]
   },
   "p1-case": {
    "url": "https://www.galaxus.fr/fr/s1/product/fractal-meshify-2-compact-atx-matx-mini-itx-boitier-pc-14654476",
@@ -52,23 +51,22 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-04T10:17:10Z",
-   "status": "stale",
+   "checked": "2026-12-05T02:28:46Z",
+   "status": "live",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      49.99
     ]
-   ],
-   "erreur": "URLError"
+   ]
   },
   "p1-fans": {
    "url": "https://www.ldlc.com/fiche/PB00658862.html",
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -92,7 +90,7 @@
    "ref": 1385,
    "price": 1392.0,
    "stock": false,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -111,7 +109,7 @@
    "ref": 1939,
    "price": 2076.0,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -134,7 +132,7 @@
    "ref": 119.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -159,23 +157,22 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-04T10:17:10Z",
-   "status": "stale",
+   "checked": "2026-12-05T02:28:46Z",
+   "status": "live",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      49.99
     ]
-   ],
-   "erreur": "URLError"
+   ]
   },
   "p2-fans": {
    "url": "https://www.ldlc.com/fiche/PB00658862.html",
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -199,7 +196,7 @@
    "ref": 2205,
    "price": 2215.0,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -218,7 +215,7 @@
    "ref": 9199.99,
    "price": 9199.99,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -233,7 +230,7 @@
    "ref": 149.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -258,7 +255,7 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -273,7 +270,7 @@
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-04T19:44:35Z",
+   "checked": "2026-12-05T02:28:46Z",
    "status": "live",
    "source": "site",
    "hist": [
