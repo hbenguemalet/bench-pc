@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:29:34Z",
+ "updated": "2026-12-05T12:07:28Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -40,7 +40,8 @@
       "prix": 917.95,
       "url": "https://www.materiel.net/produit/202601080066.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Grosbill",
@@ -96,7 +97,8 @@
       "prix": 1097.96,
       "url": "https://www.materiel.net/produit/202503250111.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Grosbill",
@@ -280,7 +282,7 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
       "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
       "prix": 1561.0,
