@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:37:36Z",
+ "updated": "2026-12-06T02:23:57Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -349,7 +349,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 17,
+     "nb_stock": 16,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 2229.95,
