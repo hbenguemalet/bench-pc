@@ -1,11 +1,11 @@
 // Données du plan d'achat — relevé du 27/11/2026. Les prix changent vite : vérifier avant commande.
 window.BENCH = {
   releve: "27/11/2026",
-  actuel: { cpu: "Intel Core i5-14600KF", gpu: "GTX 1070 (8 Go)", psu: "Corsair CX750 (750 W)", ram: "32 Go DDR5", carte: "Carte mère B760" },
+  actuel: { cpu: "Intel Core i5-14600KF", gpu: "GTX 1070 (8 Go)", psu: "Corsair CX750 (750 W)", ram: "Corsair Vengeance DDR5-6000 CL36 (2×16 Go)", carte: "Carte mère B760" },
   gardes: [
     ["Processeur", "i5-14600KF", "Suffisant pour le 4K : le GPU est le facteur limitant."],
     ["Carte mère", "B760", "BIOS déjà à jour : stabilité des 13e et 14e générations couverte."],
-    ["Mémoire", "32 Go DDR5", "Suffisant."],
+    ["Mémoire", "Corsair Vengeance 32 Go DDR5-6000 CL36", "Suffisant."],
     ["Stockage", "Crucial P310 1 To", "NVMe Gen4, 7 100 Mo/s : largement suffisant."]
   ],
   // Fiches constructeur (généralités), pas des mesures.
