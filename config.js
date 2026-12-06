@@ -8,7 +8,7 @@ window.BENCH2 = {
     { id: "mb", nom: "Carte mère", val: "Chipset B760", detail: "BIOS à jour (stabilité des 13e/14e générations)", statut: "garde", note: "Rien à faire." },
     { id: "case", nom: "Boîtier", val: "Actuel", detail: "Dimensions à mesurer : longueur de carte, hauteur de ventirad", statut: "change", note: "Remplacé dans le plan." },
     { id: "cool", nom: "Refroidissement CPU", val: "Actuel", detail: "Le 14600KF chauffe : un bon ventirad compte", statut: "change", note: "Remplacé dans le plan." },
-    { id: "ssd", nom: "Stockage", val: "Inchangé", detail: "Non concerné ici", statut: "garde", note: "Pas de changement prévu." }
+    { id: "ssd", nom: "Stockage", val: "Crucial P310 · 1 To", detail: "NVMe M.2 2280, PCIe Gen4, jusqu'à 7 100 Mo/s en lecture", statut: "garde", note: "Largement suffisant pour le jeu : pas de changement prévu." }
   ],
   cpuW: 181, autresW: 75,
   // Catalogue de cartes. perf = performance relative en jeu 4K (RTX 5070 Ti = 100), null si aucun écart sourcé.
@@ -55,9 +55,9 @@ window.BENCH2 = {
       ],
       verdict: "Pas un goulot pour le jeu, et le BIOS est déjà à jour. Rien à faire sur cette pièce.",
       src: [] },
-    { id: "ssd", nom: "Stockage", actuel: "Non précisé", prio: 6, gain: "Temps de chargement seulement", sock: "M.2 / SATA",
-      note: "Dis-moi le modèle de ton SSD pour que je le compare. Un SSD plus rapide change surtout les temps de chargement, pas les FPS.",
-      opts: [], verdict: "Je n'ai pas le modèle de ton SSD : je ne peux rien benchmarker honnêtement pour l'instant.", src: [] }
+    { id: "ssd", nom: "Stockage", actuel: "Crucial P310 1 To", prio: 6, gain: "Temps de chargement seulement", sock: "M.2 2280 · PCIe Gen4 x4",
+      note: "Un SSD Gen4 à 7 100 Mo/s est déjà très rapide : passer à un modèle plus rapide ne change presque que les temps de chargement, pas les FPS. Vérifie seulement qu'il te reste de la place pour les gros jeux (1 To).",
+      opts: [], verdict: "À garder : aucun gain notable à attendre d'un changement. Seule la capacité (1 To) peut devenir un frein.", src: [] }
   ],
   sources: [
     ["GamersNexus · test RTX 5070 Ti", "https://gamersnexus.net/gpus/do-not-buy-nvidia-rtx-5070-ti-gpu-absurdity-benchmarks-review"],

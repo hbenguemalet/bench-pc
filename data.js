@@ -6,7 +6,7 @@ window.BENCH = {
     ["Processeur", "i5-14600KF", "Suffisant pour le 4K : le GPU est le facteur limitant."],
     ["Carte mère", "B760", "BIOS déjà à jour : stabilité des 13e et 14e générations couverte."],
     ["Mémoire", "32 Go DDR5", "Suffisant."],
-    ["Stockage", "Inchangé", "Pas de changement prévu."]
+    ["Stockage", "Crucial P310 1 To", "NVMe Gen4, 7 100 Mo/s : largement suffisant."]
   ],
   // Fiches constructeur (généralités), pas des mesures.
   gpus: [
