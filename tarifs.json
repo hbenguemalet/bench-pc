@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:36:31Z",
+ "updated": "2026-12-06T20:42:41Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -385,6 +385,118 @@
     }
    ]
   },
+  "RX 9060 XT 16 Go": {
+   "offres": [
+    {
+     "site": "Alternate",
+     "lu": true,
+     "erreur": null,
+     "nb": 9,
+     "nb_stock": 8,
+     "meilleur": {
+      "nom": "SAPPHIRE Radeon RX 9060 XT PULSE 16 Go OC, Carte graphique",
+      "prix": 830.0,
+      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9060-XT-PULSE-16-Go-OC-Carte-graphique/html/product/100132222"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "LDLC",
+     "lu": true,
+     "erreur": null,
+     "nb": 10,
+     "nb_stock": 10,
+     "meilleur": {
+      "nom": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB - 16 Go GDDR6 - HDMI/Dual-DisplayPort - PCI Express ",
+      "prix": 949.95,
+      "url": "https://www.ldlc.com/fiche/PB00686779.html"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Materiel.net",
+     "lu": true,
+     "erreur": null,
+     "nb": 4,
+     "nb_stock": 2,
+     "meilleur": {
+      "nom": "Gigabyte Radeon RX 9060 XT GAMING OC 16G - Occasion",
+      "prix": 890.95,
+      "url": "https://www.materiel.net/produit/202507100045.html"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Grosbill",
+     "lu": true,
+     "erreur": null,
+     "nb": 3,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": {
+      "nom": "Gigabyte Radeon RX 9060 XT GAMING OC 16G",
+      "prix": 869.99,
+      "url": "https://www.grosbill.com/gigabyte-radeon-rx-9060-xt-gaming-oc-16g-153330"
+     }
+    }
+   ]
+  },
+  "RX 9070": {
+   "offres": [
+    {
+     "site": "Alternate",
+     "lu": true,
+     "erreur": null,
+     "nb": 10,
+     "nb_stock": 8,
+     "meilleur": {
+      "nom": "PowerColor Radeon RX 9070 GRE Reaper 12GB, Carte graphique",
+      "prix": 782.0,
+      "url": "https://www.alternate.fr/PowerColor/Radeon-RX-9070-GRE-Reaper-12GB-Carte-graphique/html/product/100226251"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "LDLC",
+     "lu": true,
+     "erreur": null,
+     "nb": 4,
+     "nb_stock": 4,
+     "meilleur": {
+      "nom": "ASRock AMD Radeon RX 9070 Challenger 16GB - 16 Go GDDR6 - HDMI/Tri-DisplayPort - PCI Express (",
+      "prix": 1129.95,
+      "url": "https://www.ldlc.com/fiche/PB00671036.html"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Materiel.net",
+     "lu": true,
+     "erreur": null,
+     "nb": 6,
+     "nb_stock": 2,
+     "meilleur": {
+      "nom": "Sapphire NITRO+ AMD Radeon RX 9070 - Occasion",
+      "prix": 862.46,
+      "url": "https://www.materiel.net/produit/202611200009.html"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Grosbill",
+     "lu": true,
+     "erreur": null,
+     "nb": 9,
+     "nb_stock": 3,
+     "meilleur": {
+      "nom": "Gigabyte Radeon RX 9070 GRE GAMING OC 12G",
+      "prix": 849.99,
+      "url": "https://www.grosbill.com/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-168164"
+     },
+     "moins_cher_hors_stock": null
+    }
+   ]
+  },
   "RX 9070 XT": {
    "offres": [
     {
@@ -437,6 +549,86 @@
       "prix": 1299.0,
       "url": "https://www.grosbill.com/sapphire-nitro-radeon-rx-9070-xt-16go-oc-171220"
      },
+     "moins_cher_hors_stock": null
+    }
+   ]
+  },
+  "RX 7900 XT": {
+   "offres": [
+    {
+     "site": "Alternate",
+     "lu": true,
+     "erreur": null,
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "LDLC",
+     "lu": true,
+     "erreur": null,
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Materiel.net",
+     "lu": true,
+     "erreur": null,
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Grosbill",
+     "lu": true,
+     "erreur": null,
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": null
+    }
+   ]
+  },
+  "RX 7900 XTX": {
+   "offres": [
+    {
+     "site": "Alternate",
+     "lu": true,
+     "erreur": null,
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "LDLC",
+     "lu": true,
+     "erreur": null,
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Materiel.net",
+     "lu": true,
+     "erreur": null,
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Grosbill",
+     "lu": true,
+     "erreur": null,
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
      "moins_cher_hors_stock": null
     }
    ]
