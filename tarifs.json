@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:03:08Z",
+ "updated": "2026-12-06T20:36:31Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 26,
-     "nb_stock": 14,
+     "nb_stock": 13,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 938.0,
@@ -77,7 +77,7 @@
      "lu": true,
      "erreur": null,
      "nb": 14,
-     "nb_stock": 10,
+     "nb_stock": 9,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 EAGLE OC ICE SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 1099.95,
@@ -103,7 +103,7 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 6,
+     "nb_stock": 5,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
       "prix": 999.99,
@@ -382,6 +382,62 @@
       "prix": 1829.9,
       "url": "https://www.grosbill.com/asus-tuf-gaming-geforce-rtx-5080-16gb-gddr7-oc-edition-149590"
      }
+    }
+   ]
+  },
+  "RX 9070 XT": {
+   "offres": [
+    {
+     "site": "Alternate",
+     "lu": true,
+     "erreur": null,
+     "nb": 32,
+     "nb_stock": 23,
+     "meilleur": {
+      "nom": "SAPPHIRE Radeon RX 9070 XT Pulse, Carte graphique",
+      "prix": 1063.0,
+      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9070-XT-Pulse-Carte-graphique/html/product/100108015"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "LDLC",
+     "lu": true,
+     "erreur": null,
+     "nb": 14,
+     "nb_stock": 14,
+     "meilleur": {
+      "nom": "ASRock AMD Radeon RX 9070 XT Challenger 16GB - 16 Go GDDR6 - HDMI/Tri-DisplayPort - PCI Express (",
+      "prix": 1349.95,
+      "url": "https://www.ldlc.com/fiche/PB00715126.html"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Materiel.net",
+     "lu": true,
+     "erreur": null,
+     "nb": 17,
+     "nb_stock": 11,
+     "meilleur": {
+      "nom": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 - Occasion",
+      "prix": 1109.96,
+      "url": "https://www.materiel.net/produit/202611030077.html"
+     },
+     "moins_cher_hors_stock": null
+    },
+    {
+     "site": "Grosbill",
+     "lu": true,
+     "erreur": null,
+     "nb": 10,
+     "nb_stock": 5,
+     "meilleur": {
+      "nom": "Sapphire NITRO+ Radeon RX 9070 XT 16Go OC - Valor Mortis",
+      "prix": 1299.0,
+      "url": "https://www.grosbill.com/sapphire-nitro-radeon-rx-9070-xt-16go-oc-171220"
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },

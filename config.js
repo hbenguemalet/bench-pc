@@ -21,6 +21,7 @@ window.BENCH2 = {
     { n: "RTX 4070 Ti Super", m: "NVIDIA", vram: 16, type: "GDDR6X", bus: 256, w: 285, psu: 700, perf: null, src: "Génération précédente : écart 4K non sourcé", fiab: "-" },
     { n: "RTX 4080 Super", m: "NVIDIA", vram: 16, type: "GDDR6X", bus: 256, w: 320, psu: 750, perf: null, src: "Génération précédente : écart 4K non sourcé", fiab: "-" },
     { n: "RTX 3090 (occasion)", m: "NVIDIA", vram: 24, type: "GDDR6X", bus: 384, w: 350, psu: 750, perf: null, src: "Occasion, ancienne génération : écart 4K non sourcé", fiab: "-" },
+    { n: "RX 9070 XT", m: "AMD", vram: 16, type: "GDDR6", bus: 256, w: 304, psu: 750, perf: 96, src: "TechSpot (52 jeux : 81 FPS contre 84 pour la 5070 Ti en 4K natif)", fiab: "bonne" },
     { n: "RTX 5070 Ti", m: "NVIDIA", vram: 16, type: "GDDR7", bus: 256, w: 300, psu: 750, perf: 100, src: "Référence", fiab: "bonne" },
     { n: "RTX 5080", m: "NVIDIA", vram: 16, type: "GDDR7", bus: 256, w: 360, psu: 850, perf: 114, src: "GamersNexus (5080 devant de 12 à 16 % en 4K)", fiab: "bonne" },
     { n: "RTX 5090", m: "NVIDIA", vram: 32, type: "GDDR7", bus: 512, w: 575, psu: 1000, perf: 166, src: "Notebookcheck (agrégat, 5070 Ti à 66 % derrière)", fiab: "moyenne" }
