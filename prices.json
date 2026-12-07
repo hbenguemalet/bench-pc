@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:36:11Z",
+ "updated": "2026-12-07T13:38:52Z",
  "note": "Valeurs initiales du document. Le workflow bench-prix remplace price/stock/checked quand la lecture réussit.",
  "items": {
   "p1-gpu": {
@@ -7,7 +7,7 @@
    "ref": 1553,
    "price": 1561.0,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -26,7 +26,7 @@
    "ref": 109.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -41,9 +41,15 @@
    "ref": 76.9,
    "price": 76.9,
    "stock": false,
-   "checked": "2026-12-07T00:00:00Z",
-   "status": "doc",
-   "source": "doc"
+   "checked": "2026-12-07T13:38:52Z",
+   "status": "live",
+   "source": "site",
+   "hist": [
+    [
+     "2026-12-07T13:38:52Z",
+     76.9
+    ]
+   ]
   },
   "p1-cooler": {
    "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html",
@@ -51,21 +57,22 @@
    "price": 49.99,
    "stock": false,
    "checked": "2026-12-07T02:36:11Z",
-   "status": "live",
+   "status": "stale",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      49.99
     ]
-   ]
+   ],
+   "erreur": "URLError"
   },
   "p1-fans": {
    "url": "https://www.ldlc.com/fiche/PB00658862.html",
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -88,8 +95,8 @@
    "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5070-Ti-SOLID-OC-SFF-Carte-graphique/html/product/100123137",
    "ref": 1385,
    "price": 1392.0,
-   "stock": false,
-   "checked": "2026-12-07T02:36:11Z",
+   "stock": true,
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -108,7 +115,7 @@
    "ref": 1939,
    "price": 2076.0,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -131,7 +138,7 @@
    "ref": 119.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -146,16 +153,22 @@
    "ref": 76.9,
    "price": 76.9,
    "stock": false,
-   "checked": "2026-12-07T00:00:00Z",
-   "status": "doc",
-   "source": "doc"
+   "checked": "2026-12-07T13:38:52Z",
+   "status": "live",
+   "source": "site",
+   "hist": [
+    [
+     "2026-12-07T13:38:52Z",
+     76.9
+    ]
+   ]
   },
   "p2-cooler": {
    "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html",
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -170,7 +183,7 @@
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -194,7 +207,7 @@
    "ref": 2205,
    "price": 2215.0,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -213,7 +226,7 @@
    "ref": 9199.99,
    "price": 9199.99,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -228,7 +241,7 @@
    "ref": 149.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -243,16 +256,22 @@
    "ref": 76.9,
    "price": 76.9,
    "stock": false,
-   "checked": "2026-12-07T00:00:00Z",
-   "status": "doc",
-   "source": "doc"
+   "checked": "2026-12-07T13:38:52Z",
+   "status": "live",
+   "source": "site",
+   "hist": [
+    [
+     "2026-12-07T13:38:52Z",
+     76.9
+    ]
+   ]
   },
   "p3-cooler": {
    "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html",
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -267,7 +286,7 @@
    "ref": 24.95,
    "price": 24.95,
    "stock": true,
-   "checked": "2026-12-07T02:36:11Z",
+   "checked": "2026-12-07T13:38:52Z",
    "status": "live",
    "source": "site",
    "hist": [
