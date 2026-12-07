@@ -285,6 +285,51 @@
    "checked": "2026-11-27T00:00:00Z",
    "status": "a-choisir",
    "source": "doc"
+  },
+  "ecran-aoc": {
+   "url": "https://www.grosbill.com/aoc-q27g42xe-151469",
+   "ref": 119.9,
+   "price": 119.9,
+   "stock": true,
+   "checked": "2026-12-07T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
+  },
+  "ecran-iiyama": {
+   "url": "https://www.grosbill.com/iiyama-g-master-g2741qsu-b1-157275",
+   "ref": 144.9,
+   "price": 144.9,
+   "stock": true,
+   "checked": "2026-12-07T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
+  },
+  "ecran-asus": {
+   "url": "https://www.alternate.fr/ASUS/TUF-Gaming-VG27AQE5A-2Zoll-Moniteur/html/product/100181298",
+   "ref": 162.9,
+   "price": 162.9,
+   "stock": true,
+   "checked": "2026-12-07T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
+  },
+  "ecran-msi": {
+   "url": "https://www.grosbill.com/msi-mag-274qf-x24-161128",
+   "ref": 169.9,
+   "price": 169.9,
+   "stock": true,
+   "checked": "2026-12-07T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
+  },
+  "ecran-oled": {
+   "url": "https://www.grosbill.com/aoc-q27g41zdf-168387",
+   "ref": 379.9,
+   "price": 379.9,
+   "stock": false,
+   "checked": "2026-12-07T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
   }
  }
 }

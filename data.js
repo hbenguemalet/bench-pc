@@ -46,6 +46,13 @@ window.BENCH = {
       ],
       alt: null, msrp: 2099 }
   ],
+  ecrans: [
+    { id: "ecran-aoc", n: "AOC Q27G42XE", spec: "27\" QHD · 180 Hz · Fast IPS · 0,5 ms · G-Sync compatible", d: "Le moins cher : 180 Hz pour le prix d'un 144 Hz", p: 119.9, s: "Grosbill, relevé du 07/12", u: "https://www.grosbill.com/aoc-q27g42xe-151469", tag: "Moins cher" },
+    { id: "ecran-iiyama", n: "iiyama G-Master G2741QSU-B1", spec: "27\" QHD · 144 Hz · IPS · 1 ms · FreeSync / G-Sync compatible", d: "Choix de TopAchat pour le rapport qualité/prix, mais seulement 144 Hz", p: 144.9, s: "Grosbill, relevé du 07/12", u: "https://www.grosbill.com/iiyama-g-master-g2741qsu-b1-157275", tag: "Valeur sûre" },
+    { id: "ecran-asus", n: "ASUS TUF Gaming VG27AQE5A", spec: "27\" QHD · 165 Hz · IPS", d: "Marque connue, 165 Hz", p: 162.9, s: "Alternate, relevé du 07/12", u: "https://www.alternate.fr/ASUS/TUF-Gaming-VG27AQE5A-2Zoll-Moniteur/html/product/100181298", tag: "165 Hz" },
+    { id: "ecran-msi", n: "MSI MAG 274QF X24", spec: "27\" QHD · 240 Hz · Fast IPS · 0,5 ms · FreeSync Premium", d: "Le plus rapide pour le prix : 240 Hz pour environ 170 €", p: 169.9, s: "Grosbill, relevé du 07/12", u: "https://www.grosbill.com/msi-mag-274qf-x24-161128", tag: "Meilleur rapport" },
+    { id: "ecran-oled", n: "AOC Q27G41ZDF (QD-OLED)", spec: "27\" QHD · 240 Hz · QD-OLED · 0,03 ms", d: "Option OLED : contraste et noirs parfaits, mais plus cher et risque de marquage", p: 379.9, s: "Grosbill, relevé du 07/12", u: "https://www.grosbill.com/aoc-q27g41zdf-168387", tag: "OLED" }
+  ],
   bonsPlans: [
     { t: "Le moins cher : Zotac RTX 5070 Ti SOLID OC SFF", p: "1 385 €", d: "En stock chez Alternate. Soit 168 € de moins que la MSI du palier 1.", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5070-Ti-SOLID-OC-SFF-Carte-graphique/html/product/100123137", tag: "Bon plan" },
     { t: "Alternative 5080 : ASUS PRIME RTX 5080 OC", p: "2 205 €", d: "En stock chez Alternate, pour comparer avec la Zotac à 1 939 €.", u: "https://www.alternate.fr/ASUS/PRIME-GeForce-RTX-5080-OC-Carte-graphique/html/product/100108203", tag: "Option" },

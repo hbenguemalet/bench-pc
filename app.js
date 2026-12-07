@@ -107,7 +107,7 @@ function vGoulot(){var spec=C.cartes[Math.min(S.gpu,C.cartes.length-1)],g=spec.n
   items.map(function(i){return '<div class="verdict"><span class="pill '+i.c+'">'+lab[i.c]+'</span><div><b>'+i.t+'</b>'+i.d+'</div></div>'}).join("")}
 
 /* ===== Prix ===== */
-function vPrix(){if(S.psec==='bench')return vTarifs();var p=pal();var rows=p.items.slice();var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"]],S.psec,"psec")+'<p class="sub">'+(live()?"Relevé automatique toutes les heures, quand les sites répondent.":"Pour l'instant : prix du document du "+D.releve+". Le relevé automatique n'a pas encore lu de page.")+'</p>'+palSeg();
+function vPrix(){if(S.psec==='bench')return vTarifs();if(S.psec==='ecrans')return vEcrans();var p=pal();var rows=p.items.slice();var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"]],S.psec,"psec")+'<p class="sub">'+(live()?"Relevé automatique toutes les heures, quand les sites répondent.":"Pour l'instant : prix du document du "+D.releve+". Le relevé automatique n'a pas encore lu de page.")+'</p>'+palSeg();
   var deals=[];
   h+='<div class="card">'+rows.map(function(it){var x=pr(it),r=P.items[it.id]||{},ref=r.ref||it.lo;var d=x.live&&it.lo===it.hi?x.lo-ref:0;if(d<=-ref*0.03)deals.push([it,x.lo,ref]);
     var st=x.live?'<span class="pill good">Relevé '+ago(x.checked)+'</span>':'<span class="pill mid">Document</span>';
@@ -117,9 +117,17 @@ function vPrix(){if(S.psec==='bench')return vTarifs();var p=pal();var rows=p.ite
   h+='<h2 style="margin-top:26px;font-size:20px">Bons plans</h2><div class="grid">'+D.bonsPlans.map(function(b){return '<div class="card"><span class="pill '+(b.warn?"bad":"good")+'">'+b.tag+'</span><b style="display:block;margin:10px 0 4px;font-size:17px">'+b.t+'</b><span class="big" style="font-size:26px">'+b.p+'</span><p class="mute small" style="margin-top:6px">'+b.d+'</p>'+(b.u?'<a class="lnk small" href="'+b.u+'" target="_blank" rel="noopener">Voir l\'offre →</a>':'')+'</div>'}).join("")+'</div>';
   return h}
 
+/* ===== Écrans 1440p ===== */
+function vEcrans(){
+  var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"]],S.psec,"psec")+'<p class="sub">Écrans 27 pouces 1440p pour ton PC : une carte capable de 4K y tourne très au-dessus de 100 FPS. Prix relevés automatiquement toutes les heures.</p>';
+  var rows=D.ecrans.map(function(e){return {e:e,x:pr(e.lo!==undefined?e:{id:e.id,lo:e.p,hi:e.p})}}).sort(function(a,b){return a.x.lo-b.x.lo});
+  return h+'<div class="grid g2">'+rows.map(function(r){var e=r.e,x=r.x;
+    return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+e.n+'</b><span class="pill '+(e.tag==="OLED"?"mid":"good")+'">'+e.tag+'</span></div><div class="mute small" style="margin:4px 0 8px">'+e.spec+'</div><p class="mute small" style="margin:0 0 8px">'+e.d+'</p>'+
+    '<div class="price-line"><span class="big" style="font-size:24px">'+eur(x.lo)+'</span><span class="small mute">'+(x.live?"relevé "+ago(x.checked):e.s)+'</span></div>'+(x.live&&x.stock===false?'<span class="pill bad">Rupture</span> ':'')+'<a class="btn" href="'+e.u+'" target="_blank" rel="noopener">Voir l\'offre →</a></div>'}).join("")+'</div><div class="note" style="margin-top:14px">Caractéristiques (fréquence, dalle) lues sur la fiche du revendeur. Vérifie la fiche avant d\'acheter : les modèles et les prix changent souvent.</div>'}
+
 /* ===== Bench tarifaire ===== */
 function vTarifs(){
-  var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"]],S.psec,"psec");
+  var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"]],S.psec,"psec");
   if(!T.updated)return h+'<div class="note">Le relevé tarifaire n\'est pas encore disponible.</div>';
   var rows=C.cartes.filter(function(c){return !c.actuel}).map(function(c){var e=T.cartes[c.n],offs=e?e.offres:[];
     var ok=offs.filter(function(o){return o.meilleur}).sort(function(x,y){return x.meilleur.prix-y.meilleur.prix});
