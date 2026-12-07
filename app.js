@@ -23,7 +23,8 @@ function pal(){var n=S.card,ti=TIER.indexOf(n);if(ti>=0)return D.paliers[ti];
       if(it.k==="Carte graphique")return {id:"x-"+slug(g.n)+"-gpu",k:"Carte graphique",n:g.n,lo:pr0,hi:pr0,s:mp?"prix saisi par toi":tb?"meilleur prix en stock : "+tb.site+" (relevé)":T.updated?"aucune offre neuve en stock chez Alternate, LDLC, Materiel.net, Grosbill":"prix à relever",u:mp?null:(tb?tb.url:null),inconnu:!pr0};
       return it}).reduce(function(o,it){o.push(it);var q=item(psuP,"psu");if(it.k==="Carte graphique"&&q)o.push(q);return o},[])}}
 /* prix : valeur relevée si dispo, sinon valeur du document */
-function pr(it){if(it.inconnu)return{lo:0,hi:0,live:false,unknown:true};var r=it.w?null:P.items[it.id];
+function pr(it){var r=pr1(it),q=it.q||1;return q>1?{lo:r.lo*q,hi:r.hi*q,live:r.live,stock:r.stock,checked:r.checked,unknown:r.unknown}:r}
+function pr1(it){if(it.inconnu)return{lo:0,hi:0,live:false,unknown:true};var r=it.w?null:P.items[it.id];
   if(it.lo!==it.hi&&!(r&&r.source==="site"))return{lo:it.lo,hi:it.hi,live:false};
   if(r&&r.source==="site")return{lo:r.price,hi:r.price,live:true,stock:r.stock,checked:r.checked};
   return{lo:it.lo,hi:it.hi,live:false}}
@@ -109,7 +110,7 @@ function vGoulot(){var spec=C.cartes[Math.min(S.gpu,C.cartes.length-1)],g=spec.n
 /* ===== Prix ===== */
 function vPrix(){if(S.psec==='bench')return vTarifs();if(S.psec==='ecrans')return vEcrans();var p=pal();var rows=p.items.slice();var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"]],S.psec,"psec")+'<p class="sub">'+(live()?"Relevé automatique toutes les heures, quand les sites répondent.":"Pour l'instant : prix du document du "+D.releve+". Le relevé automatique n'a pas encore lu de page.")+'</p>'+palSeg();
   var deals=[];
-  h+='<div class="card">'+rows.map(function(it){var x=pr(it),r=P.items[it.id]||{},ref=r.ref||it.lo;var d=x.live&&it.lo===it.hi?x.lo-ref:0;if(d<=-ref*0.03)deals.push([it,x.lo,ref]);
+  h+='<div class="card">'+rows.map(function(it){var x=pr(it),r=P.items[it.id]||{},ref=(r.ref||it.lo)*(it.q||1);var d=x.live&&it.lo===it.hi?x.lo-ref:0;if(d<=-ref*0.03)deals.push([it,x.lo,ref]);
     var st=x.live?'<span class="pill good">Relevé '+ago(x.checked)+'</span>':'<span class="pill mid">Document</span>';
     return '<div class="row2"><span><b>'+it.k+'</b><br><span class="mute small">'+it.n+'</span><br>'+st+(x.live&&x.stock===false?' <span class="pill bad">Rupture</span>':'')+'</span><span class="r"><b>'+(it.inconnu?'À relever':it.lo===it.hi?eur(x.lo):eur(it.lo)+" – "+eur(it.hi))+'</b>'+(d?'<br><span class="delta '+(d<0?"dn":"up")+' small">'+(d<0?"":"+")+eur(Math.round(d*100)/100)+' vs doc</span>':'')+(it.u?'<br><a class="lnk small" href="'+it.u+'" target="_blank" rel="noopener">Voir →</a>':'')+'</span></div>'}).join("")+
   '<div class="row2"><b>Total</b><span class="r"><b>'+tl(p,total(p))+'</b></span></div></div>';

@@ -304,6 +304,33 @@
    "checked": "2026-12-07T00:00:00Z",
    "status": "doc",
    "source": "doc"
+  },
+  "p1-fans": {
+   "url": "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457",
+   "ref": 9.99,
+   "price": 9.99,
+   "stock": true,
+   "checked": "2026-12-07T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
+  },
+  "p2-fans": {
+   "url": "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457",
+   "ref": 9.99,
+   "price": 9.99,
+   "stock": true,
+   "checked": "2026-12-07T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
+  },
+  "p3-fans": {
+   "url": "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457",
+   "ref": 9.99,
+   "price": 9.99,
+   "stock": true,
+   "checked": "2026-12-07T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
   }
  }
 }
