@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:42:41Z",
+ "updated": "2026-12-07T02:36:57Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -545,9 +545,9 @@
      "nb": 10,
      "nb_stock": 5,
      "meilleur": {
-      "nom": "Sapphire NITRO+ Radeon RX 9070 XT 16Go OC - Valor Mortis",
-      "prix": 1299.0,
-      "url": "https://www.grosbill.com/sapphire-nitro-radeon-rx-9070-xt-16go-oc-171220"
+      "nom": "Sapphire Pure Radeon RX 9070 XT GAMING OC 16GB",
+      "prix": 1299.99,
+      "url": "https://www.grosbill.com/sapphire-pure-radeon-rx-9070-xt-gaming-oc-16gb-150014"
      },
      "moins_cher_hors_stock": null
     }
