@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:35:57Z",
+ "updated": "2026-12-08T15:35:34Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -92,9 +92,9 @@
      "nb": 16,
      "nb_stock": 6,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 EAGLE OC SFF 12G - Occasion",
-      "prix": 701.95,
-      "url": "https://www.materiel.net/produit/202504020075.html"
+      "nom": "Gainward GeForce RTX 5070 Python III - Occasion",
+      "prix": 1007.96,
+      "url": "https://www.materiel.net/produit/202506040007.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -309,7 +309,7 @@
      "nb_stock": 2,
      "meilleur": {
       "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC - Occasion",
-      "prix": 1286.96,
+      "prix": 1574.96,
       "url": "https://www.materiel.net/produit/202503170023.html"
      },
      "moins_cher_hors_stock": null
@@ -394,9 +394,9 @@
      "nb": 9,
      "nb_stock": 8,
      "meilleur": {
-      "nom": "SAPPHIRE Radeon RX 9060 XT PULSE 16 Go OC, Carte graphique",
-      "prix": 830.0,
-      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9060-XT-PULSE-16-Go-OC-Carte-graphique/html/product/100132222"
+      "nom": "SAPPHIRE Radeon RX 9060 XT PURE 16 Go OC, Carte graphique",
+      "prix": 699.0,
+      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9060-XT-PURE-16-Go-OC-Carte-graphique/html/product/100132218"
      },
      "moins_cher_hors_stock": null
     },
@@ -504,10 +504,10 @@
      "lu": true,
      "erreur": null,
      "nb": 31,
-     "nb_stock": 22,
+     "nb_stock": 21,
      "meilleur": {
       "nom": "SAPPHIRE Radeon RX 9070 XT Pulse, Carte graphique",
-      "prix": 1063.0,
+      "prix": 1138.0,
       "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9070-XT-Pulse-Carte-graphique/html/product/100108015"
      },
      "moins_cher_hors_stock": null
@@ -532,9 +532,9 @@
      "nb": 19,
      "nb_stock": 13,
      "meilleur": {
-      "nom": "Gigabyte Radeon RX 9070 XT GAMING OC ICE 16G - Occasion",
-      "prix": 737.96,
-      "url": "https://www.materiel.net/produit/202606290068.html"
+      "nom": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 - Occasion",
+      "prix": 1109.96,
+      "url": "https://www.materiel.net/produit/202611030077.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -543,7 +543,7 @@
      "lu": true,
      "erreur": null,
      "nb": 10,
-     "nb_stock": 6,
+     "nb_stock": 5,
      "meilleur": {
       "nom": "Sapphire Pure Radeon RX 9070 XT GAMING OC 16GB",
       "prix": 1299.99,
@@ -639,8 +639,8 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 23,
-     "nb_stock": 7,
+     "nb": 24,
+     "nb_stock": 8,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
       "prix": 8106.0,
