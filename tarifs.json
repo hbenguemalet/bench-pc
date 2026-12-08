@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:40:32Z",
+ "updated": "2026-12-08T03:35:57Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -63,12 +63,12 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 26,
-     "nb_stock": 17,
+     "nb": 27,
+     "nb_stock": 18,
      "meilleur": {
-      "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
-      "prix": 938.0,
-      "url": "https://www.alternate.fr/ASUS/DUAL-GeForce-RTX-5070-OC-Carte-graphique/html/product/100132495"
+      "nom": "Gainward GeForce RTX 5070 Python III Reconditionné, Carte graphique",
+      "prix": 908.0,
+      "url": "https://www.alternate.fr/Gainward/GeForce-RTX-5070-Python-III-Reconditionné-Carte-graphique/html/product/100194999"
      },
      "moins_cher_hors_stock": null
     },
@@ -103,7 +103,7 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 5,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
       "prix": 999.99,
@@ -280,11 +280,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 5,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5070 Ti SOLID OC SFF, Carte graphique",
-      "prix": 1392.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5070-Ti-SOLID-OC-SFF-Carte-graphique/html/product/100123137"
+      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
+      "prix": 1561.0,
+      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
      },
      "moins_cher_hors_stock": null
     },
@@ -319,7 +319,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 2,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "Asus PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition",
       "prix": 1649.9,
@@ -543,7 +543,7 @@
      "lu": true,
      "erreur": null,
      "nb": 10,
-     "nb_stock": 5,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "Sapphire Pure Radeon RX 9070 XT GAMING OC 16GB",
       "prix": 1299.99,
