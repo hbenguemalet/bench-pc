@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:34:33Z",
+ "updated": "2026-12-09T01:53:42Z",
  "note": "Valeurs initiales du document. Le workflow bench-prix remplace price/stock/checked quand la lecture réussit.",
  "items": {
   "p1-gpu": {
@@ -7,7 +7,7 @@
    "ref": 1553,
    "price": 1561.0,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -26,7 +26,7 @@
    "ref": 109.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -41,7 +41,7 @@
    "ref": 76.9,
    "price": 69.9,
    "stock": false,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -60,7 +60,7 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -84,7 +84,7 @@
    "ref": 1385,
    "price": 1392.0,
    "stock": false,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -103,7 +103,7 @@
    "ref": 1939,
    "price": 2076.0,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -126,7 +126,7 @@
    "ref": 119.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -141,7 +141,7 @@
    "ref": 76.9,
    "price": 69.9,
    "stock": false,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -160,7 +160,7 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -184,7 +184,7 @@
    "ref": 2205,
    "price": 2215.0,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -203,7 +203,7 @@
    "ref": 9199.99,
    "price": 9199.99,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -218,7 +218,7 @@
    "ref": 149.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -233,7 +233,7 @@
    "ref": 76.9,
    "price": 69.9,
    "stock": false,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -252,7 +252,7 @@
    "ref": 49.99,
    "price": 49.99,
    "stock": false,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -276,7 +276,7 @@
    "ref": 119.9,
    "price": 119.9,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -291,7 +291,7 @@
    "ref": 144.9,
    "price": 144.9,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -306,7 +306,7 @@
    "ref": 162.9,
    "price": 162.9,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -321,7 +321,7 @@
    "ref": 169.9,
    "price": 169.9,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -336,7 +336,7 @@
    "ref": 379.9,
    "price": 379.9,
    "stock": false,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -351,7 +351,7 @@
    "ref": 9.99,
    "price": 9.99,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -366,7 +366,7 @@
    "ref": 9.99,
    "price": 9.99,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -381,7 +381,7 @@
    "ref": 9.99,
    "price": 9.99,
    "stock": true,
-   "checked": "2026-12-08T15:34:33Z",
+   "checked": "2026-12-09T01:53:42Z",
    "status": "live",
    "source": "site",
    "hist": [

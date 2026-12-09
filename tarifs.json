@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:35:34Z",
+ "updated": "2026-12-09T01:54:44Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -8,7 +8,7 @@
      "lu": true,
      "erreur": null,
      "nb": 13,
-     "nb_stock": 9,
+     "nb_stock": 8,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
       "prix": 891.0,
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 18,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "Gainward GeForce RTX 5070 Python III Reconditionné, Carte graphique",
       "prix": 908.0,
@@ -305,12 +305,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 19,
-     "nb_stock": 2,
+     "nb": 20,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC - Occasion",
-      "prix": 1574.96,
-      "url": "https://www.materiel.net/produit/202503170023.html"
+      "prix": 1461.96,
+      "url": "https://www.materiel.net/produit/202505260080.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -349,7 +349,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 16,
+     "nb_stock": 15,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 2229.95,
@@ -487,7 +487,7 @@
      "lu": true,
      "erreur": null,
      "nb": 9,
-     "nb_stock": 3,
+     "nb_stock": 2,
      "meilleur": {
       "nom": "Gigabyte Radeon RX 9070 GRE GAMING OC 12G",
       "prix": 849.99,
