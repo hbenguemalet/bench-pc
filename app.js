@@ -55,19 +55,21 @@ function vObjectif(){var p=pal(),t=total(p);var r=S.resale;var net={lo:Math.max(
   '<h2 style="margin-top:26px;font-size:20px">Je garde</h2><div class="card">'+D.gardes.map(function(g){return '<div class="row2"><span><b>'+g[0]+'</b><br><span class="mute small">'+g[2]+'</span></span><span class="r">'+g[1]+'</span></div>'}).join("")+'</div>'}
 
 /* ===== Pièces ===== */
-function vCompo(){var p=pal(),CP=COMPS.filter(function(c){return item(p,c[0])});if(!item(p,S.comp))S.comp="gpu";var it=item(p,S.comp),m=C.ma.filter(function(c){return c.id===MAPMA[S.comp]})[0];var x=pr(it);
+function vCompo(){var p=pal(),CP=COMPS.filter(function(c){return item(p,c[0])}).concat([["clavier","Clavier"],["souris","Souris"]]);if(S.comp!=="clavier"&&S.comp!=="souris"&&!item(p,S.comp))S.comp="gpu";
+  if(S.comp==="clavier"||S.comp==="souris"){var ac=achCat(S.comp);return '<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre ce que je dois avoir.</p>'+palSeg()+seg(CP,S.comp,"comp")+'<div class="note">'+ac.why+'</div>'+achList(S.comp)}var it=item(p,S.comp),m=C.ma.filter(function(c){return c.id===MAPMA[S.comp]})[0];var x=pr(it);
   var h='<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre ce que je dois avoir.</p>'+palSeg()+seg(CP,S.comp,"comp");
   h+='<div class="vs"><div class="c"><small>Actuel</small><b>'+(S.comp==="gpu"?C.ma[1].val:S.comp==="psu"?C.ma[2].val:m.val)+'</b><span class="mute small">'+(S.comp==="gpu"?C.ma[1].detail:S.comp==="psu"?C.ma[2].detail:m.detail)+'</span></div><div class="c t"><small>Cible</small><b>'+it.n+'</b><span class="mute small">'+it.s+'</span></div></div>';
   h+='<div class="card" style="margin-top:12px"><div class="price-line" style="margin-top:0"><span class="big">'+(it.inconnu?'À relever':it.lo===it.hi?eur(x.lo):"env. "+eur(it.lo)+" à "+eur(it.hi))+'</span><span class="pill '+(x.live?"good":"mid")+'">'+(x.live?"Relevé "+ago(x.checked):"Prix du document")+'</span></div>'+
   (S.comp==='gpu'?gpuInput(p):'')+(it.w?'<div class="note">⚠ '+it.w+'</div>':'')+(it.u?'<a class="btn" href="'+it.u+'" target="_blank" rel="noopener">Voir l\'offre →</a>':'<p class="mute small" style="margin-top:12px">'+(S.comp==='gpu'?'Aucune offre neuve en stock trouvée chez Alternate, LDLC, Materiel.net et Grosbill : saisis le prix que tu trouves ailleurs.':'Pas encore choisi : à chercher.')+'</p>')+'</div>';
   var al=S.comp==="gpu"&&p.alt;if(al)h+='<div class="card" style="margin-top:12px"><div class="mute small">Alternative</div><b>'+al.n+'</b> · '+eur(prAlt(al))+'<p class="mute small" style="margin:4px 0">'+al.s+'. '+al.note+'</p><a class="lnk" href="'+al.u+'" target="_blank" rel="noopener">Voir →</a></div>';
   var tips={gpu:"Vérifier la longueur de la carte dans le boîtier. "+G(S.card).vram+" Go de mémoire vidéo ("+G(S.card).type+"), "+G(S.card).w+" W.",psu:"Puissance recommandée par le fabricant : "+G(S.card).psu+" W minimum pour cette carte.",case:"Mesurer la hauteur maximale de ventirad et la longueur maximale de carte avant de commander.",cooler:"Le Peerless Assassin mesure 155 mm de haut : à comparer à la limite du boîtier.",fans:"Pack de 5 : prévoir le sens du flux (entrée devant, sortie derrière et dessus).",paste:"Refaire la pâte lors du changement de ventirad."};
-  return h+'<div class="note ok">'+tips[S.comp]+'</div>'}
+  return h+'<div class="note ok">'+tips[S.comp]+'</div>'+((S.comp==="case"||S.comp==="cooler")?achList(S.comp==="case"?"boitier":"ventirad"):"")}
 function prAlt(a){var r=P.items[a.id];return r&&r.source==="site"?r.price:a.p}
 
 /* ===== Bench ===== */
-function vBench(){var h='<h2>Benchmarks</h2><p class="sub">Cartes proposées et pièces que je garde. Sources du '+C.bench_date+'.</p>'+seg([["cartes","Cartes graphiques"],["gardes","Pièces que je garde"]],S.bsec,"bsec");
+function vBench(){var h='<h2>Benchmarks</h2><p class="sub">Cartes proposées et pièces que je garde. Sources du '+C.bench_date+'.</p>'+seg([["cartes","Cartes graphiques"],["gardes","Pièces que je garde"],["achats","Ventirads, boîtiers, claviers, souris"]],S.bsec,"bsec");
   if(S.bsec==="gardes")return h+vGardes();
+  if(S.bsec==="achats")return h+["ventirad","boitier","clavier","souris"].map(function(i){return '<h2 style="margin-top:20px;font-size:20px">'+achCat(i).n+'</h2>'+achList(i)}).join("");
   var withPerf=C.cartes.filter(function(c){return c.perf!=null}).sort(function(a,b){return b.perf-a.perf}),max=withPerf[0].perf;
   var col=function(c){return c.actuel?"#6b7080":"#8fd3ff"};
   h+='<div class="card"><div class="mute small" style="margin-bottom:6px">Performance relative en jeu 4K · RTX 5070 Ti = 100</div>'+withPerf.map(function(c){
@@ -96,6 +98,7 @@ function vGoulot(){var spec=C.cartes[Math.min(S.gpu,C.cartes.length-1)],g=spec.n
   items.push({t:"Carte graphique",c:gpuBound?(cur?"bad":"mid"):"good",d:gpuBound?(cur?"La carte limite presque tout en "+res.toUpperCase()+" : le processeur attend la GTX 1070.":"En "+res.toUpperCase()+", c'est la carte qui fixe les FPS, pas le processeur. C'est le comportement voulu."):"En "+res.toUpperCase()+" avec la "+g+", le processeur peut commencer à limiter. Règle générale, pas une mesure."});
   items.push({t:"Mémoire vidéo ("+spec.vram+" Go)",c:spec.vram<=8?"bad":spec.vram<16?"mid":"good",d:spec.vram<=8?"8 Go est souvent insuffisant en 4K avec textures élevées : risque de saccades.":spec.vram<16?"12 Go : juste pour le 4K, et sous ton minimum de 16 Go.":"Suffisant pour le 4K sur les jeux actuels."});
   items.push({t:"Alimentation actuelle (750 W)",c:pc,d:"Charge estimée "+load+" W ("+spec.w+" carte + "+C.cpuW+" processeur max + "+C.autresW+" reste) soit "+pct+" % de l'alim. "+(spec.psu>750?"Le fabricant conseille "+spec.psu+" W : à remplacer.":"Marge correcte.")});
+  items.push({t:"Ventirad actuel (Pure Rock Slim 2)",c:"bad",d:"Donné pour ~145 W alors que le processeur monte à "+C.cpuW+" W : il bride le processeur en jeu lourd. Le Peerless Assassin 120 SE (155 mm) règle le problème."});
   items.push({t:"Processeur i5-14600KF",c:"good",d:"14 cœurs, largement suffisant pour le 4K. À surveiller seulement en 1080p avec une carte très rapide."});
   items.push({t:"Mémoire DDR5 32 Go",c:"good",d:"Aucun frein pour le jeu. Vérifie que XMP/EXPO est activé."});
   items.push({t:"Carte mère B760",c:"good",d:"Pas un frein de performance. BIOS à jour : la stabilité des 13e/14e générations est couverte."});
@@ -126,6 +129,14 @@ function vEcrans(){
     return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+e.n+'</b><span class="pill '+(e.tag==="OLED"?"mid":"good")+'">'+e.tag+'</span></div><div class="mute small" style="margin:4px 0 8px">'+e.spec+'</div><p class="mute small" style="margin:0 0 8px">'+e.d+'</p>'+
     '<div class="price-line"><span class="big" style="font-size:24px">'+eur(x.lo)+'</span><span class="small mute">'+(x.live?"relevé "+ago(x.checked):e.s)+'</span></div>'+(x.live&&x.stock===false?'<span class="pill bad">Rupture</span> ':'')+'<a class="btn" href="'+e.u+'" target="_blank" rel="noopener">Voir l\'offre →</a></div>'}).join("")+'</div><div class="note" style="margin-top:14px">Caractéristiques (fréquence, dalle) lues sur la fiche du revendeur. Vérifie la fiche avant d\'acheter : les modèles et les prix changent souvent.</div>'}
 
+
+
+/* ===== Achats : vues partagées ===== */
+function achCat(id){return D.achats.cats.filter(function(c){return c.id===id})[0]}
+function achList(id){var c=achCat(id);if(!c)return "";
+  var rows=c.opts.slice().sort(function(a,b){return a.sans.p-b.sans.p}),max=Math.max.apply(null,rows.map(function(o){return o.sans.p}));
+  return '<div class="card" style="margin-top:12px"><div class="mute small" style="margin-bottom:6px">'+c.n+' : sans carte (barre) et avec carte Illicado</div>'+rows.map(function(o){
+    return '<div><div class="br" style="grid-template-columns:118px 1fr 78px"><span class="nm">'+o.n.replace("Thermalright ","").replace("Logitech ","").replace("G-Lab ","").slice(0,22)+'</span><div class="track"><div class="fill" data-w="'+(o.sans.p/max*100)+'" style="background:linear-gradient(90deg,#8fd3ff88,#8fd3ff)"></div></div><span class="v">'+eur(o.sans.p)+'</span></div><div class="mute small" style="margin:-6px 0 6px 0">'+o.spec+' · '+(o.avec?'avec carte '+eur(o.avec.p)+' ('+o.avec.s.replace(/ \(.*/,"")+')':'pas chez une enseigne Illicado')+'</div></div>'}).join("")+'<div class="mute small">Détail et liens : Prix, onglet Carte Illicado.</div></div>'}
 
 /* ===== Achats : avec / sans carte Illicado ===== */
 function vAchats(){
