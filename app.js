@@ -199,6 +199,13 @@ function head(){var ls=T.updated||null;Object.keys(P.items).forEach(function(k){
 $("tabbar").innerHTML=TABS.map(function(t){return '<button data-t="'+t[0]+'"><svg viewBox="0 0 24 24">'+ICON[t[0]]+'</svg>'+t[1]+'</button>'}).join("");
 $("tabbar").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;save("tab",b.dataset.t);render();window.scrollTo({top:0,behavior:"smooth"})});
 document.querySelector("main").addEventListener("click",function(e){var b=e.target.closest(".seg button");if(!b)return;var v=b.dataset.v;save(b.dataset.k,/^\d+$/.test(v)?+v:v);render()});
+/* Défilement horizontal des menus à la souris : molette, glisser, barre fine */
+(function(){var m=document.querySelector("main"),dr=null,moved=false;
+m.addEventListener("wheel",function(e){var s=e.target.closest(".seg");if(!s||s.scrollWidth<=s.clientWidth+1)return;if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){var before=s.scrollLeft;s.scrollLeft+=e.deltaY;if(s.scrollLeft!==before)e.preventDefault()}},{passive:false});
+m.addEventListener("mousedown",function(e){var s=e.target.closest(".seg");if(!s||e.button!==0||s.scrollWidth<=s.clientWidth+1)return;dr={s:s,x:e.clientX,l:s.scrollLeft};moved=false});
+window.addEventListener("mousemove",function(e){if(!dr)return;var dx=e.clientX-dr.x;if(Math.abs(dx)>4){moved=true;dr.s.classList.add("drag")}if(moved)dr.s.scrollLeft=dr.l-dx});
+window.addEventListener("mouseup",function(){if(dr){var s=dr.s;setTimeout(function(){s.classList.remove("drag")},0);dr=null}});
+})();
 render();head();
 fetch("tarifs.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j){T=j;render();head()}}).catch(function(){});
 fetch("prices.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j){P=j;render();head()}}).catch(function(){});
