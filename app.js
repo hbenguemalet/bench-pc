@@ -2,7 +2,7 @@
 var D=window.BENCH,C=window.BENCH2,$=function(i){return document.getElementById(i)};
 var eur=function(n){return n.toLocaleString("fr-FR",{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2})+"\u00a0€"};
 var ls={get:function(k,d){try{var v=localStorage.getItem("benchpc:"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem("benchpc:"+k,JSON.stringify(v))}catch(e){}}};
-var S={tab:ls.get("tab","config"),card:ls.get("card","RTX 5070 Ti"),comp:ls.get("comp","gpu"),gpu:ls.get("gpu",0),res:ls.get("res","4k"),psec:ls.get("psec","panier"),bsec:ls.get("bsec","cartes"),garde:ls.get("garde","cpu"),resale:ls.get("resale",0)};
+var S={tab:ls.get("tab","config"),card:ls.get("card","RX 9070"),comp:ls.get("comp","gpu"),gpu:ls.get("gpu",0),res:ls.get("res","1440p"),psec:ls.get("psec","panier"),bsec:ls.get("bsec","cartes"),garde:ls.get("garde","cpu"),resale:ls.get("resale",0)};
 var P={items:{},updated:null},T={cartes:{}};
 var COMPS=[["gpu","Carte graphique"],["psu","Alimentation"],["case","Boîtier"],["cooler","Refroidissement"],["fans","Ventilateurs"],["paste","Pâte"]];
 var MAPMA={gpu:"gpu",psu:"psu",case:"case",cooler:"cool",fans:"cool",paste:"cool"};
