@@ -2,7 +2,7 @@
 window.BENCH2 = {
   ma: [
     { id: "cpu", nom: "Processeur", val: "Intel Core i5-14600KF", detail: "14 cœurs (6 P + 8 E), puissance max 181 W", statut: "garde", note: "Suffisant pour le 4K : le GPU est le facteur limitant." },
-    { id: "gpu", nom: "Carte graphique", val: "GTX 1070 · 8 Go GDDR5", detail: "150 W, architecture Pascal (2016), sans DLSS ni ray tracing matériel", statut: "change", note: "Remplacée par la RX 9070 (16 Go, 220 W) : très à l'aise en 1440p, 4K possible avec FSR." },
+    { id: "gpu", nom: "Carte graphique", val: "GTX 1070 · 8 Go GDDR5", detail: "150 W, architecture Pascal (2016), sans DLSS ni ray tracing matériel", statut: "change", note: "Remplacée par la RX 9070 (16 Go, 220 W) : très à l'aise en 1440p, 4K possible avec FSR. Souvent moins chère en Allemagne (voir Objectif, Pièces et Prix)." },
     { id: "psu", nom: "Alimentation", val: "Corsair CX750 · 750 W", detail: "Suffisante pour la RX 9070 (650 W conseillés) et même une 9070 XT ou une RTX 5070 Ti (750 W) ; trop juste pour une 5080 ou plus", statut: "garde", note: "À remplacer seulement avec une RTX 5080 (850 W) ou une 5090 (1000 W)." },
     { id: "ram", nom: "Mémoire", val: "Corsair Vengeance DDR5-6000 · 2×16 Go", detail: "32 Go, 6000 MHz, CL36 : largement suffisant pour le jeu", statut: "garde", note: "Pas de changement. Vérifie juste que le profil XMP est activé dans le BIOS." },
     { id: "mb", nom: "Carte mère", val: "Chipset B760", detail: "BIOS à jour (stabilité des 13e/14e générations)", statut: "garde", note: "Rien à faire." },

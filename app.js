@@ -52,6 +52,7 @@ function vObjectif(){var p=pal(),t=total(p);var r=S.resale;var net={lo:Math.max(
   (r?'<div class="row2"><span>Total après revente</span><span class="r"><b>'+tl(p,net)+'</b></span></div>':'')+'</div>'+
   '<h2 style="margin-top:26px;font-size:20px">À acheter</h2><div class="grid">'+p.items.map(function(it){var x=pr(it);
     return '<div class="card"><div class="mute small">'+it.k+'</div><b style="font-size:17px">'+it.n+'</b><div class="price-line"><span class="big" style="font-size:24px">'+(it.inconnu?'À relever':it.lo===it.hi?eur(x.lo):"env. "+eur(it.lo)+" à "+eur(it.hi))+'</span><span class="small mute">'+(x.live?"relevé "+ago(x.checked):it.s)+'</span></div></div>'}).join("")+'</div>'+
+  deBlock([S.card],"Ta carte en Allemagne")+
   '<h2 style="margin-top:26px;font-size:20px">Je garde</h2><div class="card">'+D.gardes.map(function(g){return '<div class="row2"><span><b>'+g[0]+'</b><br><span class="mute small">'+g[2]+'</span></span><span class="r">'+g[1]+'</span></div>'}).join("")+'</div>'}
 
 /* ===== Pièces ===== */
@@ -62,6 +63,7 @@ function vCompo(){var p=pal(),CP=COMPS.filter(function(c){return item(p,c[0])}).
   h+='<div class="card" style="margin-top:12px"><div class="price-line" style="margin-top:0"><span class="big">'+(it.inconnu?'À relever':it.lo===it.hi?eur(x.lo):"env. "+eur(it.lo)+" à "+eur(it.hi))+'</span><span class="pill '+(x.live?"good":"mid")+'">'+(x.live?"Relevé "+ago(x.checked):"Prix du document")+'</span></div>'+
   (S.comp==='gpu'?gpuInput(p):'')+(it.w?'<div class="note">⚠ '+it.w+'</div>':'')+(it.u?'<a class="btn" href="'+it.u+'" target="_blank" rel="noopener">Voir l\'offre →</a>':'<p class="mute small" style="margin-top:12px">'+(S.comp==='gpu'?'Aucune offre neuve en stock trouvée chez Alternate, LDLC, Materiel.net et Grosbill : saisis le prix que tu trouves ailleurs.':'Pas encore choisi : à chercher.')+'</p>')+'</div>';
   var al=S.comp==="gpu"&&p.alt;if(al)h+='<div class="card" style="margin-top:12px"><div class="mute small">Alternative</div><b>'+al.n+'</b> · '+eur(prAlt(al))+'<p class="mute small" style="margin:4px 0">'+al.s+'. '+al.note+'</p><a class="lnk" href="'+al.u+'" target="_blank" rel="noopener">Voir →</a></div>';
+  if(S.comp==="gpu")h+=deBlock([S.card]);
   var tips={gpu:"Vérifier la longueur de la carte dans le boîtier. "+G(S.card).vram+" Go de mémoire vidéo ("+G(S.card).type+"), "+G(S.card).w+" W.",psu:"Puissance recommandée par le fabricant : "+G(S.card).psu+" W minimum pour cette carte.",case:"Mesurer la hauteur maximale de ventirad et la longueur maximale de carte avant de commander.",cooler:"Le DeepCool AG400 Digital Plus mesure 152,7 mm de haut (limite du boîtier : 165 mm). L'afficheur demande un connecteur USB 2.0 interne libre.",fans:"Pack de 5 : prévoir le sens du flux (entrée devant, sortie derrière et dessus).",paste:"Refaire la pâte lors du changement de ventirad."};
   return h+'<div class="note ok">'+tips[S.comp]+'</div>'+((S.comp==="case"||S.comp==="cooler")?achList(S.comp==="case"?"boitier":"ventirad"):"")}
 function prAlt(a){var r=P.items[a.id];return r&&r.source==="site"?r.price:a.p}
@@ -78,6 +80,7 @@ function vBench(){var h='<h2>Benchmarks</h2><p class="sub">Cartes proposées et 
   '<h2 style="margin-top:26px;font-size:20px">Toutes les cartes</h2><p class="sub">Fiche technique. Aucun prix inventé : ceux des paliers sont plus haut, les autres sont à relever.</p><div class="grid g2">'+C.cartes.map(function(c){
     var low=c.vram<16;return '<div class="card"><div class="top" style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+c.n+'</b>'+(c.actuel?'<span class="pill change">Actuelle</span>':low?'<span class="pill bad">Moins de 16 Go</span>':'<span class="pill good">16 Go ou +</span>')+'</div>'+
     '<div class="row2"><span class="mute">Mémoire</span><span class="r">'+c.vram+' Go '+c.type+'</span></div><div class="row2"><span class="mute">Bus</span><span class="r">'+c.bus+' bits</span></div><div class="row2"><span class="mute">Consommation</span><span class="r">'+c.w+' W</span></div><div class="row2"><span class="mute">Alim conseillée</span><span class="r">'+c.psu+' W</span></div><div class="row2"><span class="mute">Perf. relative</span><span class="r">'+(c.perf!=null?c.perf:"non sourcée")+'</span></div></div>'}).join("")+'</div>'+
+  '<h2 style="margin-top:26px;font-size:20px">En Allemagne</h2>'+deBlock(["RX 9070","RX 9070 XT"],"RX 9070 et 9070 XT")+
   '<h2 style="margin-top:26px;font-size:20px">Sources</h2><div class="card">'+C.sources.map(function(x){return '<div class="row2"><a class="lnk" href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a></div>'}).join("")+'</div>';return h}
 function vGardes(){var sel=C.gardes.filter(function(g){return g.id===S.garde})[0]||C.gardes[0];
   var order=C.gardes.slice().sort(function(a,b){return a.prio-b.prio});
@@ -117,6 +120,7 @@ function vPrix(){if(S.psec==='bench')return vTarifs();if(S.psec==='ecrans')retur
     var st=x.live?'<span class="pill good">Relevé '+ago(x.checked)+'</span>':'<span class="pill mid">Document</span>';
     return '<div class="row2"><span><b>'+it.k+'</b><br><span class="mute small">'+it.n+'</span><br>'+st+(x.live&&x.stock===false?' <span class="pill bad">Rupture</span>':'')+'</span><span class="r"><b>'+(it.inconnu?'À relever':it.lo===it.hi?eur(x.lo):eur(it.lo)+" – "+eur(it.hi))+'</b>'+(d?'<br><span class="delta '+(d<0?"dn":"up")+' small">'+(d<0?"":"+")+eur(Math.round(d*100)/100)+' vs doc</span>':'')+(it.u?'<br><a class="lnk small" href="'+it.u+'" target="_blank" rel="noopener">Voir →</a>':'')+'</span></div>'}).join("")+
   '<div class="row2"><b>Total</b><span class="r"><b>'+tl(p,total(p))+'</b></span></div></div>';
+  h+=deBlock([S.card],"Ta carte en Allemagne");
   if(deals.length)h+='<div class="note ok"><b>Baisse détectée</b><br>'+deals.map(function(d){return d[0].k+" : "+eur(d[1])+" au lieu de "+eur(d[2])}).join("<br>")+'</div>';
   h+='<h2 style="margin-top:26px;font-size:20px">Bons plans</h2><div class="grid">'+D.bonsPlans.map(function(b){return '<div class="card"><span class="pill '+(b.warn?"bad":"good")+'">'+b.tag+'</span><b style="display:block;margin:10px 0 4px;font-size:17px">'+b.t+'</b><span class="big" style="font-size:26px">'+b.p+'</span><p class="mute small" style="margin-top:6px">'+b.d+'</p>'+(b.u?'<a class="lnk small" href="'+b.u+'" target="_blank" rel="noopener">Voir l\'offre →</a>':'')+'</div>'}).join("")+'</div>';
   return h}
@@ -130,6 +134,12 @@ function vEcrans(){
     '<div class="price-line"><span class="big" style="font-size:24px">'+eur(x.lo)+'</span><span class="small mute">'+(x.live?"relevé "+ago(x.checked):e.s)+'</span></div>'+(x.live&&x.stock===false?'<span class="pill bad">Rupture</span> ':'')+'<a class="btn" href="'+e.u+'" target="_blank" rel="noopener">Voir l\'offre →</a></div>'}).join("")+'</div><div class="note" style="margin-top:14px">Caractéristiques (fréquence, dalle) lues sur la fiche du revendeur. Vérifie la fiche avant d\'acheter : les modèles et les prix changent souvent.</div>'}
 
 
+
+/* ===== Offres allemandes : bloc réutilisable ===== */
+function deBlock(names,title){
+  var rows=D.de.cartes.filter(function(x){return names.indexOf(x.carte)>=0}).sort(function(a,b){return a.p-b.p});if(!rows.length)return "";
+  return '<div class="card" style="margin-top:12px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+(title||"En Allemagne")+'</b><span class="pill mid">indicatif</span></div><div class="mute small" style="margin:2px 0 8px">TVA allemande comprise, frais de port et TVA française éventuelle en plus. Relevé du '+D.de.releve+'.</div>'+rows.map(function(x){var fr=(T.cartes&&T.cartes[x.carte]?T.cartes[x.carte].offres:[]).filter(function(o){return o.meilleur}).map(function(o){return o.meilleur.prix}).sort(function(a,b){return a-b})[0],df=fr?Math.round(x.p-fr):null;
+    return '<div class="row2"><span><b>'+x.n+'</b><br><span class="mute small">'+x.carte+' · '+x.s+' · '+x.d+'</span></span><span class="r"><b>'+eur(x.p)+'</b>'+(df!==null?'<br><span class="delta '+(df<0?"dn":"up")+' small">'+(df<0?"":"+")+eur(df)+' vs France</span>':'')+'<br><a class="lnk small" href="'+x.u+'" target="_blank" rel="noopener">Voir →</a></span></div>'}).join("")+'</div>'}
 
 /* ===== Achats : vues partagées ===== */
 function achCat(id){return D.achats.cats.filter(function(c){return c.id===id})[0]}
