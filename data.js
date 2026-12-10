@@ -75,6 +75,17 @@ window.BENCH = {
       ] }
     ]
   },
+  de: {
+    releve: "10/12/2026",
+    cartes: [
+      { carte: "RX 9070", n: "Gigabyte Radeon RX 9070 Gaming 16G", p: 760.9, s: "Geizhals (comparateur)", d: "relevé du 06/11", u: "https://geizhals.de/gigabyte-radeon-rx-9070-gaming-16g-gv-r9070gaming-16gd-a3650651.html" },
+      { carte: "RX 9070", n: "Gigabyte Radeon RX 9070 Gaming OC 16G", p: 811.25, s: "Geizhals (comparateur)", d: "relevé récent, daté de fin 2026", u: "https://geizhals.de/gigabyte-radeon-rx-9070-gaming-oc-16g-gv-r9070gaming-oc-16gd-a3430841.html" },
+      { carte: "RX 9070", n: "ASRock Radeon RX 9070 Challenger 16GB", p: 825.94, s: "Geizhals (comparateur)", d: "relevé du 09/11", u: "https://geizhals.de/asrock-radeon-rx-9070-challenger-16gb-a3430118.html" },
+      { carte: "RX 9070 XT", n: "XFX Swift Radeon RX 9070 XT Triple Fan", p: 949.9, s: "Geizhals (comparateur)", d: "relevé du 10/12", u: "https://geizhals.de/xfx-swift-radeon-rx-9070-xt-triple-fan-gaming-edition-rx-97tswf3b9-a3431083.html" },
+      { carte: "RX 9070 XT", n: "XFX Swift Radeon RX 9070 XT Triple Fan", p: 1059, s: "Mindfactory", d: "vu dans une recherche", u: "https://www.mindfactory.de/Produkte/AMD_Radeon_9000_Series" },
+      { carte: "RX 9070 XT", n: "XFX Swift Radeon RX 9070 XT Triple Fan", p: 1079, s: "Caseking", d: "ta fiche, vu dans une recherche", u: "https://www.caseking.de/xfx-swift-radeon-rx-9070-xt-triple-fan-gaming-edition-16384-mb-gddr6/GCXF-166.html" }
+    ]
+  },
   bonsPlans: [
     { t: "Le moins cher : Zotac RTX 5070 Ti SOLID OC SFF", p: "1 385 €", d: "En stock chez Alternate. Soit 168 € de moins que la MSI du palier 1.", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5070-Ti-SOLID-OC-SFF-Carte-graphique/html/product/100123137", tag: "Bon plan" },
     { t: "Alternative 5080 : ASUS PRIME RTX 5080 OC", p: "2 205 €", d: "En stock chez Alternate, pour comparer avec la Zotac à 1 939 €.", u: "https://www.alternate.fr/ASUS/PRIME-GeForce-RTX-5080-OC-Carte-graphique/html/product/100108203", tag: "Option" },
