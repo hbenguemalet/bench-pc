@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:59:02Z",
+ "updated": "2026-12-10T05:46:33Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -46,7 +46,7 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 4,
+     "nb": 5,
      "nb_stock": 4,
      "meilleur": {
       "nom": "MSI ! MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
@@ -79,9 +79,9 @@
      "nb": 14,
      "nb_stock": 9,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 EAGLE OC ICE SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 1099.95,
-      "url": "https://www.ldlc.com/fiche/PB00671747.html"
+      "nom": "Gainward GeForce RTX 5070 Python III OC - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 1149.95,
+      "url": "https://www.ldlc.com/fiche/PB00669923.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -103,11 +103,11 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 6,
+     "nb_stock": 5,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
+      "nom": "Asus PRIME GeForce RTX 5070 12GB GDDR7 OC Edition",
       "prix": 999.99,
-      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-151718"
+      "url": "https://www.grosbill.com/asus-prime-geforce-rtx-5070-12gb-gddr7-oc-edition-151450"
      },
      "moins_cher_hors_stock": null
     }
@@ -293,7 +293,7 @@
      "lu": true,
      "erreur": null,
      "nb": 18,
-     "nb_stock": 9,
+     "nb_stock": 8,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 1739.95,
@@ -349,7 +349,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 16,
+     "nb_stock": 15,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 2229.95,
@@ -394,9 +394,9 @@
      "nb": 9,
      "nb_stock": 8,
      "meilleur": {
-      "nom": "SAPPHIRE Radeon RX 9060 XT PULSE 16 Go OC, Carte graphique",
-      "prix": 830.0,
-      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9060-XT-PULSE-16-Go-OC-Carte-graphique/html/product/100132222"
+      "nom": "SAPPHIRE Radeon RX 9060 XT PURE 16 Go OC, Carte graphique",
+      "prix": 699.0,
+      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9060-XT-PURE-16-Go-OC-Carte-graphique/html/product/100132218"
      },
      "moins_cher_hors_stock": null
     },
@@ -503,7 +503,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 31,
+     "nb": 32,
      "nb_stock": 22,
      "meilleur": {
       "nom": "SAPPHIRE Radeon RX 9070 XT Pulse, Carte graphique",
@@ -559,9 +559,13 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 0,
-     "nb_stock": 0,
-     "meilleur": null,
+     "nb": 1,
+     "nb_stock": 1,
+     "meilleur": {
+      "nom": "PowerColor Radeon RX 7900 XT Hellhound 20GB OC Spectral White 20GB Remis à neuf, Carte graphique",
+      "prix": 807.0,
+      "url": "https://www.alternate.fr/PowerColor/Radeon-RX-7900-XT-Hellhound-20GB-OC-Spectral-White-20GB-Remis-à-neuf-Carte-graphique/html/product/100235161"
+     },
      "moins_cher_hors_stock": null
     },
     {
@@ -639,8 +643,8 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 24,
-     "nb_stock": 8,
+     "nb": 32,
+     "nb_stock": 14,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
       "prix": 8106.0,
