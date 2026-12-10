@@ -108,7 +108,7 @@ function vGoulot(){var spec=C.cartes[Math.min(S.gpu,C.cartes.length-1)],g=spec.n
   items.map(function(i){return '<div class="verdict"><span class="pill '+i.c+'">'+lab[i.c]+'</span><div><b>'+i.t+'</b>'+i.d+'</div></div>'}).join("")}
 
 /* ===== Prix ===== */
-function vPrix(){if(S.psec==='bench')return vTarifs();if(S.psec==='ecrans')return vEcrans();var p=pal();var rows=p.items.slice();var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"]],S.psec,"psec")+'<p class="sub">'+(live()?"Relevé automatique toutes les heures, quand les sites répondent.":"Pour l'instant : prix du document du "+D.releve+". Le relevé automatique n'a pas encore lu de page.")+'</p>'+palSeg();
+function vPrix(){if(S.psec==='bench')return vTarifs();if(S.psec==='ecrans')return vEcrans();if(S.psec==='achats')return vAchats();var p=pal();var rows=p.items.slice();var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"],["achats","Carte Illicado"]],S.psec,"psec")+'<p class="sub">'+(live()?"Relevé automatique toutes les heures, quand les sites répondent.":"Pour l'instant : prix du document du "+D.releve+". Le relevé automatique n'a pas encore lu de page.")+'</p>'+palSeg();
   var deals=[];
   h+='<div class="card">'+rows.map(function(it){var x=pr(it),r=P.items[it.id]||{},ref=(r.ref||it.lo)*(it.q||1);var d=x.live&&it.lo===it.hi?x.lo-ref:0;if(d<=-ref*0.03)deals.push([it,x.lo,ref]);
     var st=x.live?'<span class="pill good">Relevé '+ago(x.checked)+'</span>':'<span class="pill mid">Document</span>';
@@ -120,15 +120,42 @@ function vPrix(){if(S.psec==='bench')return vTarifs();if(S.psec==='ecrans')retur
 
 /* ===== Écrans 1440p ===== */
 function vEcrans(){
-  var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"]],S.psec,"psec")+'<p class="sub">Écrans 27 pouces 1440p pour ton PC : une carte capable de 4K y tourne très au-dessus de 100 FPS. Prix relevés automatiquement toutes les heures.</p>';
+  var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"],["achats","Carte Illicado"]],S.psec,"psec")+'<p class="sub">Écrans 27 pouces 1440p pour ton PC : une carte capable de 4K y tourne très au-dessus de 100 FPS. Prix relevés automatiquement toutes les heures.</p>';
   var rows=D.ecrans.map(function(e){return {e:e,x:pr(e.lo!==undefined?e:{id:e.id,lo:e.p,hi:e.p})}}).sort(function(a,b){return a.x.lo-b.x.lo});
   return h+'<div class="grid g2">'+rows.map(function(r){var e=r.e,x=r.x;
     return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+e.n+'</b><span class="pill '+(e.tag==="OLED"?"mid":"good")+'">'+e.tag+'</span></div><div class="mute small" style="margin:4px 0 8px">'+e.spec+'</div><p class="mute small" style="margin:0 0 8px">'+e.d+'</p>'+
     '<div class="price-line"><span class="big" style="font-size:24px">'+eur(x.lo)+'</span><span class="small mute">'+(x.live?"relevé "+ago(x.checked):e.s)+'</span></div>'+(x.live&&x.stock===false?'<span class="pill bad">Rupture</span> ':'')+'<a class="btn" href="'+e.u+'" target="_blank" rel="noopener">Voir l\'offre →</a></div>'}).join("")+'</div><div class="note" style="margin-top:14px">Caractéristiques (fréquence, dalle) lues sur la fiche du revendeur. Vérifie la fiche avant d\'acheter : les modèles et les prix changent souvent.</div>'}
 
+
+/* ===== Achats : avec / sans carte Illicado ===== */
+function vAchats(){
+  var A=D.achats,h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"],["achats","Carte Illicado"]],S.psec,"psec");
+  function mn(o,k){return o[k]?o[k].p:null}
+  function best(c,k){var b=null;c.opts.forEach(function(o){var p=mn(o,k);if(p!==null&&(b===null||p<b))b=p});return b}
+  var rec={ventirad:"Peerless Assassin 120 SE",boitier:"Montech X5",clavier:"Keyz Titanium HE",souris:"Logitech G203"};
+  h+='<p class="sub">Prix relevés le '+A.releve+' (photos du moment, à revérifier sur la fiche). « Avec carte » = uniquement les enseignes Illicado en ligne (Amazon.fr, Boulanger, Cdiscount, Fnac, Électro Dépôt) ; Darty et Gamecash sont en magasin seulement.</p>';
+  h+='<div class="card"><b>Que prendre en premier ?</b>'+
+   '<div class="verdict"><span class="pill bad">1</span><div><b>Ventirad</b>Ton Slim 2 bride le processeur (145 W annoncés pour 181 W demandés). Le plus utile pour la même somme.</div></div>'+
+   '<div class="verdict"><span class="pill mid">2</span><div><b>Boîtier</b>Il faut surtout du flux d\'air et de la place pour la RX 9070. Le X5 à 45,90 € fait le travail, inutile de payer plus.</div></div>'+
+   '<div class="verdict"><span class="pill good">3</span><div><b>Clavier</b>Confort et plaisir, pas de gain de performance.</div></div>'+
+   '<div class="verdict"><span class="pill good">4</span><div><b>Souris</b>Tu t\'en fiches : la moins chère RGB suffit.</div></div></div>';
+  var tK=best(A.cats[2],"avec"),sK=A.cats[2].opts[1],g=sK.avec.p,m=A.cats[3].opts[0].avec.p,v=A.cats[0].opts[0].avec.p,b=A.cats[1].opts[0].sans.p;
+  var s0=A.cats[0].opts[0].sans.p+b+A.cats[2].opts[1].sans.p+A.cats[3].opts[0].sans.p,s1=g+m+v,r2=Math.round((A.carte-s1)*100)/100;
+  h+='<div class="grid g2" style="margin-top:14px"><div class="card"><span class="pill mid">Sans carte</span><b style="display:block;margin:8px 0 4px;font-size:17px">Tout au meilleur prix</b><span class="big" style="font-size:26px">'+eur(Math.round(s0*100)/100)+'</span><p class="mute small" style="margin-top:6px">Peerless Assassin '+eur(A.cats[0].opts[0].sans.p)+' + Montech X5 '+eur(b)+' + Keyz Titanium HE '+eur(A.cats[2].opts[1].sans.p)+' + G203 '+eur(A.cats[3].opts[0].sans.p)+'. Plusieurs boutiques à commander.</p></div>'+
+  '<div class="card"><span class="pill good">Avec la carte ('+eur(A.carte)+')</span><b style="display:block;margin:8px 0 4px;font-size:17px">Carte sur clavier + souris + ventirad</b><span class="big" style="font-size:26px">'+eur(Math.round((s1)*100)/100)+' sur la carte</span><p class="mute small" style="margin-top:6px">Keyz Titanium HE '+eur(g)+' + G203 '+eur(m)+' + Peerless '+eur(v)+' (Cdiscount). Reste '+eur(r2)+' sur la carte. Tu paies seulement le boîtier : <b>'+eur(b)+'</b> en vrai argent, au lieu de '+eur(Math.round(s0*100)/100)+'.</p></div></div>';
+  h+='<div class="note" style="margin-top:14px"><b>Le boîtier se prend en argent réel</b><br>Presque aucun boîtier bon marché n\'est vendu par les enseignes Illicado, à part le Lancool 216 à 96 €. Le X5 à 45,90 € chez Alternate est bien plus intéressant, donc la carte va sur le ventirad, le clavier et la souris.</div>';
+  A.cats.forEach(function(c){
+    var bs=best(c,"sans"),ba=best(c,"avec");
+    h+='<h2 style="margin-top:26px;font-size:20px">'+c.n+'</h2><p class="mute small" style="margin:0 0 10px">'+c.why+'</p><div class="grid g2">'+c.opts.map(function(o){
+      return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+o.n+'</b><span class="pill good">'+o.tag+'</span></div><div class="mute small" style="margin:4px 0 6px">'+o.spec+'</div><p class="mute small" style="margin:0 0 8px">'+o.d+'</p>'+
+      '<div class="row2"><span><b>Sans carte</b><br><span class="mute small">'+o.sans.s+'</span></span><span class="r"><b>'+eur(o.sans.p)+'</b>'+(o.sans.p===bs?'<br><span class="delta dn small">le moins cher</span>':'')+'<br><a class="lnk small" href="'+o.sans.u+'" target="_blank" rel="noopener">Voir →</a></span></div>'+
+      (o.avec?'<div class="row2"><span><b>Avec carte Illicado</b><br><span class="mute small">'+o.avec.s+(o.avec.note?' · '+o.avec.note:'')+'</span></span><span class="r"><b>'+eur(o.avec.p)+'</b>'+(o.avec.p===ba?'<br><span class="delta dn small">le moins cher</span>':'')+'<br><a class="lnk small" href="'+o.avec.u+'" target="_blank" rel="noopener">Voir →</a></span></div>':'<div class="row2"><span><b>Avec carte Illicado</b></span><span class="r mute">Pas trouvé dans une enseigne partenaire</span></div>')+'</div>'}).join("")+'</div>'});
+  h+='<div class="note" style="margin-top:14px">Les prix « avec carte » viennent des résultats de recherche des enseignes (leurs sites bloquent la lecture automatique), ils ne sont donc pas relevés toutes les heures. Sur Cdiscount et Amazon, vérifie que le vendeur est l\'enseigne elle-même : les vendeurs tiers peuvent être exclus des conditions de la carte.</div>';
+  return h}
+
 /* ===== Bench tarifaire ===== */
 function vTarifs(){
-  var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"]],S.psec,"psec");
+  var h='<h2>Prix</h2>'+seg([["panier","Mon panier"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"],["achats","Carte Illicado"]],S.psec,"psec");
   if(!T.updated)return h+'<div class="note">Le relevé tarifaire n\'est pas encore disponible.</div>';
   var rows=C.cartes.filter(function(c){return !c.actuel}).map(function(c){var e=T.cartes[c.n],offs=e?e.offres:[];
     var ok=offs.filter(function(o){return o.meilleur}).sort(function(x,y){return x.meilleur.prix-y.meilleur.prix});
