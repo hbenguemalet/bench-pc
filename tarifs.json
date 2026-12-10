@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:46:33Z",
+ "updated": "2026-12-10T20:29:01Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 12,
+     "nb": 11,
      "nb_stock": 8,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -33,12 +33,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 13,
-     "nb_stock": 3,
+     "nb": 11,
+     "nb_stock": 1,
      "meilleur": {
-      "nom": "Gainward GeForce RTX 5060 Ti Ghost OC 16 Go - Occasion",
-      "prix": 917.95,
-      "url": "https://www.materiel.net/produit/202601080066.html"
+      "nom": "Gigabyte GeForce RTX 5060 Ti AERO OC 16G",
+      "prix": 1099.95,
+      "url": "https://www.materiel.net/produit/202504090021.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -47,7 +47,7 @@
      "lu": true,
      "erreur": null,
      "nb": 5,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "MSI ! MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
       "prix": 969.99,
@@ -89,12 +89,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 16,
-     "nb_stock": 6,
+     "nb": 12,
+     "nb_stock": 2,
      "meilleur": {
-      "nom": "Gainward GeForce RTX 5070 Python III - Occasion",
-      "prix": 1007.96,
-      "url": "https://www.materiel.net/produit/202506040007.html"
+      "nom": "Gigabyte GeForce RTX 5070 AERO OC 12G",
+      "prix": 1189.95,
+      "url": "https://www.materiel.net/produit/202503030095.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -103,7 +103,7 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 5,
+     "nb_stock": 4,
      "meilleur": {
       "nom": "Asus PRIME GeForce RTX 5070 12GB GDDR7 OC Edition",
       "prix": 999.99,
@@ -293,7 +293,7 @@
      "lu": true,
      "erreur": null,
      "nb": 18,
-     "nb_stock": 8,
+     "nb_stock": 9,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 1739.95,
@@ -305,12 +305,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 20,
-     "nb_stock": 3,
+     "nb": 18,
+     "nb_stock": 1,
      "meilleur": {
-      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC - Occasion",
-      "prix": 1487.46,
-      "url": "https://www.materiel.net/produit/202505260080.html"
+      "nom": "Gigabyte AORUS GeForce RTX 5070 Ti INFINITY 16G",
+      "prix": 1879.95,
+      "url": "https://www.materiel.net/produit/202609300009.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -319,7 +319,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 3,
+     "nb_stock": 2,
      "meilleur": {
       "nom": "Asus PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition",
       "prix": 1649.9,
@@ -338,9 +338,9 @@
      "nb": 34,
      "nb_stock": 11,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
-      "prix": 2036.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
+      "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
+      "prix": 2076.0,
+      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363"
      },
      "moins_cher_hors_stock": null
     },
@@ -349,7 +349,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 15,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 2229.95,
@@ -361,12 +361,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 22,
-     "nb_stock": 8,
+     "nb": 21,
+     "nb_stock": 7,
      "meilleur": {
-      "nom": "Gainward GeForce RTX 5080 Python III - Occasion",
-      "prix": 1687.46,
-      "url": "https://www.materiel.net/produit/202611190025.html"
+      "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G",
+      "prix": 2229.95,
+      "url": "https://www.materiel.net/produit/202609150197.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -417,12 +417,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 4,
-     "nb_stock": 2,
+     "nb": 3,
+     "nb_stock": 1,
      "meilleur": {
-      "nom": "Gigabyte Radeon RX 9060 XT GAMING OC 16G - Occasion",
-      "prix": 890.95,
-      "url": "https://www.materiel.net/produit/202507100045.html"
+      "nom": "Asus Prime Radeon RX 9060 XT 16G GDDR6 OC Edition",
+      "prix": 1016.45,
+      "url": "https://www.materiel.net/produit/202609070019.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -447,12 +447,12 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 10,
-     "nb_stock": 7,
+     "nb": 5,
+     "nb_stock": 3,
      "meilleur": {
-      "nom": "SAPPHIRE PULSE RX 9070 GRE OC, Carte graphique",
-      "prix": 828.0,
-      "url": "https://www.alternate.fr/SAPPHIRE/PULSE-RX-9070-GRE-OC-Carte-graphique/html/product/100201682"
+      "nom": "ASUS PRIME Radeon RX 9070 OC, Carte graphique",
+      "prix": 1032.0,
+      "url": "https://www.alternate.fr/ASUS/PRIME-Radeon-RX-9070-OC-Carte-graphique/html/product/100108588"
      },
      "moins_cher_hors_stock": null
     },
@@ -473,25 +473,25 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 6,
-     "nb_stock": 2,
-     "meilleur": {
-      "nom": "Sapphire NITRO+ AMD Radeon RX 9070 - Occasion",
-      "prix": 862.46,
-      "url": "https://www.materiel.net/produit/202611200009.html"
-     },
-     "moins_cher_hors_stock": null
+     "nb": 4,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": {
+      "nom": "ASRock AMD Radeon RX 9070 Challenger 16GB",
+      "prix": 1129.95,
+      "url": "https://www.materiel.net/produit/202501090009.html"
+     }
     },
     {
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 9,
-     "nb_stock": 2,
+     "nb": 6,
+     "nb_stock": 1,
      "meilleur": {
-      "nom": "Gigabyte Radeon RX 9070 GRE GAMING OC 12G",
-      "prix": 849.99,
-      "url": "https://www.grosbill.com/gigabyte-radeon-rx-9070-gre-gaming-oc-12g-168164"
+      "nom": "Gigabyte Radeon RX 9070 GAMING OC 16G",
+      "prix": 1169.9,
+      "url": "https://www.grosbill.com/gigabyte-radeon-rx-9070-gaming-oc-16g-150374"
      },
      "moins_cher_hors_stock": null
     }
@@ -503,8 +503,8 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 32,
-     "nb_stock": 22,
+     "nb": 31,
+     "nb_stock": 23,
      "meilleur": {
       "nom": "SAPPHIRE Radeon RX 9070 XT Pulse, Carte graphique",
       "prix": 1138.0,
@@ -529,12 +529,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 19,
-     "nb_stock": 13,
+     "nb": 9,
+     "nb_stock": 3,
      "meilleur": {
-      "nom": "Asus Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 - Occasion",
-      "prix": 1109.96,
-      "url": "https://www.materiel.net/produit/202611030077.html"
+      "nom": "ASRock AMD Radeon RX 9070 XT Challenger 16GB",
+      "prix": 1349.95,
+      "url": "https://www.materiel.net/produit/202511190089.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -559,13 +559,9 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 1,
-     "nb_stock": 1,
-     "meilleur": {
-      "nom": "PowerColor Radeon RX 7900 XT Hellhound 20GB OC Spectral White 20GB Remis à neuf, Carte graphique",
-      "prix": 807.0,
-      "url": "https://www.alternate.fr/PowerColor/Radeon-RX-7900-XT-Hellhound-20GB-OC-Spectral-White-20GB-Remis-à-neuf-Carte-graphique/html/product/100235161"
-     },
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
      "moins_cher_hors_stock": null
     },
     {
@@ -644,7 +640,7 @@
      "lu": true,
      "erreur": null,
      "nb": 32,
-     "nb_stock": 14,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
       "prix": 8106.0,
