@@ -16,32 +16,29 @@ window.BENCH = {
     { nom: "RTX 5090", vram: 32, type: "GDDR7", bus: 512, w: 575 }
   ],
   paliers: [
-    { id: 1, nom: "RTX 5070 Ti", sous: "16 Go · le bon rapport", cible: "~1 720 €", accent: "#8fd3ff",
+    { id: 1, nom: "RTX 5070 Ti", sous: "16 Go · le bon rapport", cible: "~1 660 €", accent: "#8fd3ff",
       items: [
         { id: "p1-gpu", k: "Carte graphique", n: "MSI RTX 5070 Ti VENTUS 3X OC (16 Go)", lo: 1553, hi: 1553, s: "en stock, Alternate", u: "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973" },
-        { id: "p1-case", k: "Boîtier", n: "Montech AIR 903 MAX noir (4 ventilateurs 140 mm inclus)", lo: 76.9, hi: 76.9, s: "Alternate, pas en stock au relevé", u: "https://www.alternate.fr/Montech/AIR-903-MAX-bo%C3%AEtier-midi-tower/html/product/100047729" },
+        { id: "p1-case", k: "Boîtier", n: "Montech X5 blanc (4 ventilateurs ARGB inclus)", lo: 45.9, hi: 45.9, s: "en stock, Alternate", u: "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534" },
         { id: "p1-cooler", k: "Refroidissement CPU", n: "Thermalright Peerless Assassin 120 SE ARGB Blanc", lo: 49.99, hi: 49.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html" },
-        { id: "p1-fans", k: "Ventilateurs", n: "Montech HP140 ARGB PWM 140 mm × 3 (2 au-dessus, 1 à l'arrière)", q: 3, lo: 9.99, hi: 9.99, s: "9,99 € pièce, en stock, Alternate", u: "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457" },
         { id: "p1-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null }
       ],
       alt: { id: "p1-alt", n: "Zotac RTX 5070 Ti SOLID OC SFF", p: 1385, s: "en stock, Alternate", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5070-Ti-SOLID-OC-SFF-Carte-graphique/html/product/100123137", note: "Format compact : vérifier la place dans le boîtier." } },
-    { id: 2, nom: "RTX 5080", sous: "16 Go · la puissance", cible: "~2 225 €", accent: "#b9a6ff",
+    { id: 2, nom: "RTX 5080", sous: "16 Go · la puissance", cible: "~2 165 €", accent: "#b9a6ff",
       items: [
         { id: "p2-gpu", k: "Carte graphique", n: "Zotac RTX 5080 SOLID CORE OC (16 Go)", lo: 1939, hi: 1939, s: "en stock, Alternate", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363" },
         { id: "p2-psu", k: "Alimentation", n: "be quiet! Pure Power 12 850 W, 80+ Gold", lo: 119.95, hi: 119.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
-        { id: "p2-case", k: "Boîtier", n: "Montech AIR 903 MAX noir (4 ventilateurs 140 mm inclus)", lo: 76.9, hi: 76.9, s: "Alternate, pas en stock au relevé", u: "https://www.alternate.fr/Montech/AIR-903-MAX-bo%C3%AEtier-midi-tower/html/product/100047729" },
+        { id: "p2-case", k: "Boîtier", n: "Montech X5 blanc (4 ventilateurs ARGB inclus)", lo: 45.9, hi: 45.9, s: "en stock, Alternate", u: "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534" },
         { id: "p2-cooler", k: "Refroidissement CPU", n: "Thermalright Peerless Assassin 120 SE ARGB Blanc", lo: 49.99, hi: 49.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html" },
-        { id: "p2-fans", k: "Ventilateurs", n: "Montech HP140 ARGB PWM 140 mm × 3 (2 au-dessus, 1 à l'arrière)", q: 3, lo: 9.99, hi: 9.99, s: "9,99 € pièce, en stock, Alternate", u: "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457" },
         { id: "p2-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null }
       ],
       alt: { id: "p2-alt", n: "ASUS PRIME RTX 5080 OC", p: 2205, s: "en stock, Alternate", u: "https://www.alternate.fr/ASUS/PRIME-GeForce-RTX-5080-OC-Carte-graphique/html/product/100108203", note: "Autre option pour le même budget." } },
-    { id: 3, nom: "RTX 5090", sous: "32 Go · sans limite", cible: "~9 515 €", accent: "#ffb877",
+    { id: 3, nom: "RTX 5090", sous: "32 Go · sans limite", cible: "~9 455 €", accent: "#ffb877",
       items: [
         { id: "p3-gpu", k: "Carte graphique", n: "MSI RTX 5090 VENTUS 3X OC (32 Go)", lo: 9199.99, hi: 9199.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20026881.html" },
         { id: "p3-psu", k: "Alimentation", n: "be quiet! Pure Power 12 1000 W, 80+ Gold", lo: 149.95, hi: 149.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
-        { id: "p3-case", k: "Boîtier", n: "Montech AIR 903 MAX noir (4 ventilateurs 140 mm inclus)", lo: 76.9, hi: 76.9, s: "Alternate, pas en stock au relevé", u: "https://www.alternate.fr/Montech/AIR-903-MAX-bo%C3%AEtier-midi-tower/html/product/100047729" },
+        { id: "p3-case", k: "Boîtier", n: "Montech X5 blanc (4 ventilateurs ARGB inclus)", lo: 45.9, hi: 45.9, s: "en stock, Alternate", u: "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534" },
         { id: "p3-cooler", k: "Refroidissement CPU", n: "Thermalright Peerless Assassin 120 SE ARGB Blanc (AIO 360 mm à chercher)", lo: 49.99, hi: 49.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html" },
-        { id: "p3-fans", k: "Ventilateurs", n: "Montech HP140 ARGB PWM 140 mm × 3 (2 au-dessus, 1 à l'arrière)", q: 3, lo: 9.99, hi: 9.99, s: "9,99 € pièce, en stock, Alternate", u: "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457" },
         { id: "p3-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null }
       ],
       alt: null, msrp: 2099 }
@@ -61,8 +58,8 @@ window.BENCH = {
   verifs: [
     "Le stock et les prix peuvent changer entre le relevé et la commande.",
     "Vérifier la longueur de la carte graphique et de l'alimentation par rapport au boîtier.",
-    "Le Peerless Assassin mesure 155 mm de haut : le Montech Air 903 Max accepte 180 mm, ça passe.",
-    "Le Montech Air 903 Max noir n'était pas en stock chez Alternate au dernier relevé (le blanc coûte 90,90 €) : surveille le retour en stock.",
+    "Le Peerless Assassin mesure 155 mm de haut : le Montech X5 accepte 165 mm, ça passe.",
+    "Le Montech X5 vient avec 3 ventilateurs ARGB de 140 mm devant et 1 de 120 mm derrière : tes Pure Wings 2 peuvent aller au-dessus (3 × 120 mm ou 2 × 140 mm).",
     "Dépoussiérer filtres et ventilateurs, et contrôler les températures avec HWiNFO avant et après."
   ]
 };

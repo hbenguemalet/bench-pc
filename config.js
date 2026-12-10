@@ -6,7 +6,7 @@ window.BENCH2 = {
     { id: "psu", nom: "Alimentation", val: "Corsair CX750 · 750 W", detail: "Suffisante pour une RTX 5070 Ti (750 W conseillés) ; trop juste pour une 5080 ou plus", statut: "garde", note: "À remplacer seulement avec une RTX 5080 (850 W) ou une 5090 (1000 W)." },
     { id: "ram", nom: "Mémoire", val: "Corsair Vengeance DDR5-6000 · 2×16 Go", detail: "32 Go, 6000 MHz, CL36 : largement suffisant pour le jeu", statut: "garde", note: "Pas de changement. Vérifie juste que le profil XMP est activé dans le BIOS." },
     { id: "mb", nom: "Carte mère", val: "Chipset B760", detail: "BIOS à jour (stabilité des 13e/14e générations)", statut: "garde", note: "Rien à faire." },
-    { id: "case", nom: "Boîtier", val: "Actuel", detail: "Flux d'air limité pour une carte 4K", statut: "change", note: "Remplacé par le Montech Air 903 Max (4 ventilateurs, 400 mm de carte, 180 mm de ventirad)." },
+    { id: "case", nom: "Boîtier", val: "Actuel", detail: "Flux d'air limité pour une carte 4K", statut: "change", note: "Remplacé par le Montech X5 (façade en maille, 4 ventilateurs ARGB inclus, 410 mm de carte, 165 mm de ventirad)." },
     { id: "cool", nom: "Refroidissement CPU", val: "Actuel", detail: "Le 14600KF chauffe : un bon ventirad compte", statut: "change", note: "Remplacé dans le plan." },
     { id: "ssd", nom: "Stockage", val: "Crucial P310 · 1 To", detail: "NVMe M.2 2280, PCIe Gen4, jusqu'à 7 100 Mo/s en lecture", statut: "garde", note: "Largement suffisant pour le jeu : pas de changement prévu." }
   ],

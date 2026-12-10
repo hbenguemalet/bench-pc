@@ -37,27 +37,13 @@
    ]
   },
   "p1-case": {
-   "url": "https://www.alternate.fr/Montech/AIR-903-MAX-bo%C3%AEtier-midi-tower/html/product/100047729",
-   "ref": 76.9,
-   "price": 76.9,
-   "stock": false,
-   "checked": "2026-12-10T05:45:28Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-07T13:38:52Z",
-     76.9
-    ],
-    [
-     "2026-12-08T15:34:33Z",
-     69.9
-    ],
-    [
-     "2026-12-09T14:58:06Z",
-     76.9
-    ]
-   ]
+   "url": "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534",
+   "ref": 45.9,
+   "price": 45.9,
+   "stock": true,
+   "checked": "2026-12-10T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
   },
   "p1-cooler": {
    "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html",
@@ -141,27 +127,13 @@
    ]
   },
   "p2-case": {
-   "url": "https://www.alternate.fr/Montech/AIR-903-MAX-bo%C3%AEtier-midi-tower/html/product/100047729",
-   "ref": 76.9,
-   "price": 76.9,
-   "stock": false,
-   "checked": "2026-12-10T05:45:28Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-07T13:38:52Z",
-     76.9
-    ],
-    [
-     "2026-12-08T15:34:33Z",
-     69.9
-    ],
-    [
-     "2026-12-09T14:58:06Z",
-     76.9
-    ]
-   ]
+   "url": "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534",
+   "ref": 45.9,
+   "price": 45.9,
+   "stock": true,
+   "checked": "2026-12-10T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
   },
   "p2-cooler": {
    "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html",
@@ -237,27 +209,13 @@
    ]
   },
   "p3-case": {
-   "url": "https://www.alternate.fr/Montech/AIR-903-MAX-bo%C3%AEtier-midi-tower/html/product/100047729",
-   "ref": 76.9,
-   "price": 76.9,
-   "stock": false,
-   "checked": "2026-12-10T05:45:28Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-07T13:38:52Z",
-     76.9
-    ],
-    [
-     "2026-12-08T15:34:33Z",
-     69.9
-    ],
-    [
-     "2026-12-09T14:58:06Z",
-     76.9
-    ]
-   ]
+   "url": "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534",
+   "ref": 45.9,
+   "price": 45.9,
+   "stock": true,
+   "checked": "2026-12-10T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
   },
   "p3-cooler": {
    "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html",
@@ -355,51 +313,6 @@
     [
      "2026-12-08T03:34:59Z",
      379.9
-    ]
-   ]
-  },
-  "p1-fans": {
-   "url": "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457",
-   "ref": 9.99,
-   "price": 9.99,
-   "stock": true,
-   "checked": "2026-12-10T05:45:28Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-08T03:34:59Z",
-     9.99
-    ]
-   ]
-  },
-  "p2-fans": {
-   "url": "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457",
-   "ref": 9.99,
-   "price": 9.99,
-   "stock": true,
-   "checked": "2026-12-10T05:45:28Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-08T03:34:59Z",
-     9.99
-    ]
-   ]
-  },
-  "p3-fans": {
-   "url": "https://www.alternate.fr/Montech/HP140-ARGB-PWM-140x140x25-ventilateur-de-bo%C3%AEtier/html/product/100097457",
-   "ref": 9.99,
-   "price": 9.99,
-   "stock": true,
-   "checked": "2026-12-10T05:45:28Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-08T03:34:59Z",
-     9.99
     ]
    ]
   }
