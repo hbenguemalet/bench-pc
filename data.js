@@ -20,7 +20,7 @@ window.BENCH = {
       items: [
         { id: "p1-gpu", k: "Carte graphique", n: "MSI RTX 5070 Ti VENTUS 3X OC (16 Go)", lo: 1553, hi: 1553, s: "en stock, Alternate", u: "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973" },
         { id: "p1-case", k: "Boîtier", n: "Montech X5 blanc (4 ventilateurs ARGB inclus)", lo: 45.9, hi: 45.9, s: "en stock, Alternate", u: "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534" },
-        { id: "p1-cooler", k: "Refroidissement CPU", n: "Thermalright Peerless Assassin 120 SE ARGB Blanc", lo: 49.99, hi: 49.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html" },
+        { id: "p1-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (2 ventilateurs ARGB, afficheur)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p1-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null }
       ],
       alt: { id: "p1-alt", n: "Zotac RTX 5070 Ti SOLID OC SFF", p: 1385, s: "en stock, Alternate", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5070-Ti-SOLID-OC-SFF-Carte-graphique/html/product/100123137", note: "Format compact : vérifier la place dans le boîtier." } },
@@ -29,7 +29,7 @@ window.BENCH = {
         { id: "p2-gpu", k: "Carte graphique", n: "Zotac RTX 5080 SOLID CORE OC (16 Go)", lo: 1939, hi: 1939, s: "en stock, Alternate", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363" },
         { id: "p2-psu", k: "Alimentation", n: "be quiet! Pure Power 12 850 W, 80+ Gold", lo: 119.95, hi: 119.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
         { id: "p2-case", k: "Boîtier", n: "Montech X5 blanc (4 ventilateurs ARGB inclus)", lo: 45.9, hi: 45.9, s: "en stock, Alternate", u: "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534" },
-        { id: "p2-cooler", k: "Refroidissement CPU", n: "Thermalright Peerless Assassin 120 SE ARGB Blanc", lo: 49.99, hi: 49.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html" },
+        { id: "p2-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (2 ventilateurs ARGB, afficheur)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p2-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null }
       ],
       alt: { id: "p2-alt", n: "ASUS PRIME RTX 5080 OC", p: 2205, s: "en stock, Alternate", u: "https://www.alternate.fr/ASUS/PRIME-GeForce-RTX-5080-OC-Carte-graphique/html/product/100108203", note: "Autre option pour le même budget." } },
@@ -38,7 +38,7 @@ window.BENCH = {
         { id: "p3-gpu", k: "Carte graphique", n: "MSI RTX 5090 VENTUS 3X OC (32 Go)", lo: 9199.99, hi: 9199.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20026881.html" },
         { id: "p3-psu", k: "Alimentation", n: "be quiet! Pure Power 12 1000 W, 80+ Gold", lo: 149.95, hi: 149.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
         { id: "p3-case", k: "Boîtier", n: "Montech X5 blanc (4 ventilateurs ARGB inclus)", lo: 45.9, hi: 45.9, s: "en stock, Alternate", u: "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534" },
-        { id: "p3-cooler", k: "Refroidissement CPU", n: "Thermalright Peerless Assassin 120 SE ARGB Blanc (AIO 360 mm à chercher)", lo: 49.99, hi: 49.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html" },
+        { id: "p3-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (AIO 360 mm à chercher)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p3-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null }
       ],
       alt: null, msrp: 2099 }
@@ -55,11 +55,7 @@ window.BENCH = {
     releve: "10/12/2026",
     cats: [
       { id: "ventirad", n: "Ventirad", why: "Le Pure Rock Slim 2 est donné pour ~145 W, ton i5-14600KF monte à 181 W : il bride le processeur. Max 165 mm dans le Montech X5.", opts: [
-        { n: "Thermalright Peerless Assassin 120 SE", spec: "155 mm · 6 caloducs · 120 mm PWM", d: "Le plus performant de la liste à ce prix (3,3 °C de moins que le Freezer 36 chez GamersNexus)", tag: "Meilleur refroidissement", sans: { p: 40.49, s: "TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_ven_puis_ref_est_in20020816.html" }, avec: { p: 51.95, s: "Cdiscount", u: "https://www.cdiscount.com/informatique/r-thermalright+peerless+assassin+120+se.html", note: "vendeur tiers possible : prends « vendu et expédié par Cdiscount »" } },
-        { n: "Arctic Freezer 36", spec: "~159 mm · double tour · 120 mm PWM", d: "Plus silencieux que le Peerless (PC Gamer), un peu moins efficace", tag: "Le plus silencieux", sans: { p: 25.79, s: "Alternate", u: "https://www.alternate.fr/listing.xhtml?q=arctic+freezer+36" }, avec: { p: 33.99, s: "Cdiscount (Freezer 36 CO)", u: "https://www.cdiscount.com/informatique/r-arctic+freezer.html", note: "variante CO, vérifie la fiche" } },
-        { n: "DeepCool AK620 Digital SE", spec: "161 mm · double tour · écran température", d: "Très costaud mais à 4 mm de la limite du boîtier", tag: "Haut de gamme air", sans: { p: 49.99, s: "Grosbill", u: "https://www.grosbill.com/" }, avec: { p: 69.99, s: "Cdiscount (version Zero Dark)", u: "https://www.cdiscount.com/informatique/r-deepcool+ak620.html", note: "autre variante, plus chère" } },
-        { n: "DeepCool AK500S Digital SE", spec: "160 mm · simple tour · écran température", d: "Moins cher que l'AK620, suffisant pour un 14600KF", tag: "Petit prix", sans: { p: 29.99, s: "Grosbill", u: "https://www.grosbill.com/" }, avec: null },
-        { n: "Thermalright Assassin X 120R SE Plus", spec: "~148 mm · 4 caloducs · 120 mm PWM", d: "Le moins cher correct, un cran en dessous du Peerless", tag: "Budget", sans: { p: 26, s: "Amazon.fr", u: "https://www.amazon.fr/Thermalright-Refroidisseur-processeur-ventilateurs-technologie/dp/B0C7C4H6NV" }, avec: { p: 26, s: "Amazon.fr", u: "https://www.amazon.fr/Thermalright-Refroidisseur-processeur-ventilateurs-technologie/dp/B0C7C4H6NV", note: "peut venir de l'étranger : vérifie le vendeur" } }
+        { n: "DeepCool AG400 Digital Plus", spec: "152,7 mm · 4 caloducs · 2 ventilateurs 120 mm ARGB PWM · afficheur", d: "Choisi : RGB, silencieux (31,6 dB max), afficheur de température. Il faut un connecteur USB 2.0 interne libre pour l'afficheur.", tag: "Choisi", sans: { p: 35, s: "Darty", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" }, avec: { p: 35, s: "Darty", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html", note: "carte utilisable en magasin seulement" } }
       ] },
       { id: "boitier", n: "Boîtier", why: "Il doit loger la RX 9070 (≈ 330 mm) et un ventirad de 155–165 mm, avec de l'air qui passe (façade maillée, ventilos ARGB).", opts: [
         { n: "Montech X5 blanc", spec: "GPU 410 mm · ventirad 165 mm · façade maillée · 4 ventilos ARGB fournis", d: "Ton choix actuel : de loin le moins cher, ventilos inclus", tag: "Meilleur rapport", sans: { p: 45.9, s: "Alternate", u: "https://www.alternate.fr/Montech/X5-bo%C3%AEtier-midi-tower/html/product/100141534" }, avec: null },
@@ -91,7 +87,7 @@ window.BENCH = {
   verifs: [
     "Le stock et les prix peuvent changer entre le relevé et la commande.",
     "Vérifier la longueur de la carte graphique et de l'alimentation par rapport au boîtier.",
-    "Le Peerless Assassin mesure 155 mm de haut : le Montech X5 accepte 165 mm, ça passe.",
+    "Le DeepCool AG400 Digital Plus mesure 152,7 mm de haut : le Montech X5 accepte 165 mm, ça passe. L'afficheur demande un connecteur USB 2.0 interne libre sur la carte mère.",
     "Le Montech X5 vient avec 3 ventilateurs ARGB de 140 mm devant et 1 de 120 mm derrière : tes Pure Wings 2 peuvent aller au-dessus (3 × 120 mm ou 2 × 140 mm).",
     "Dépoussiérer filtres et ventilateurs, et contrôler les températures avec HWiNFO avant et après."
   ]
