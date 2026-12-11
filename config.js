@@ -10,6 +10,7 @@ window.BENCH2 = {
     { id: "cool", nom: "Refroidissement CPU", val: "be quiet! Pure Rock Slim 2", detail: "Donné pour ~145 W alors que le 14600KF monte à 181 W : il bride le processeur", statut: "change", note: "Remplacé par le DeepCool AG400 Digital Plus (152,7 mm, 2 ventilateurs ARGB, afficheur, 35 € chez Darty)." },
     { id: "kb", nom: "Clavier", val: "À choisir", detail: "Mécanique hot-swap RGB voulu", statut: "change", note: "Cinq modèles comparés (dès 26,90 €), avec et sans carte Illicado : voir Prix > Carte Illicado." },
     { id: "mouse", nom: "Souris", val: "À choisir", detail: "RGB, marque sans importance", statut: "change", note: "Quatre modèles comparés (dès 22,19 €), avec et sans carte Illicado : voir Prix > Carte Illicado." },
+    { id: "screen", nom: "Écran", val: "MSI G2442C · 24\" 1080p", detail: "Ton écran actuel, qui limite la RX 9070 à du 1080p", statut: "garde", note: "Devient le second écran (YouTube, Discord). Écran principal : MSI MAG 274QF X24, 27\" 1440p 240 Hz, 169,90 € chez Grosbill." },
     { id: "ssd", nom: "Stockage", val: "Crucial P310 · 1 To", detail: "NVMe M.2 2280, PCIe Gen4, jusqu'à 7 100 Mo/s en lecture", statut: "garde", note: "Largement suffisant pour le jeu : pas de changement prévu." }
   ],
   cpuW: 181, autresW: 75,
