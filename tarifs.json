@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:55:31Z",
+ "updated": "2026-12-12T22:20:27Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -8,7 +8,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 8,
+     "nb_stock": 7,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
       "prix": 891.0,
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 16,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 938.0,
@@ -103,11 +103,11 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 2,
+     "nb_stock": 1,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 GAMING OC 12G",
-      "prix": 1099.99,
-      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-gaming-oc-12g-151709"
+      "nom": "Asus TUF Gaming GeForce RTX 5070 12GB GDDR7 OC Edition",
+      "prix": 1179.99,
+      "url": "https://www.grosbill.com/asus-tuf-gaming-geforce-rtx-5070-12gb-gddr7-oc-edition-151460"
      },
      "moins_cher_hors_stock": null
     }
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 34,
-     "nb_stock": 10,
+     "nb_stock": 11,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
       "prix": 2076.0,
@@ -636,7 +636,7 @@
      "lu": true,
      "erreur": null,
      "nb": 32,
-     "nb_stock": 17,
+     "nb_stock": 18,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
       "prix": 8106.0,
