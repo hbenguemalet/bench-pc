@@ -37,19 +37,13 @@
    ]
   },
   "p1-case": {
-   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html",
-   "ref": 84.99,
-   "price": 84.99,
-   "stock": true,
-   "checked": "2026-12-12T05:54:51Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-10T22:56:16Z",
-     84.99
-    ]
-   ]
+   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20032820.html",
+   "ref": 69.99,
+   "price": 69.99,
+   "stock": false,
+   "checked": "2026-12-12T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
   },
   "p1-paste": {
    "url": null,
@@ -118,19 +112,13 @@
    ]
   },
   "p2-case": {
-   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html",
-   "ref": 84.99,
-   "price": 84.99,
-   "stock": true,
-   "checked": "2026-12-12T05:54:51Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-10T22:56:16Z",
-     84.99
-    ]
-   ]
+   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20032820.html",
+   "ref": 69.99,
+   "price": 69.99,
+   "stock": false,
+   "checked": "2026-12-12T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
   },
   "p2-paste": {
    "url": null,
@@ -191,19 +179,13 @@
    ]
   },
   "p3-case": {
-   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html",
-   "ref": 84.99,
-   "price": 84.99,
-   "stock": true,
-   "checked": "2026-12-12T05:54:51Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-10T22:56:16Z",
-     84.99
-    ]
-   ]
+   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20032820.html",
+   "ref": 69.99,
+   "price": 69.99,
+   "stock": false,
+   "checked": "2026-12-12T00:00:00Z",
+   "status": "doc",
+   "source": "doc"
   },
   "p3-paste": {
    "url": null,

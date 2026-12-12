@@ -19,7 +19,7 @@ window.BENCH = {
     { id: 1, nom: "RTX 5070 Ti", sous: "16 Go · le bon rapport", cible: "~1 830 €", accent: "#8fd3ff",
       items: [
         { id: "p1-gpu", k: "Carte graphique", n: "MSI RTX 5070 Ti VENTUS 3X OC (16 Go)", lo: 1553, hi: 1553, s: "en stock, Alternate", u: "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973" },
-        { id: "p1-case", k: "Boîtier", n: "Aerocool P500C noir (ATX, 4 ventilateurs ARGB inclus)", lo: 84.99, hi: 84.99, s: "en stock, TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" },
+        { id: "p1-case", k: "Boîtier", n: "NZXT S5 RGB Deluxe noir (ATX, aquarium, 5 ventilateurs ARGB inclus)", lo: 69.99, hi: 69.99, s: "TopAchat, en rupture au dernier relevé", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20032820.html" },
         { id: "p1-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (2 ventilateurs ARGB, afficheur)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p1-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null },
         { id: "ecran-msi", k: "Écran principal", n: "MSI MAG 274QF X24 (27\" 1440p · 240 Hz · Fast IPS)", lo: 169.9, hi: 169.9, s: "Grosbill, relevé auto", u: "https://www.grosbill.com/msi-mag-274qf-x24-161128" }
@@ -29,7 +29,7 @@ window.BENCH = {
       items: [
         { id: "p2-gpu", k: "Carte graphique", n: "Zotac RTX 5080 SOLID CORE OC (16 Go)", lo: 1939, hi: 1939, s: "en stock, Alternate", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363" },
         { id: "p2-psu", k: "Alimentation", n: "be quiet! Pure Power 12 850 W, 80+ Gold", lo: 119.95, hi: 119.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
-        { id: "p2-case", k: "Boîtier", n: "Aerocool P500C noir (ATX, 4 ventilateurs ARGB inclus)", lo: 84.99, hi: 84.99, s: "en stock, TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" },
+        { id: "p2-case", k: "Boîtier", n: "NZXT S5 RGB Deluxe noir (ATX, aquarium, 5 ventilateurs ARGB inclus)", lo: 69.99, hi: 69.99, s: "TopAchat, en rupture au dernier relevé", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20032820.html" },
         { id: "p2-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (2 ventilateurs ARGB, afficheur)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p2-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null },
         { id: "ecran-msi", k: "Écran principal", n: "MSI MAG 274QF X24 (27\" 1440p · 240 Hz · Fast IPS)", lo: 169.9, hi: 169.9, s: "Grosbill, relevé auto", u: "https://www.grosbill.com/msi-mag-274qf-x24-161128" }
@@ -39,7 +39,7 @@ window.BENCH = {
       items: [
         { id: "p3-gpu", k: "Carte graphique", n: "MSI RTX 5090 VENTUS 3X OC (32 Go)", lo: 9199.99, hi: 9199.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20026881.html" },
         { id: "p3-psu", k: "Alimentation", n: "be quiet! Pure Power 12 1000 W, 80+ Gold", lo: 149.95, hi: 149.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
-        { id: "p3-case", k: "Boîtier", n: "Aerocool P500C noir (ATX, 4 ventilateurs ARGB inclus)", lo: 84.99, hi: 84.99, s: "en stock, TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" },
+        { id: "p3-case", k: "Boîtier", n: "NZXT S5 RGB Deluxe noir (ATX, aquarium, 5 ventilateurs ARGB inclus)", lo: 69.99, hi: 69.99, s: "TopAchat, en rupture au dernier relevé", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20032820.html" },
         { id: "p3-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (AIO 360 mm à chercher)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p3-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null },
         { id: "ecran-msi", k: "Écran principal", n: "MSI MAG 274QF X24 (27\" 1440p · 240 Hz · Fast IPS)", lo: 169.9, hi: 169.9, s: "Grosbill, relevé auto", u: "https://www.grosbill.com/msi-mag-274qf-x24-161128" }
@@ -57,11 +57,12 @@ window.BENCH = {
     carte: 137,
     releve: "10/12/2026",
     cats: [
-      { id: "ventirad", n: "Ventirad", why: "Le Pure Rock Slim 2 est donné pour ~145 W, ton i5-14600KF monte à 181 W : il bride le processeur. Max 162 mm dans l'Aerocool P500C.", opts: [
+      { id: "ventirad", n: "Ventirad", why: "Le Pure Rock Slim 2 est donné pour ~145 W, ton i5-14600KF monte à 181 W : il bride le processeur. Max 162 mm dans le NZXT S5 RGB.", opts: [
         { n: "DeepCool AG400 Digital Plus", spec: "152,7 mm · 4 caloducs · 2 ventilateurs 120 mm ARGB PWM · afficheur", d: "Choisi : RGB, silencieux (31,6 dB max), afficheur de température. Il faut un connecteur USB 2.0 interne libre pour l'afficheur.", tag: "Choisi", sans: { p: 35, s: "Darty", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" }, avec: { p: 35, s: "Darty", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html", note: "carte utilisable en magasin seulement" } }
       ] },
-      { id: "boitier", n: "Boîtier", why: "ATX, noir, ventilateurs ARGB inclus, avec place pour la RX 9070 et le ventirad, et de l'air qui passe (façade maillée).", opts: [
-        { n: "Aerocool P500C noir", spec: "ATX · GPU 450 mm · ventirad 162 mm · façade maillée + vitre latérale · 4 ventilos ARGB fournis", d: "Choisi : double chambre, 3 ventilateurs ARGB à pales inversées sur le côté et 1 à l'arrière. Ton AG400 (152,7 mm) passe.", tag: "Choisi", sans: { p: 84.99, s: "TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" }, avec: null }
+      { id: "boitier", n: "Boîtier", why: "ATX, noir, double vitre (aquarium) pour voir le RGB, ventilateurs RGB inclus, avec place pour la RX 9070 (415 mm) et le ventirad (162 mm).", opts: [
+        { n: "NZXT S5 RGB Deluxe noir", spec: "ATX · aquarium · GPU 415 mm · ventirad 162 mm · 5 ventilateurs ARGB (3 × 120 mm inversés sur le côté + 2)", d: "Choisi : le plus de RGB visible. Rupture chez TopAchat au dernier relevé.", tag: "Choisi", sans: { p: 69.99, s: "TopAchat (rupture)", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20032820.html" }, avec: null },
+        { n: "NZXT S5 RGB noir (standard)", spec: "ATX · aquarium · GPU 415 mm · ventirad 162 mm · 1 ventilateur RGB 360 mm (cadre simple)", d: "En stock tout de suite, mais un seul ventilateur RGB (360 mm), donc moins d'effet que la Deluxe.", tag: "En stock", sans: { p: 60.9, s: "Alternate", u: "https://www.alternate.fr/NZXT/S5-RGB-bo%C3%AEtier-midi-tower/html/product/100207796" }, avec: null }
       ] },
       { id: "clavier", n: "Clavier mécanique hot-swap RGB", why: "Hot-swap = tu changes les switches sans souder. Seules les références ci-dessous sont confirmées hot-swap et RGB sur la fiche produit ou le titre de l'offre.", opts: [
         { n: "Mars Gaming MKMINIPRO", spec: "60 % · hot-swap · RGB · USB-C", d: "Le moins cher. Attention : certaines offres sont en disposition US (pas d'AZERTY)", tag: "Petit prix", sans: { p: 26.9, s: "Cdiscount (dès)", u: "https://www.cdiscount.com/informatique/clavier-souris-webcam/mars-gaming-mkminipro/f-1070215-aaame57862.html?idOffre=4181244868" }, avec: { p: 26.9, s: "Cdiscount (dès)", u: "https://www.cdiscount.com/informatique/clavier-souris-webcam/mars-gaming-mkminipro/f-1070215-aaame57862.html?idOffre=4181244868", note: "jusqu'à 41,49 € selon la finition" } },
@@ -97,8 +98,8 @@ window.BENCH = {
   verifs: [
     "Le stock et les prix peuvent changer entre le relevé et la commande.",
     "Vérifier la longueur de la carte graphique et de l'alimentation par rapport au boîtier.",
-    "Le DeepCool AG400 Digital Plus mesure 152,7 mm de haut : l'Aerocool P500C accepte 162 mm, ça passe. L'afficheur demande un connecteur USB 2.0 interne libre sur la carte mère.",
-    "L'Aerocool P500C vient avec 4 ventilateurs ARGB de 120 mm : 3 à pales inversées sur le côté et 1 à l'arrière. Il a 10 emplacements de ventilateurs au total, tes Pure Wings 2 peuvent aller sur les emplacements libres (à vérifier sur le boîtier).",
+    "Le DeepCool AG400 Digital Plus mesure 152,7 mm de haut : le NZXT S5 RGB accepte 162 mm, ça passe. L'afficheur demande un connecteur USB 2.0 interne libre sur la carte mère.",
+    "Le NZXT S5 RGB Deluxe vient avec 5 ventilateurs ARGB : 3 de 120 mm inversés sur le côté, plus 2. Il a jusqu'à 10 emplacements de ventilateurs, tes Pure Wings 2 peuvent aller sur les emplacements libres (à vérifier sur le boîtier).",
     "Dépoussiérer filtres et ventilateurs, et contrôler les températures avec HWiNFO avant et après."
   ]
 };
