@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:05:16Z",
+ "updated": "2026-12-12T05:55:31Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -8,7 +8,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 7,
+     "nb_stock": 8,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
       "prix": 891.0,
@@ -63,7 +63,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 26,
+     "nb": 27,
      "nb_stock": 16,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
@@ -103,11 +103,11 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 4,
+     "nb_stock": 2,
      "meilleur": {
-      "nom": "Asus PRIME GeForce RTX 5070 12GB GDDR7 OC Edition",
-      "prix": 999.99,
-      "url": "https://www.grosbill.com/asus-prime-geforce-rtx-5070-12gb-gddr7-oc-edition-151450"
+      "nom": "Gigabyte GeForce RTX 5070 GAMING OC 12G",
+      "prix": 1099.99,
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-gaming-oc-12g-151709"
      },
      "moins_cher_hors_stock": null
     }
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 34,
-     "nb_stock": 11,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
       "prix": 2076.0,
@@ -349,7 +349,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 17,
+     "nb_stock": 16,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 2229.95,
@@ -361,8 +361,8 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 13,
-     "nb_stock": 6,
+     "nb": 14,
+     "nb_stock": 7,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G",
       "prix": 2229.95,
@@ -394,9 +394,9 @@
      "nb": 9,
      "nb_stock": 8,
      "meilleur": {
-      "nom": "SAPPHIRE Radeon RX 9060 XT PURE 16 Go OC, Carte graphique",
-      "prix": 699.0,
-      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9060-XT-PURE-16-Go-OC-Carte-graphique/html/product/100132218"
+      "nom": "SAPPHIRE Radeon RX 9060 XT PULSE 16 Go OC, Carte graphique",
+      "prix": 830.0,
+      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9060-XT-PULSE-16-Go-OC-Carte-graphique/html/product/100132222"
      },
      "moins_cher_hors_stock": null
     },
@@ -464,7 +464,7 @@
      "nb_stock": 4,
      "meilleur": {
       "nom": "ASRock AMD Radeon RX 9070 Challenger 16GB - 16 Go GDDR6 - HDMI/Tri-DisplayPort - PCI Express (",
-      "prix": 1129.95,
+      "prix": 1199.95,
       "url": "https://www.ldlc.com/fiche/PB00671036.html"
      },
      "moins_cher_hors_stock": null
@@ -515,9 +515,9 @@
      "nb": 14,
      "nb_stock": 14,
      "meilleur": {
-      "nom": "ASRock AMD Radeon RX 9070 XT Challenger 16GB - 16 Go GDDR6 - HDMI/Tri-DisplayPort - PCI Express (",
-      "prix": 1349.95,
-      "url": "https://www.ldlc.com/fiche/PB00715126.html"
+      "nom": "Gigabyte AORUS Radeon RX 9070 XT ELITE 16G - 16 Go GDDR6 - Dual HDMI/ Dual DisplayPort - PCI Ex",
+      "prix": 1449.95,
+      "url": "https://www.ldlc.com/fiche/PB00671204.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -529,7 +529,7 @@
      "nb_stock": 3,
      "meilleur": {
       "nom": "ASRock AMD Radeon RX 9070 XT Challenger 16GB",
-      "prix": 1349.95,
+      "prix": 1599.95,
       "url": "https://www.materiel.net/produit/202511190089.html"
      },
      "moins_cher_hors_stock": null
