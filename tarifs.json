@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:20:27Z",
+ "updated": "2026-12-13T10:01:07Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -335,7 +335,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 34,
+     "nb": 33,
      "nb_stock": 11,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
