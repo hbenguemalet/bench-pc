@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:58:39Z",
+ "updated": "2026-12-14T17:33:57Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -8,7 +8,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 7,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
       "prix": 891.0,
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 17,
+     "nb_stock": 15,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 938.0,
@@ -280,11 +280,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
-      "prix": 1561.0,
-      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
+      "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
+      "prix": 1403.0,
+      "url": "https://www.alternate.fr/PNY/GeForce-RTX-5070-Ti-OC-Carte-graphique/html/product/100115968"
      },
      "moins_cher_hors_stock": null
     },
@@ -375,13 +375,13 @@
      "lu": true,
      "erreur": null,
      "nb": 15,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
-      "nom": "Asus TUF Gaming GeForce RTX 5080 16GB GDDR7 OC Edition",
-      "prix": 1829.9,
-      "url": "https://www.grosbill.com/asus-tuf-gaming-geforce-rtx-5080-16gb-gddr7-oc-edition-149590"
-     }
+     "nb_stock": 1,
+     "meilleur": {
+      "nom": "MSI GeForce RTX 5080 16G VENTUS 3X OC BLACK",
+      "prix": 2299.99,
+      "url": "https://www.grosbill.com/msi-geforce-rtx-5080-16g-ventus-3x-oc-black-169178"
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },
@@ -392,7 +392,7 @@
      "lu": true,
      "erreur": null,
      "nb": 9,
-     "nb_stock": 8,
+     "nb_stock": 7,
      "meilleur": {
       "nom": "SAPPHIRE Radeon RX 9060 XT PULSE 16 Go OC, Carte graphique",
       "prix": 830.0,
@@ -539,11 +539,11 @@
      "lu": true,
      "erreur": null,
      "nb": 10,
-     "nb_stock": 5,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "Sapphire Pure Radeon RX 9070 XT GAMING OC 16GB",
+      "nom": "Gigabyte Radeon 9070 XT GAMING OC Ice 16Go V1 Blanc",
       "prix": 1299.99,
-      "url": "https://www.grosbill.com/sapphire-pure-radeon-rx-9070-xt-gaming-oc-16gb-150014"
+      "url": "https://www.grosbill.com/gigabyte-radeon-9070-xt-gaming-oc-ice-16go-v1-blanc-169566"
      },
      "moins_cher_hors_stock": null
     }
@@ -638,9 +638,9 @@
      "nb": 32,
      "nb_stock": 18,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
-      "prix": 8106.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5090-X3-Carte-graphique/html/product/100109380"
+      "nom": "INNO3D GeForce RTX 5090 ICHILL FROSTBITE PRO, Carte graphique",
+      "prix": 7866.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5090-ICHILL-FROSTBITE-PRO-Carte-graphique/html/product/100160943"
      },
      "moins_cher_hors_stock": null
     },
@@ -648,8 +648,8 @@
      "site": "LDLC",
      "lu": true,
      "erreur": null,
-     "nb": 16,
-     "nb_stock": 14,
+     "nb": 17,
+     "nb_stock": 15,
      "meilleur": {
       "nom": "MSI GeForce RTX 5090 32G VENTUS 3X OC - 32 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 9299.95,
@@ -661,7 +661,7 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 6,
+     "nb": 7,
      "nb_stock": 4,
      "meilleur": {
       "nom": "ASUS GeForce ROG Astral GeForce RTX 5090 32GB GDDR7 WHITE OC Edition",
