@@ -16,30 +16,30 @@ window.BENCH = {
     { nom: "RTX 5090", vram: 32, type: "GDDR7", bus: 512, w: 575 }
   ],
   paliers: [
-    { id: 1, nom: "RTX 5070 Ti", sous: "16 Go · le bon rapport", cible: "~1 830 €", accent: "#8fd3ff",
+    { id: 1, nom: "RTX 5070 Ti", sous: "16 Go · le bon rapport", cible: "~1 864 €", accent: "#8fd3ff",
       items: [
         { id: "p1-gpu", k: "Carte graphique", n: "MSI RTX 5070 Ti VENTUS 3X OC (16 Go)", lo: 1553, hi: 1553, s: "en stock, Alternate", u: "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973" },
-        { id: "p1-case", k: "Boîtier", n: "Aerocool P500C noir (ATX, 4 ventilateurs ARGB inclus)", lo: 84.99, hi: 84.99, s: "en stock, TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" },
+        { id: "p1-case", k: "Boîtier", n: "HYTE Y60 noir (ATX/E-ATX, double vitre panoramique, 3 ventilateurs fournis)", lo: 119, hi: 119, s: "Amazon.fr, prix donné par toi, non vérifié", u: "https://www.amazon.fr/Boitier-Moyen-Tour-Hyte-Noir/dp/B09TQ1J58V" },
         { id: "p1-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (2 ventilateurs ARGB, afficheur)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p1-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null },
         { id: "ecran-msi", k: "Écran principal", n: "MSI MAG 274QF X24 (27\" 1440p · 240 Hz · Fast IPS)", lo: 169.9, hi: 169.9, s: "Grosbill, relevé auto", u: "https://www.grosbill.com/msi-mag-274qf-x24-161128" }
       ],
       alt: { id: "p1-alt", n: "Zotac RTX 5070 Ti SOLID OC SFF", p: 1385, s: "en stock, Alternate", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5070-Ti-SOLID-OC-SFF-Carte-graphique/html/product/100123137", note: "Format compact : vérifier la place dans le boîtier." } },
-    { id: 2, nom: "RTX 5080", sous: "16 Go · la puissance", cible: "~2 335 €", accent: "#b9a6ff",
+    { id: 2, nom: "RTX 5080", sous: "16 Go · la puissance", cible: "~2 369 €", accent: "#b9a6ff",
       items: [
         { id: "p2-gpu", k: "Carte graphique", n: "Zotac RTX 5080 SOLID CORE OC (16 Go)", lo: 1939, hi: 1939, s: "en stock, Alternate", u: "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363" },
         { id: "p2-psu", k: "Alimentation", n: "be quiet! Pure Power 12 850 W, 80+ Gold", lo: 119.95, hi: 119.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
-        { id: "p2-case", k: "Boîtier", n: "Aerocool P500C noir (ATX, 4 ventilateurs ARGB inclus)", lo: 84.99, hi: 84.99, s: "en stock, TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" },
+        { id: "p2-case", k: "Boîtier", n: "HYTE Y60 noir (ATX/E-ATX, double vitre panoramique, 3 ventilateurs fournis)", lo: 119, hi: 119, s: "Amazon.fr, prix donné par toi, non vérifié", u: "https://www.amazon.fr/Boitier-Moyen-Tour-Hyte-Noir/dp/B09TQ1J58V" },
         { id: "p2-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (2 ventilateurs ARGB, afficheur)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p2-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null },
         { id: "ecran-msi", k: "Écran principal", n: "MSI MAG 274QF X24 (27\" 1440p · 240 Hz · Fast IPS)", lo: 169.9, hi: 169.9, s: "Grosbill, relevé auto", u: "https://www.grosbill.com/msi-mag-274qf-x24-161128" }
       ],
       alt: { id: "p2-alt", n: "ASUS PRIME RTX 5080 OC", p: 2205, s: "en stock, Alternate", u: "https://www.alternate.fr/ASUS/PRIME-GeForce-RTX-5080-OC-Carte-graphique/html/product/100108203", note: "Autre option pour le même budget." } },
-    { id: 3, nom: "RTX 5090", sous: "32 Go · sans limite", cible: "~9 625 €", accent: "#ffb877",
+    { id: 3, nom: "RTX 5090", sous: "32 Go · sans limite", cible: "~9 659 €", accent: "#ffb877",
       items: [
         { id: "p3-gpu", k: "Carte graphique", n: "MSI RTX 5090 VENTUS 3X OC (32 Go)", lo: 9199.99, hi: 9199.99, s: "en stock, Topachat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_wgfx_pcie_puis_ref_est_in20026881.html" },
         { id: "p3-psu", k: "Alimentation", n: "be quiet! Pure Power 12 1000 W, 80+ Gold", lo: 149.95, hi: 149.95, s: "en stock, LDLC", u: "https://www.ldlc.com/fiche/PB00652458.html", w: "Lien commun aux trois puissances : vérifier la variante." },
-        { id: "p3-case", k: "Boîtier", n: "Aerocool P500C noir (ATX, 4 ventilateurs ARGB inclus)", lo: 84.99, hi: 84.99, s: "en stock, TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" },
+        { id: "p3-case", k: "Boîtier", n: "HYTE Y60 noir (ATX/E-ATX, double vitre panoramique, 3 ventilateurs fournis)", lo: 119, hi: 119, s: "Amazon.fr, prix donné par toi, non vérifié", u: "https://www.amazon.fr/Boitier-Moyen-Tour-Hyte-Noir/dp/B09TQ1J58V" },
         { id: "p3-cooler", k: "Refroidissement CPU", n: "DeepCool AG400 Digital Plus (AIO 360 mm à chercher)", lo: 35, hi: 35, s: "Darty, 35 € relevé par toi (carte Illicado : en magasin)", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" },
         { id: "p3-paste", k: "Pâte thermique", n: "À choisir", lo: 10, hi: 10, s: "non vérifié", u: null },
         { id: "ecran-msi", k: "Écran principal", n: "MSI MAG 274QF X24 (27\" 1440p · 240 Hz · Fast IPS)", lo: 169.9, hi: 169.9, s: "Grosbill, relevé auto", u: "https://www.grosbill.com/msi-mag-274qf-x24-161128" }
@@ -61,7 +61,8 @@ window.BENCH = {
         { n: "DeepCool AG400 Digital Plus", spec: "152,7 mm · 4 caloducs · 2 ventilateurs 120 mm ARGB PWM · afficheur", d: "Choisi : RGB, silencieux (31,6 dB max), afficheur de température. Il faut un connecteur USB 2.0 interne libre pour l'afficheur.", tag: "Choisi", sans: { p: 35, s: "Darty", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html" }, avec: { p: 35, s: "Darty", u: "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html", note: "carte utilisable en magasin seulement" } }
       ] },
       { id: "boitier", n: "Boîtier", why: "ATX, noir, ventilateurs ARGB inclus, avec place pour la RX 9070 et le ventirad, et de l'air qui passe (façade maillée).", opts: [
-        { n: "Aerocool P500C noir", spec: "ATX · GPU 450 mm · ventirad 162 mm · façade maillée + vitre latérale · 4 ventilos ARGB fournis", d: "Choisi : double chambre, 3 ventilateurs ARGB à pales inversées sur le côté et 1 à l'arrière. Ton AG400 (152,7 mm) passe.", tag: "Choisi", sans: { p: 84.99, s: "TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" }, avec: null }
+        { n: "HYTE Y60 noir", spec: "ATX / E-ATX · GPU 375 mm (75 mm d'épaisseur) · ventirad 160 mm · alim 235 mm · double vitre panoramique · 3 ventilos fournis (RGB non confirmé)", d: "Choisi : ton boîtier de rêve, effet aquarium. L'AG400 (152,7 mm) passe avec 7 mm de marge. Vérifie l'épaisseur de ta RX 9070 (75 mm max).", tag: "Choisi", sans: { p: 119, s: "Amazon.fr (prix indiqué, non vérifié)", u: "https://www.amazon.fr/Boitier-Moyen-Tour-Hyte-Noir/dp/B09TQ1J58V" }, avec: { p: 119, s: "Amazon.fr", u: "https://www.amazon.fr/Boitier-Moyen-Tour-Hyte-Noir/dp/B09TQ1J58V", note: "Amazon est une enseigne Illicado : la carte peut payer le boîtier." } },
+        { n: "Aerocool P500C noir", spec: "ATX · GPU 450 mm · ventirad 162 mm · façade maillée + vitre latérale · 4 ventilos ARGB fournis", d: "Moins cher : double chambre, 3 ventilateurs ARGB à pales inversées sur le côté et 1 à l'arrière. Ton AG400 (152,7 mm) passe.", tag: "Alternative", sans: { p: 84.99, s: "TopAchat", u: "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html" }, avec: null }
       ] },
       { id: "clavier", n: "Clavier mécanique hot-swap RGB", why: "Hot-swap = tu changes les switches sans souder. Seules les références ci-dessous sont confirmées hot-swap et RGB sur la fiche produit ou le titre de l'offre.", opts: [
         { n: "Mars Gaming MKMINIPRO", spec: "60 % · hot-swap · RGB · USB-C", d: "Le moins cher. Attention : certaines offres sont en disposition US (pas d'AZERTY)", tag: "Petit prix", sans: { p: 26.9, s: "Cdiscount (dès)", u: "https://www.cdiscount.com/informatique/clavier-souris-webcam/mars-gaming-mkminipro/f-1070215-aaame57862.html?idOffre=4181244868" }, avec: { p: 26.9, s: "Cdiscount (dès)", u: "https://www.cdiscount.com/informatique/clavier-souris-webcam/mars-gaming-mkminipro/f-1070215-aaame57862.html?idOffre=4181244868", note: "jusqu'à 41,49 € selon la finition" } },
@@ -97,8 +98,8 @@ window.BENCH = {
   verifs: [
     "Le stock et les prix peuvent changer entre le relevé et la commande.",
     "Vérifier la longueur de la carte graphique et de l'alimentation par rapport au boîtier.",
-    "Le DeepCool AG400 Digital Plus mesure 152,7 mm de haut : l'Aerocool P500C accepte 162 mm, ça passe. L'afficheur demande un connecteur USB 2.0 interne libre sur la carte mère.",
-    "L'Aerocool P500C vient avec 4 ventilateurs ARGB de 120 mm : 3 à pales inversées sur le côté et 1 à l'arrière. Il a 10 emplacements de ventilateurs au total, tes Pure Wings 2 peuvent aller sur les emplacements libres (à vérifier sur le boîtier).",
+    "Le DeepCool AG400 Digital Plus mesure 152,7 mm de haut : le HYTE Y60 accepte 160 mm, ça passe (7 mm de marge). L'afficheur demande un connecteur USB 2.0 interne libre sur la carte mère.",
+    "Le HYTE Y60 vient avec 3 ventilateurs de 120 mm (RGB non confirmé sur les fiches). Ses tests parlent d'une carte graphique limitée à 375 mm de long et 75 mm d'épaisseur : à vérifier sur le modèle de RX 9070 choisi. Tes Pure Wings 2 peuvent compléter.",
     "Dépoussiérer filtres et ventilateurs, et contrôler les températures avec HWiNFO avant et après."
   ]
 };

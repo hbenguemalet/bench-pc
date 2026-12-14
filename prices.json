@@ -36,21 +36,6 @@
     ]
    ]
   },
-  "p1-case": {
-   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html",
-   "ref": 84.99,
-   "price": 84.99,
-   "stock": true,
-   "checked": "2026-12-12T05:54:51Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-10T22:56:16Z",
-     84.99
-    ]
-   ]
-  },
   "p1-paste": {
    "url": null,
    "ref": 10,
@@ -117,21 +102,6 @@
     ]
    ]
   },
-  "p2-case": {
-   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html",
-   "ref": 84.99,
-   "price": 84.99,
-   "stock": true,
-   "checked": "2026-12-12T05:54:51Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-10T22:56:16Z",
-     84.99
-    ]
-   ]
-  },
   "p2-paste": {
    "url": null,
    "ref": 10,
@@ -187,21 +157,6 @@
     [
      "2026-11-27T21:23:34Z",
      119.95
-    ]
-   ]
-  },
-  "p3-case": {
-   "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_boi_sa_puis_ref_est_in20026115.html",
-   "ref": 84.99,
-   "price": 84.99,
-   "stock": true,
-   "checked": "2026-12-12T05:54:51Z",
-   "status": "live",
-   "source": "site",
-   "hist": [
-    [
-     "2026-12-10T22:56:16Z",
-     84.99
     ]
    ]
   },
