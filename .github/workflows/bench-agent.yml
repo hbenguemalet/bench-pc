@@ -1,0 +1,39 @@
+name: Agent IA Bench PC
+on:
+  schedule:
+    - cron: "43 4 * * *"   # une fois par jour, vers 5 h 43 (heure de Paris en hiver)
+  workflow_dispatch:
+    inputs:
+      missions:
+        description: "Missions à lancer (vide = toutes) : boitier ventirad gpu ecran"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: bench-agent
+  cancel-in-progress: false
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "anthropic>=2.21,<3"
+      - name: Recherche web par Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MISSIONS: ${{ inputs.missions }}
+        run: python3 scripts/bench_agent.py $MISSIONS
+      - name: Commit si changement
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add agent.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Agent IA Bench PC $(date -u +%d/%m)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

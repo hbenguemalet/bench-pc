@@ -26,7 +26,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add prices.json tarifs.json
           git diff --cached --quiet || git commit -m "Prix Bench PC $(date -u +%H:%M)"
-          git push
+          git pull --rebase -q && git push
       - name: Notifier via l'appli GitHub
         if: steps.alertes.outputs.n != '0'
         continue-on-error: true
