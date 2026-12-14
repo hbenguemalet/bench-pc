@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:01:07Z",
+ "updated": "2026-12-14T01:58:39Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -49,7 +49,7 @@
      "nb": 5,
      "nb_stock": 3,
      "meilleur": {
-      "nom": "MSI ! MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
+      "nom": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
       "prix": 969.99,
       "url": "https://www.grosbill.com/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-152615"
      },
@@ -319,7 +319,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 2,
+     "nb_stock": 1,
      "meilleur": {
       "nom": "Asus PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition",
       "prix": 1649.9,
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 11,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
       "prix": 2076.0,
@@ -361,8 +361,8 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 14,
-     "nb_stock": 7,
+     "nb": 15,
+     "nb_stock": 8,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G",
       "prix": 2229.95,
