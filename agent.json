@@ -1,0 +1,246 @@
+{
+ "updated": "2026-12-14T23:58:00+00:00",
+ "source": "session Claude Code (sans clé API)",
+ "missions": {
+  "boitier": {
+   "titre": "Boîtier",
+   "resume": "Alerte : le HYTE Y60 est « actuellement indisponible » sur Amazon.fr (fiche lue le 14/12). Meilleur rapport qualité/prix trouvé : l'Antec C5 ARGB à 124,99 € chez TopAchat, livré avec 7 ventilateurs ARGB, donc moins cher au final que le Y60 + ventilateurs.",
+   "meilleur": {
+    "nom": "Antec C5 ARGB noir (aquarium, double vitre)",
+    "prix": 124.99,
+    "port": null,
+    "site": "TopAchat",
+    "url": "https://www.topachat.com/p/top/meilleur-boitier-pc-2026",
+    "stock": "stock limité",
+    "livraison_france": "oui (site français)",
+    "points_forts": "7 ventilateurs ARGB fournis, carte graphique jusqu'à 410 mm, radiateurs 360 mm, connectique cachée BTF/Project Zero",
+    "points_faibles": "ventirad limité à 160 mm (l'AG400 de 152,7 mm passe) ; aucune mesure de refroidissement publiée par la page",
+    "sources_tests": [
+     "TopAchat, guide boîtiers 2026 (mis à jour le 07/12)"
+    ]
+   },
+   "alternatives": [
+    {
+     "nom": "Phanteks XT View blanc (aquarium)",
+     "prix": 84.99,
+     "port": null,
+     "site": "TopAchat",
+     "url": "https://www.topachat.com/p/top/meilleur-boitier-pc-2026",
+     "stock": "en stock",
+     "livraison_france": "oui",
+     "points_forts": "le moins cher : 3 ventilateurs ARGB, carte jusqu'à 415 mm, ventirad jusqu'à 184 mm",
+     "points_faibles": "3 ventilateurs seulement, pas de mesures de refroidissement",
+     "sources_tests": [
+      "TopAchat, guide boîtiers 2026"
+     ]
+    },
+    {
+     "nom": "Lian Li Lancool 207 blanc (airflow, une vitre)",
+     "prix": 89.99,
+     "port": null,
+     "site": "TopAchat",
+     "url": "https://www.topachat.com/p/top/meilleur-boitier-pc-2026",
+     "stock": "inconnu",
+     "livraison_france": "oui",
+     "points_forts": "4 ventilateurs, très bon refroidissement mesuré par GamersNexus, carte 375 mm, ventirad 180 mm",
+     "points_faibles": "pas un aquarium",
+     "sources_tests": [
+      "GamersNexus (cité par TopAchat)"
+     ]
+    },
+    {
+     "nom": "HYTE Y60 noir",
+     "prix": 119,
+     "port": null,
+     "site": "Amazon.fr",
+     "url": "https://www.amazon.fr/dp/B09TQ1J58V",
+     "stock": "actuellement indisponible",
+     "livraison_france": "oui",
+     "points_forts": "ton boîtier de rêve, carte Illicado acceptée",
+     "points_faibles": "indisponible au 14/12, ventilateurs à racheter (30 à 60 €)",
+     "sources_tests": []
+    }
+   ],
+   "compare_au_choix_actuel": "Le Y60 est indisponible sur Amazon.fr. L'Antec C5 coûte 5,99 € de plus mais inclut 7 ventilateurs : environ 25 à 55 € d'économie au total, même style aquarium.",
+   "avertissements": [
+    "Frais de port TopAchat non lus.",
+    "Le C5 n'est pas chez une enseigne Illicado."
+   ],
+   "verifie": "2026-12-14T23:58:00+00:00",
+   "erreur": null
+  },
+  "ventirad": {
+   "titre": "Ventirad (carte Illicado)",
+   "resume": "Le DeepCool AG400 Digital Plus à 35 € chez Darty (en magasin, où la carte est acceptée) reste le meilleur rapport qualité/prix. En ligne chez une enseigne Illicado, le meilleur refroidissement vérifié est le Thermalright Peerless Assassin 120 SE à 62,82 € sur Amazon.fr, plus efficace pour un i5-14600KF mais près de deux fois plus cher.",
+   "meilleur": {
+    "nom": "DeepCool AG400 Digital Plus",
+    "prix": 35,
+    "port": null,
+    "site": "Darty (en magasin)",
+    "url": "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/marque__deepcool__MP_deepcool.html",
+    "stock": "à vérifier en magasin",
+    "livraison_france": "retrait en magasin",
+    "points_forts": "pas cher, 2 ventilateurs ARGB, afficheur, 152,7 mm (passe dans le Y60 et le C5)",
+    "points_faibles": "simple tour : suffisant mais juste pour les 181 W du 14600KF en charge lourde ; prix relevé par toi, non revérifié",
+    "sources_tests": []
+   },
+   "alternatives": [
+    {
+     "nom": "Thermalright Peerless Assassin 120 SE (double tour)",
+     "prix": 62.82,
+     "port": null,
+     "site": "Amazon.fr",
+     "url": "https://www.amazon.fr/dp/B09LGY38L4",
+     "stock": "en stock",
+     "livraison_france": "oui",
+     "points_forts": "double tour 6 caloducs, référence qualité/prix des tests, 155 mm, LGA1700",
+     "points_faibles": "vendeur affiché « Amazon US » (à vérifier : la carte Illicado ne marche que sur les ventes Amazon.fr), environ 45 € ailleurs",
+     "sources_tests": [
+      "TopAchat, guide ventirads 2026 (14/12)"
+     ]
+    }
+   ],
+   "compare_au_choix_actuel": "L'AG400 reste le choix le moins cher. Prends le Peerless Assassin 120 SE si tu veux un processeur plus froid et silencieux en charge.",
+   "avertissements": [
+    "Cdiscount, Fnac et Boulanger n'ont pas pu être lus (blocage anti-robot) : un meilleur prix peut s'y trouver.",
+    "Liste officielle des enseignes Illicado non lue."
+   ],
+   "verifie": "2026-12-14T23:58:00+00:00",
+   "erreur": null
+  },
+  "gpu": {
+   "titre": "RX 9070 XT",
+   "resume": "La moins chère vérifiée en stock : Sapphire Radeon RX 9070 XT Pulse à 1 138 € chez Alternate.fr. LaBonneConfig la signale à 1 099,99 € sur Amazon.fr (13/12), non revérifié. Attention : les prix ont presque doublé sur un an (médiane 699 €, minimum 590 €).",
+   "meilleur": {
+    "nom": "Sapphire Radeon RX 9070 XT Pulse",
+    "prix": 1138,
+    "port": null,
+    "site": "Alternate.fr",
+    "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9070-XT-Pulse-Carte-graphique/html/product/100108015",
+    "stock": "en stock",
+    "livraison_france": "oui (site français)",
+    "points_forts": "la moins chère en stock, modèle sobre, connecteurs 8 broches classiques",
+    "points_faibles": "dimensions à vérifier sur la fiche (limite Y60 : 375 × 75 mm)",
+    "sources_tests": []
+   },
+   "alternatives": [
+    {
+     "nom": "Sapphire Radeon RX 9070 XT Pulse",
+     "prix": 1099.99,
+     "port": null,
+     "site": "Amazon.fr (d'après LaBonneConfig, 13/12)",
+     "url": null,
+     "stock": "inconnu",
+     "livraison_france": "oui",
+     "points_forts": "39 € de moins qu'Alternate, et Amazon accepte la carte Illicado",
+     "points_faibles": "prix non revérifié sur la fiche",
+     "sources_tests": []
+    },
+    {
+     "nom": "Gigabyte Radeon RX 9070 XT Gaming OC Ice 16G (blanc)",
+     "prix": 1299.99,
+     "port": null,
+     "site": "Grosbill",
+     "url": "https://www.grosbill.com/gigabyte-radeon-9070-xt-gaming-oc-ice-16go-v1-blanc-169566",
+     "stock": "en stock",
+     "livraison_france": "oui",
+     "points_forts": "blanc, refroidissement costaud",
+     "points_faibles": "161 € de plus",
+     "sources_tests": []
+    },
+    {
+     "nom": "Gigabyte AORUS Radeon RX 9070 XT Elite 16G",
+     "prix": 1449.95,
+     "port": null,
+     "site": "LDLC",
+     "url": "https://www.ldlc.com/fiche/PB00671204.html",
+     "stock": "en stock",
+     "livraison_france": "oui",
+     "points_forts": "haut de gamme",
+     "points_faibles": "beaucoup plus chère, longue (à vérifier pour le Y60)",
+     "sources_tests": []
+    }
+   ],
+   "compare_au_choix_actuel": "La RX 9070 (non XT) est à 1 032 € chez Alternate : à ces prix, la XT ne coûte que 106 € de plus.",
+   "avertissements": [
+    "Sites allemands (Geizhals) bloqués : non comparés cette fois.",
+    "Prix très élevés : attendre une baisse peut valoir le coup."
+   ],
+   "verifie": "2026-12-14T23:58:00+00:00",
+   "erreur": null
+  },
+  "ecran": {
+   "titre": "Écran 27\" 1440p",
+   "resume": "Meilleur rapport qualité/prix vérifié : AOC Q27G4ZR à 149,95 € en stock chez LDLC (IPS rapide, 240 Hz, 1 ms). Il est 20 € moins cher que le MSI MAG 274QF X24, à la même fréquence.",
+   "meilleur": {
+    "nom": "AOC 27\" Q27G4ZR (IPS, 1440p, 240 Hz, 1 ms)",
+    "prix": 149.95,
+    "port": null,
+    "site": "LDLC",
+    "url": "https://www.ldlc.com/fiche/PB00691382.html",
+    "stock": "en stock",
+    "livraison_france": "oui",
+    "points_forts": "240 Hz (260 Hz annoncés en overclock), dalle IPS rapide, prix bas",
+    "points_faibles": "pas de test lu cette fois",
+    "sources_tests": []
+   },
+   "alternatives": [
+    {
+     "nom": "ViewSonic 27\" VX2757-2K-PRO (IPS, 200 Hz)",
+     "prix": 149.95,
+     "port": null,
+     "site": "LDLC",
+     "url": "https://www.ldlc.com/fiche/PB00761481.html",
+     "stock": "en stock",
+     "livraison_france": "oui",
+     "points_forts": "même prix",
+     "points_faibles": "200 Hz seulement",
+     "sources_tests": []
+    },
+    {
+     "nom": "Gigabyte 27\" G27Q20T (IPS, 200 Hz, 0,5 ms)",
+     "prix": 159.95,
+     "port": null,
+     "site": "LDLC",
+     "url": "https://www.ldlc.com/fiche/PB00761494.html",
+     "stock": "en stock",
+     "livraison_france": "oui",
+     "points_forts": "Gigabyte réputé fiable, 0,5 ms",
+     "points_faibles": "200 Hz",
+     "sources_tests": []
+    },
+    {
+     "nom": "MSI MAG 274QF X24 (IPS, 240 Hz)",
+     "prix": 219.95,
+     "port": null,
+     "site": "LDLC",
+     "url": "https://www.ldlc.com/fiche/PB00702869.html",
+     "stock": "inconnu",
+     "livraison_france": "oui",
+     "points_forts": "ton choix actuel",
+     "points_faibles": "70 € de plus chez LDLC (169,90 € chez Grosbill auparavant, non revérifié)",
+     "sources_tests": []
+    },
+    {
+     "nom": "Gigabyte 27\" GO27Q24 (QD-OLED, 240 Hz)",
+     "prix": 399.95,
+     "port": null,
+     "site": "LDLC",
+     "url": "https://www.ldlc.com/fiche/PB00731440.html",
+     "stock": "rupture",
+     "livraison_france": "oui",
+     "points_forts": "OLED : contraste et réactivité bien supérieurs",
+     "points_faibles": "plus du double, en rupture",
+     "sources_tests": []
+    }
+   ],
+   "compare_au_choix_actuel": "AOC Q27G4ZR : même 240 Hz que le MSI 274QF X24, pour 20 € de moins que son ancien prix Grosbill et 70 € de moins que chez LDLC.",
+   "avertissements": [
+    "Tests (rtings, Monitors Unboxed) non lus cette fois : sites bloqués depuis la session.",
+    "Amazon.fr non comparé (recherche bloquée)."
+   ],
+   "verifie": "2026-12-14T23:58:00+00:00",
+   "erreur": null
+  }
+ }
+}
