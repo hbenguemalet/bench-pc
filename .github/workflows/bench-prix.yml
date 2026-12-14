@@ -1,0 +1,43 @@
+name: Prix Bench PC
+on:
+  schedule:
+    - cron: "17 * * * *"   # toutes les heures (GitHub retarde parfois les tâches programmées)
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: bench-prix
+  cancel-in-progress: false
+jobs:
+  prix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/bench_prix.py
+      - run: python3 scripts/bench_tarifs.py
+        continue-on-error: true
+      - name: Détecter baisses (3 %) et retours en stock
+        id: alertes
+        run: python3 scripts/bench_alertes.py
+      - name: Commit si changement
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add prices.json tarifs.json
+          git diff --cached --quiet || git commit -m "Prix Bench PC $(date -u +%H:%M)"
+          git push
+      - name: Notifier via l'appli GitHub
+        if: steps.alertes.outputs.n != '0'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num=$(gh issue list --label alertes-prix --state open --json number -q '.[0].number')
+          if [ -z "$num" ]; then
+            gh label create alertes-prix --color 1d76db --description "Alertes de prix Bench PC" 2>/dev/null || true
+            url=$(gh issue create --title "Alertes de prix Bench PC" --label alertes-prix --assignee hbenguemalet \
+              --body "Ce ticket reçoit les alertes de prix de Bench PC (baisse de 3 % ou plus, retour en stock). Garde-le ouvert et active les notifications de l'appli GitHub.")
+            num=${url##*/}
+          fi
+          gh issue comment "$num" --body-file alertes.md
