@@ -186,8 +186,13 @@ function agOffre(o,best){if(!o)return "";var u=safeUrl(o.url),tot=o.prix!=null&&
     (tot!=null&&o.port?'<br><span class="small">= '+eur(Math.round(tot*100)/100)+'</span>':'')+(u?'<br><a class="lnk small" href="'+u+'" target="_blank" rel="noopener noreferrer">Voir →</a>':'')+'</span></div>'}
 function vAgent(){var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec");
   if(!AG||!AG.updated)return h+'<div class="note">L\'agent n\'a pas encore tourné. Il cherche une fois par jour sur tout le web : boîtier, ventirad (carte Illicado), RX 9070 XT la moins chère et écran 27" 1440p.</div>';
-  h+='<p class="sub">Recherche web par Claude, '+ago(AG.updated)+' ('+fmtDate(AG.updated)+'). Chaque prix a été lu sur la fiche par l\'agent, mais il peut se tromper : vérifie avant de commander.</p>';
-  ["boitier","ventirad","gpu","ecran"].forEach(function(k){var m=AG.missions&&AG.missions[k];if(!m)return;
+  h+='<p class="sub">Bench refait seul par l\'agent Claude, '+ago(AG.updated)+' ('+fmtDate(AG.updated)+'). Chaque prix a été lu par l\'agent, mais il peut se tromper : vérifie avant de commander.</p>';
+  var pa=AG.panier;if(pa&&pa.lignes&&pa.lignes.length){h+='<div class="card"><b style="font-size:17px">Panier conseillé</b>'+pa.lignes.map(function(l){
+      return '<div class="row2"><span><b>'+esc(l.nom)+'</b><br><span class="mute small">'+esc(l.site)+(l.illicado?' · carte Illicado possible':'')+'</span></span><span class="r"><b>'+(l.prix!=null?eur(l.prix):"prix non lu")+'</b></span></div>'}).join("")+
+    '<div class="row2"><span><b>Total</b>'+(pa.illicado_utilise?'<br><span class="mute small">dont '+eur(pa.illicado_utilise)+' sur la carte Illicado</span>':'')+'</span><span class="r"><b>'+eur(pa.total||0)+'</b>'+(pa.reste_a_payer!=null?'<br><span class="small">reste à payer '+eur(pa.reste_a_payer)+'</span>':'')+'</span></div>'+
+    (pa.conseil?'<p class="small" style="margin:8px 0 0">'+esc(pa.conseil)+'</p>':'')+'</div>'}
+  var ord=(AG.ordre&&AG.ordre.length?AG.ordre:Object.keys(AG.missions||{}));
+  ord.forEach(function(k){var m=AG.missions&&AG.missions[k];if(!m)return;
     h+='<div class="card" style="margin-top:12px"><b style="font-size:17px">'+esc(m.titre)+'</b>';
     if(m.erreur)h+='<div class="mute small" style="margin:4px 0">'+esc(m.erreur)+(m.meilleur?' (résultat précédent affiché)':'')+'</div>';
     if(m.meilleur){h+='<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agOffre(m.meilleur,true)+(m.alternatives||[]).map(function(o){return agOffre(o,false)}).join("");

@@ -1,42 +1,68 @@
 # Agent de bench : consignes
 
-Ce fichier sert de consignes à la session Claude Code planifiée qui met à jour `agent.json` une fois par jour.
-Aucune clé API : la session utilise l'abonnement Claude d'Hugo.
+Consignes de la session Claude Code planifiée qui refait **tout le bench** chaque jour et écrit `agent.json`
+(onglet Prix > Agent IA de la page). Aucune clé API : la session utilise l'abonnement Claude d'Hugo.
+L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`, `app.js`, ni les autres fichiers.
 
-## Configuration du PC (ne change pas)
-- Intel Core i5-14600KF (LGA1700, jusqu'à 181 W), carte mère B760 ATX, DDR5.
-- Alimentation Corsair CX750 (750 W). Carte graphique visée : AMD Radeon RX 9070 / 9070 XT.
-- Boîtier retenu : HYTE Y60 (119 € sur Amazon.fr). Limites : carte graphique 375 mm de long et 75 mm d'épaisseur, ventirad 160 mm.
-- Ventirad retenu : DeepCool AG400 Digital Plus (152,7 mm, 35 € chez Darty en magasin).
-- Écran retenu : MSI MAG 274QF X24 (27", 1440p, 240 Hz, 169,90 € chez Grosbill).
-- L'acheteur habite en France, aime le RGB et les boîtiers vitrés type aquarium.
+## Configuration du PC (on garde)
+- Intel Core i5-14600KF (LGA1700, jusqu'à 181 W), carte mère B760 ATX (BIOS à jour), 2×16 Go DDR5-6000 CL36, SSD Crucial P310 1 To.
+- Alimentation Corsair CX750 (750 W) : suffit jusqu'à une RX 9070 XT ou une RTX 5070 Ti, pas au-delà.
+- Écran secondaire : MSI G2442C (24", 1080p). Carte actuelle : GTX 1070.
+- Objectif : jouer en 1440p très haute fréquence, 4K possible avec upscaling. Hugo aime le RGB et les boîtiers vitrés type aquarium.
+- Carte cadeau **Illicado de 137 €**, utilisable en ligne chez Amazon.fr, Boulanger, Cdiscount, Fnac, Électro Dépôt (Darty en magasin). Vérifier la liste sur www.illicado.com.
 
-## Missions
-- `boitier` : boîtier moyen tour ATX au meilleur rapport qualité/prix, acheté n'importe où mais livrable en France. Compare au HYTE Y60. Critères : compatibilité (carte ≥ 340 mm, ventirad ≥ 155 mm), refroidissement mesuré dans des tests, finition et vitrage, ventilateurs fournis (sinon compter 30 à 60 € de plus), prix livré.
-- `ventirad` : ventirad au meilleur rapport qualité/prix payable avec la carte Illicado. Seules comptent les enseignes Illicado en ligne : Amazon.fr, Boulanger, Cdiscount, Fnac, Électro Dépôt (Darty en magasin seulement). Préférer les offres vendues ou expédiées par l'enseigne, signaler les vendeurs tiers. LGA1700, 160 mm maximum, doit refroidir un i5-14600KF d'après des tests. Compare à l'AG400.
-- `gpu` : RX 9070 XT neuve la moins chère livrable en France, tous modèles partenaires, France et étranger. 375 mm et 75 mm maximum, alimentation 750 W (8 broches PCIe de préférence). Classer par prix livré.
-- `ecran` : écran 27" 1440p au meilleur rapport qualité/prix livrable en France pour une RX 9070 XT. 165 Hz minimum (180 à 240 Hz idéal), IPS rapide ou OLED si le prix le permet, qualité mesurée par des tests (rtings.com, Monitors Unboxed, Les Numériques). Compare au MSI MAG 274QF X24.
+## Choix actuels (à battre ou à confirmer)
+| Mission | Choix actuel |
+|---|---|
+| gpu | AMD Radeon RX 9070 (16 Go) ; RX 9070 XT si l'écart de prix est faible |
+| boitier | HYTE Y60 noir, 119 € Amazon.fr (limites : carte 375 × 75 mm, ventirad 160 mm, livré sans ventilateurs utiles) |
+| ventilateurs | à acheter si le boîtier n'en fournit pas assez (30 à 60 €) |
+| ventirad | DeepCool AG400 Digital Plus, 152,7 mm, 35 € Darty en magasin |
+| pate | à choisir (~10 €) |
+| ecran | MSI MAG 274QF X24 (27", 1440p, 240 Hz), 169,90 € Grosbill |
+| clavier | mécanique hot-swap RGB, AZERTY de préférence |
+| souris | filaire RGB, valeur sûre (Logitech G203 à ~22 €) |
+| alim | Corsair CX750 gardée : à remplacer seulement si la carte recommandée demande plus de 750 W |
 
-## Méthode : comparateurs d'abord (plus rapide)
-1. **Comparateurs de prix** (une page = tous les marchands, y compris Cdiscount, Fnac, Boulanger et les sites allemands qui bloquent les robots) : `labonneconfig.fr` et `gpuprix.com` (cartes graphiques), `www.idealo.fr`, `www.ledenicheur.fr`, `www.comparateur-gamer.fr`. Lire le prix le plus bas, le marchand, le stock et la date du relevé.
-2. **Bons plans du moment** : `www.dealabs.com` (promos actives seulement).
-3. **Tests** pour juger la qualité : `www.rtings.com`, `www.lesnumeriques.com`, `www.ginjfo.com`, `www.techpowerup.com`.
-4. **Vérification finale** du meilleur choix sur la fiche du marchand quand le site se laisse lire : Amazon.fr via `/dp/ASIN`, LDLC, Alternate.fr, TopAchat, Grosbill, Materiel.net. `tarifs.json` du dépôt contient aussi les prix des cartes graphiques relevés toutes les heures.
-5. Pour la carte Illicado, la liste des enseignes partenaires est sur `www.illicado.com`.
-- Si un site est refusé par le réseau de la session (« connect_rejected ») ou par un anti-robot (403, captcha), passer au suivant : ne jamais contourner, ne pas utiliser de proxy relais, ne pas demander d'accès réseau. La recherche web (WebSearch) voit aussi les prix indexés de ces sites.
+## Missions (clés de `agent.json`, dans cet ordre)
+- `gpu` — **Carte graphique** : la meilleure carte pour l'objectif au meilleur prix par image/seconde, livrable en France et compatible CX750. Donner aussi la RX 9070 XT et la RX 9070 neuves les moins chères. Vérifier longueur et épaisseur par rapport au boîtier recommandé.
+- `boitier` — **Boîtier** : moyen tour ATX aquarium au meilleur rapport qualité/prix (refroidissement mesuré, ventilateurs fournis comptés dans le coût réel).
+- `ventilateurs` — **Ventilateurs** : seulement ce qu'il manque au boîtier recommandé (sinon indiquer « rien à acheter » avec prix 0).
+- `ventirad` — **Ventirad (carte Illicado)** : LGA1700, hauteur compatible avec le boîtier recommandé, refroidit un 14600KF d'après des tests, payable avec Illicado.
+- `pate` — **Pâte thermique** : bon rapport qualité/prix (souvent fournie avec le ventirad : le dire).
+- `ecran` — **Écran 27" 1440p** : 165 Hz minimum, 180 à 240 Hz idéal, IPS rapide ou OLED si le prix le justifie.
+- `clavier` — **Clavier** : mécanique hot-swap RGB, AZERTY si possible.
+- `souris` — **Souris** : RGB, bon capteur, prix bas.
+- `alim` — **Alimentation** : dire si la CX750 suffit pour la carte recommandée ; sinon la meilleure alim 850 W au meilleur prix.
+
+## Méthode (rapide)
+1. **Lancer les missions en parallèle** avec des sous-agents (outil Agent, un par mission ou par groupe de 2-3 petites missions). Chaque sous-agent reçoit la configuration, les règles et le format d'une mission, et renvoie l'objet JSON de sa mission. La session principale assemble, contrôle la cohérence (compatibilités entre pièces) et calcule le panier.
+2. **Comparateurs d'abord** : `labonneconfig.fr`, `gpuprix.com`, `www.idealo.fr`, `www.ledenicheur.fr`, `www.comparateur-gamer.fr` (une page = tous les marchands, y compris Cdiscount, Fnac, Boulanger et les sites allemands). Puis `www.dealabs.com` pour les promos actives.
+3. **Tests** : `www.rtings.com`, `www.lesnumeriques.com`, `www.ginjfo.com`, `www.techpowerup.com`, guides TopAchat.
+4. **Vérification** du meilleur choix sur la fiche marchand quand elle se lit : Amazon.fr via `/dp/ASIN`, LDLC, Alternate.fr, TopAchat, Grosbill, Materiel.net. `tarifs.json` contient les prix des cartes graphiques relevés toutes les heures. WebSearch voit aussi les prix indexés des sites bloqués.
+5. Lire avec `curl` (User-Agent de navigateur, `Accept-Language: fr-FR`). Si un site est refusé par le réseau (« connect_rejected ») ou par un anti-robot (403, captcha, page JavaScript vide), passer au suivant : **ne jamais contourner**, pas de proxy relais (corsproxy, allorigins, codetabs…), pas de demande d'accès réseau. Lister ces sites dans `avertissements`.
 
 ## Règles
-- Chercher large : sites français (Amazon.fr, LDLC, Materiel.net, Alternate.fr, TopAchat, Grosbill, Cdiscount, Fnac, Boulanger, Darty, Rue du Commerce), étrangers qui livrent en France (Amazon.de, Alternate.de, Mindfactory, Caseking, Galaxus, Alza…).
-- Un prix ne compte que s'il a été lu sur la fiche produit ou dans un comparateur récent, pour un produit neuf, en stock et livrable en France. Ne jamais inventer : sinon `null` ou « inconnu ».
-- Pour juger la qualité, citer des tests sérieux.
+- Chercher large : France (Amazon.fr, LDLC, Materiel.net, Alternate.fr, TopAchat, Grosbill, Cdiscount, Fnac, Boulanger, Darty, Rue du Commerce) et étranger livrant en France (Amazon.de, Alternate.de, Mindfactory, Caseking, Galaxus, Alza…).
+- Un prix ne compte que s'il a été lu (fiche ou comparateur récent), pour un produit neuf, en stock et livrable en France. **Ne jamais inventer** : sinon `null` ou « inconnu ».
+- Citer les tests utilisés dans `sources_tests`.
+
+## Panier (`panier` dans `agent.json`)
+Assembler le meilleur choix de chaque mission (hors `alim` si la CX750 suffit) :
+- `lignes` : `{ "mission": "gpu", "nom": "", "prix": 0, "site": "", "illicado": true }` (illicado = vendu par une enseigne Illicado en ligne).
+- `total` : somme des prix connus. `illicado_utilise` : montant payé avec la carte (max 137 €, sur les lignes `illicado: true`, en priorité les plus chères qui tiennent dans 137 €). `reste_a_payer` = `total` − `illicado_utilise`.
+- `conseil` : 2 phrases (ce qu'il faut acheter maintenant, ce qu'il vaut mieux attendre).
 
 ## Format de `agent.json`
 ```json
 {
   "updated": "2026-12-15T05:43:00+00:00",
+  "source": "session Claude Code (sans clé API)",
+  "ordre": ["gpu", "boitier", "ventilateurs", "ventirad", "pate", "ecran", "clavier", "souris", "alim"],
+  "panier": { "lignes": [], "total": 0, "illicado_utilise": 0, "reste_a_payer": 0, "conseil": "" },
   "missions": {
-    "boitier": {
-      "titre": "Boîtier",
+    "gpu": {
+      "titre": "Carte graphique",
       "resume": "Deux ou trois phrases : le verdict.",
       "meilleur": {"nom": "", "prix": 0, "port": null, "site": "", "url": "https://…", "stock": "", "livraison_france": "", "points_forts": "", "points_faibles": "", "sources_tests": [""]},
       "alternatives": [ {"…": "même format que meilleur, 2 à 4 entrées"} ],
@@ -48,5 +74,5 @@ Aucune clé API : la session utilise l'abonnement Claude d'Hugo.
   }
 }
 ```
-Titres : `Boîtier`, `Ventirad (carte Illicado)`, `RX 9070 XT`, `Écran 27" 1440p`.
-Si une mission échoue, garder le résultat précédent et remplir `erreur`.
+Titres : `Carte graphique`, `Boîtier`, `Ventilateurs`, `Ventirad (carte Illicado)`, `Pâte thermique`, `Écran 27" 1440p`, `Clavier`, `Souris`, `Alimentation`.
+Si une mission échoue, garder son résultat précédent (l'ancienne clé `gpu` peut venir de l'ancienne mission RX 9070 XT) et remplir `erreur`.
