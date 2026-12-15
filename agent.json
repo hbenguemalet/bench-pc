@@ -23,10 +23,10 @@
    },
    {
     "mission": "boitier",
-    "nom": "Antec C5 ARGB noir",
-    "prix": 124.95,
-    "site": "LDLC",
-    "illicado": false
+    "nom": "MUSETEX Y6 noir",
+    "prix": 79.99,
+    "site": "Amazon.fr",
+    "illicado": true
    },
    {
     "mission": "ventilateurs",
@@ -71,9 +71,9 @@
     "illicado": false
    }
   ],
-  "total": 1515.7,
-  "illicado_utilise": 0,
-  "reste_a_payer": 1515.7,
+  "total": 1470.74,
+  "illicado_utilise": 79.99,
+  "reste_a_payer": 1390.75,
   "conseil": "Achète maintenant le boîtier Antec C5 ARGB (7 ventilateurs ARGB inclus), l'écran Acer 240 Hz à 129,95 € et le ventirad AG400 chez Darty avec la carte Illicado (prix à vérifier en magasin, non compté dans le total). Attends pour la RX 9070 XT : à 1 145 € elle coûte presque le double d'il y a un an, et vérifie aussi l'offre Amazon.fr à ~1 100 € (payable avec Illicado) avant de commander."
  },
  "missions": {
@@ -156,24 +156,36 @@
   },
   "boitier": {
    "titre": "Boîtier",
-   "resume": "Le meilleur rapport qualité/prix reste l'Antec C5 ARGB noir à 124,95 €, en stock chez LDLC et chez Materiel.net. Il est livré avec 7 ventilateurs ARGB, il n'y a donc rien à racheter. Le HYTE Y60 noir n'a pas pu être vérifié sur Amazon.fr : la fiche renvoie une page anti-robot. En revanche, il est de nouveau en stock chez Alternate.fr à 131,90 € plus 9,90 € de port minimum, avec seulement 3 ventilateurs sans RGB.",
+   "resume": "Choix d'Hugo : le MUSETEX Y6 à 79,99 € sur Amazon.fr, pour ses 7 ventilateurs ARGB à anneaux (Infinity Mirror). Il est aussi 45 € moins cher que l'Antec C5 ARGB, et l'AG400 (152,7 mm) passe.",
    "meilleur": {
-    "nom": "Antec C5 ARGB noir (aquarium, double vitre)",
-    "prix": 124.95,
+    "nom": "MUSETEX Y6 noir (7 ventilateurs ARGB Infinity Mirror fournis)",
+    "prix": 79.99,
     "port": null,
-    "site": "LDLC (même prix chez Materiel.net, 124,99 € chez TopAchat)",
-    "url": "https://www.ldlc.com/fiche/PB00609799.html",
-    "stock": "en stock (LDLC et Materiel.net, d'après le schema.org InStock de la fiche lue le 15/12) ; stock limité chez TopAchat",
-    "livraison_france": "oui (site français, livraison dès le lendemain annoncée)",
-    "points_forts": "7 ventilateurs ARGB 120 mm fournis (1 normal à l'arrière et 6 à pales inversées, 3 sur le côté et 3 en bas), donc le coût réel est le prix affiché. Carte graphique jusqu'à 410 mm. Radiateur 360 mm en haut, 280 mm sur le côté, 360 mm en bas. USB-C en façade. Connecteurs cachés BTF et Project Zero. Double vitre panoramique.",
-    "points_faibles": "Ventirad limité à 160 mm (l'AG400 de 152,7 mm passe). Aucune mesure de températures publiée trouvée pour le C5 : seulement la note de 84 % de review-rating, qui n'est pas une mesure. Un avis client signale une vitre latérale fragile. Pas vendu par une enseigne Illicado.",
-    "sources_tests": [
-     "TopAchat, guide « meilleur boîtier PC 2026 » (mis à jour le 7 décembre 2026)",
-     "Fiche technique LDLC PB00609799",
-     "APH Networks, test de l'Antec C5 ARGB (juillet 2024, pages thermiques non lues)"
-    ]
+    "site": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0GDFFSFTF",
+    "stock": "plus que 2 en stock (fiche lue le 15/12)",
+    "livraison_france": "oui",
+    "points_forts": "L'effet anneaux lumineux voulu par Hugo, 7 ventilateurs ARGB fournis (3 côté inversés, 3 haut, 1 arrière), vitres panoramiques 270°, carte jusqu'à 410 mm, ventirad 160 mm, alim 230 mm, USB-C. 45 € de moins que l'Antec C5.",
+    "points_faibles": "Vendeur Amazon non vérifié (la carte Illicado ne marche que sur les ventes Amazon.fr). Pas de bas de boîtier équipé de ventilateurs. Éclairage piloté par la prise ARGB 5 V de la carte mère. Pas de test de refroidissement trouvé.",
+    "sources_tests": []
    },
    "alternatives": [
+    {
+     "nom": "Antec C5 ARGB noir (aquarium, double vitre)",
+     "prix": 124.95,
+     "port": null,
+     "site": "LDLC (même prix chez Materiel.net, 124,99 € chez TopAchat)",
+     "url": "https://www.ldlc.com/fiche/PB00609799.html",
+     "stock": "en stock (LDLC et Materiel.net, d'après le schema.org InStock de la fiche lue le 15/12) ; stock limité chez TopAchat",
+     "livraison_france": "oui (site français, livraison dès le lendemain annoncée)",
+     "points_forts": "7 ventilateurs ARGB 120 mm fournis (1 normal à l'arrière et 6 à pales inversées, 3 sur le côté et 3 en bas), donc le coût réel est le prix affiché. Carte graphique jusqu'à 410 mm. Radiateur 360 mm en haut, 280 mm sur le côté, 360 mm en bas. USB-C en façade. Connecteurs cachés BTF et Project Zero. Double vitre panoramique.",
+     "points_faibles": "Ventirad limité à 160 mm (l'AG400 de 152,7 mm passe). Aucune mesure de températures publiée trouvée pour le C5 : seulement la note de 84 % de review-rating, qui n'est pas une mesure. Un avis client signale une vitre latérale fragile. Pas vendu par une enseigne Illicado.",
+     "sources_tests": [
+      "TopAchat, guide « meilleur boîtier PC 2026 » (mis à jour le 7 décembre 2026)",
+      "Fiche technique LDLC PB00609799",
+      "APH Networks, test de l'Antec C5 ARGB (juillet 2024, pages thermiques non lues)"
+     ]
+    },
     {
      "nom": "HYTE Y60 noir",
      "prix": 131.9,
@@ -215,14 +227,10 @@
      ]
     }
    ],
-   "compare_au_choix_actuel": "Le Y60 n'est plus en vente à 119 € sur Amazon.fr (fiche illisible : page anti-robot). Il est en stock chez Alternate.fr à 131,90 € plus au moins 9,90 € de port, avec 3 ventilateurs sans RGB. L'Antec C5 ARGB, à 124,95 € en stock chez LDLC et Materiel.net, revient environ 17 € moins cher livré et inclut 7 ventilateurs ARGB. C'est le C5 qu'il faut choisir. Le Y60 ne se justifie que pour son design.",
+   "compare_au_choix_actuel": "Le Y6 remplace le HYTE Y60 et l'Antec C5 : moins cher, ventilateurs à anneaux fournis, mêmes limites de carte (410 mm) et de ventirad (160 mm) que le C5.",
    "avertissements": [
-    "Sites refusés par le réseau (connect_rejected) : labonneconfig.fr, www.idealo.fr, www.ledenicheur.fr, www.comparateur-gamer.fr, www.dealabs.com, www.techpowerup.com, www.illicado.com.",
-    "Amazon.fr /dp/B09TQ1J58V : page anti-robot « Continuer les achats » : prix et disponibilité du Y60 non lus.",
-    "Grosbill : 403 (anti-robot).",
-    "Frais de port LDLC et Materiel.net non lus.",
-    "Aucun de ces boîtiers n'est vendu par une enseigne Illicado (vérification limitée : Amazon.fr illisible).",
-    "Prix de l'Antec C5 relevés par WebSearch mais non vérifiés : Grosbill 99,99 à 104,99 €, Achatmoinscher dès 118,79 € (Topbiz)."
+    "Stock très faible sur Amazon.fr (2 exemplaires le 15/12).",
+    "Vérifier que l'offre est vendue par Amazon.fr pour payer avec la carte Illicado."
    ],
    "verifie": "2026-12-15T13:25:18+00:00",
    "erreur": null
