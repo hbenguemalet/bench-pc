@@ -24,7 +24,7 @@
    {
     "mission": "boitier",
     "nom": "MUSETEX Y6 noir",
-    "prix": 79.99,
+    "prix": 97.99,
     "site": "Amazon.fr",
     "illicado": true
    },
@@ -71,8 +71,8 @@
     "illicado": false
    }
   ],
-  "total": 1470.74,
-  "illicado_utilise": 79.99,
+  "total": 1488.74,
+  "illicado_utilise": 97.99,
   "reste_a_payer": 1390.75,
   "conseil": "Achète maintenant le boîtier Antec C5 ARGB (7 ventilateurs ARGB inclus), l'écran Acer 240 Hz à 129,95 € et le ventirad AG400 chez Darty avec la carte Illicado (prix à vérifier en magasin, non compté dans le total). Attends pour la RX 9070 XT : à 1 145 € elle coûte presque le double d'il y a un an, et vérifie aussi l'offre Amazon.fr à ~1 100 € (payable avec Illicado) avant de commander."
  },
@@ -156,16 +156,16 @@
   },
   "boitier": {
    "titre": "Boîtier",
-   "resume": "Choix d'Hugo : le MUSETEX Y6 à 79,99 € sur Amazon.fr, pour ses 7 ventilateurs ARGB à anneaux (Infinity Mirror). Il est aussi 45 € moins cher que l'Antec C5 ARGB, et l'AG400 (152,7 mm) passe.",
+   "resume": "Choix d'Hugo : le MUSETEX Y6 à 97,99 € sur Amazon.fr, pour ses 7 ventilateurs ARGB à anneaux (Infinity Mirror). Il reste 27 € moins cher que l'Antec C5 ARGB, et l'AG400 (152,7 mm) passe.",
    "meilleur": {
     "nom": "MUSETEX Y6 noir (7 ventilateurs ARGB Infinity Mirror fournis)",
-    "prix": 79.99,
+    "prix": 97.99,
     "port": null,
     "site": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0GDFFSFTF",
-    "stock": "plus que 2 en stock (fiche lue le 15/12)",
+    "stock": "plus que 2 en stock selon la fiche du 15/12 ; prix 97,99 € indiqué par Hugo",
     "livraison_france": "oui",
-    "points_forts": "L'effet anneaux lumineux voulu par Hugo, 7 ventilateurs ARGB fournis (3 côté inversés, 3 haut, 1 arrière), vitres panoramiques 270°, carte jusqu'à 410 mm, ventirad 160 mm, alim 230 mm, USB-C. 45 € de moins que l'Antec C5.",
+    "points_forts": "L'effet anneaux lumineux voulu par Hugo, 7 ventilateurs ARGB fournis (3 côté inversés, 3 haut, 1 arrière), vitres panoramiques 270°, carte jusqu'à 410 mm, ventirad 160 mm, alim 230 mm, USB-C. 27 € de moins que l'Antec C5 (124,95 €).",
     "points_faibles": "Vendeur Amazon non vérifié (la carte Illicado ne marche que sur les ventes Amazon.fr). Pas de bas de boîtier équipé de ventilateurs. Éclairage piloté par la prise ARGB 5 V de la carte mère. Pas de test de refroidissement trouvé.",
     "sources_tests": []
    },

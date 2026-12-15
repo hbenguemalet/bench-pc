@@ -15,7 +15,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 | Mission | Choix actuel |
 |---|---|
 | gpu | AMD Radeon RX 9070 (16 Go) ; RX 9070 XT si l'écart de prix est faible |
-| boitier | MUSETEX Y6 noir, 79,99 € Amazon.fr (B0GDFFSFTF) : 7 ventilateurs ARGB Infinity Mirror (effet anneaux), carte 410 mm, ventirad 160 mm, alim 230 mm. Choix d'Hugo pour le look : ne proposer autre chose que si c'est aussi un aquarium avec ventilateurs à anneaux lumineux fournis, à prix égal ou inférieur |
+| boitier | MUSETEX Y6 noir, 97,99 € Amazon.fr (B0GDFFSFTF, prix donné par Hugo) : 7 ventilateurs ARGB Infinity Mirror (effet anneaux), carte 410 mm, ventirad 160 mm, alim 230 mm. Choix d'Hugo pour le look : ne proposer autre chose que si c'est aussi un aquarium avec ventilateurs à anneaux lumineux fournis, à prix égal ou inférieur |
 | ventilateurs | rien à acheter avec le C5 (7 ventilateurs ARGB fournis) |
 | ventirad | DeepCool AG400 Digital Plus, 152,7 mm, 35 € Darty en magasin (fiche : https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/deepcool_ag400_digital_plus.html) |
 | pate | à choisir (~10 €) |
