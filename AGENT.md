@@ -17,8 +17,16 @@ Aucune clé API : la session utilise l'abonnement Claude d'Hugo.
 - `gpu` : RX 9070 XT neuve la moins chère livrable en France, tous modèles partenaires, France et étranger. 375 mm et 75 mm maximum, alimentation 750 W (8 broches PCIe de préférence). Classer par prix livré.
 - `ecran` : écran 27" 1440p au meilleur rapport qualité/prix livrable en France pour une RX 9070 XT. 165 Hz minimum (180 à 240 Hz idéal), IPS rapide ou OLED si le prix le permet, qualité mesurée par des tests (rtings.com, Monitors Unboxed, Les Numériques). Compare au MSI MAG 274QF X24.
 
+## Méthode : comparateurs d'abord (plus rapide)
+1. **Comparateurs de prix** (une page = tous les marchands, y compris Cdiscount, Fnac, Boulanger et les sites allemands qui bloquent les robots) : `labonneconfig.fr` et `gpuprix.com` (cartes graphiques), `www.idealo.fr`, `www.ledenicheur.fr`, `www.comparateur-gamer.fr`. Lire le prix le plus bas, le marchand, le stock et la date du relevé.
+2. **Bons plans du moment** : `www.dealabs.com` (promos actives seulement).
+3. **Tests** pour juger la qualité : `www.rtings.com`, `www.lesnumeriques.com`, `www.ginjfo.com`, `www.techpowerup.com`.
+4. **Vérification finale** du meilleur choix sur la fiche du marchand quand le site se laisse lire : Amazon.fr via `/dp/ASIN`, LDLC, Alternate.fr, TopAchat, Grosbill, Materiel.net. `tarifs.json` du dépôt contient aussi les prix des cartes graphiques relevés toutes les heures.
+5. Pour la carte Illicado, la liste des enseignes partenaires est sur `www.illicado.com`.
+- Si un site est refusé par le réseau de la session (« connect_rejected ») ou par un anti-robot (403, captcha), passer au suivant : ne jamais contourner, ne pas utiliser de proxy relais, ne pas demander d'accès réseau. La recherche web (WebSearch) voit aussi les prix indexés de ces sites.
+
 ## Règles
-- Chercher large : sites français (Amazon.fr, LDLC, Materiel.net, Alternate.fr, TopAchat, Grosbill, Cdiscount, Fnac, Boulanger, Darty, Rue du Commerce), étrangers qui livrent en France (Amazon.de, Alternate.de, Mindfactory, Caseking, Galaxus, Alza…), comparateurs (Idealo.fr, LeDénicheur, Geizhals, Dealabs).
+- Chercher large : sites français (Amazon.fr, LDLC, Materiel.net, Alternate.fr, TopAchat, Grosbill, Cdiscount, Fnac, Boulanger, Darty, Rue du Commerce), étrangers qui livrent en France (Amazon.de, Alternate.de, Mindfactory, Caseking, Galaxus, Alza…).
 - Un prix ne compte que s'il a été lu sur la fiche produit ou dans un comparateur récent, pour un produit neuf, en stock et livrable en France. Ne jamais inventer : sinon `null` ou « inconnu ».
 - Pour juger la qualité, citer des tests sérieux.
 
