@@ -39,25 +39,54 @@ function bars(){requestAnimationFrame(function(){requestAnimationFrame(function(
 function palSeg(){return seg(C.cartes.filter(function(c){return !c.actuel}).map(function(c){return [c.n,c.n]}),S.card,"card")}
 function gpuInput(p){return p.custom?'<div class="row2"><span>Ton prix pour la '+p.nom+' (€), facultatif</span><input id="gpuprice" type="number" inputmode="numeric" min="0" placeholder="0" value="'+(manual(p.nom)||"")+'" style="width:100px;background:#101217;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--fg);font-size:16px"></div>':""}
 
+/* ===== Agent IA partout : helpers ===== */
+var MA2AG={gpu:"gpu",psu:"alim",case:"boitier",cool:"ventirad",kb:"clavier",mouse:"souris",screen:"ecran"};
+var CP2AG={gpu:"gpu",psu:"alim",case:"boitier",cooler:"ventirad",fans:"ventilateurs",paste:"pate",msi:"ecran",clavier:"clavier",souris:"souris"};
+var AGCOMPS=[["gpu","Carte graphique"],["case","Boîtier"],["fans","Ventilateurs"],["cooler","Ventirad"],["paste","Pâte"],["msi","Écran"],["clavier","Clavier"],["souris","Souris"],["psu","Alimentation"]];
+function agOn(){return !!(AG&&AG.updated&&AG.missions)}
+function agM(k){var m=agOn()&&AG.missions[k];return m&&m.meilleur?m:null}
+function agPx(o){return o&&o.prix!=null?eur(o.prix):"prix non lu"}
+function agStamp(){return 'Bench refait par l\'agent IA '+ago(AG.updated)+' ('+fmtDate(AG.updated)+')'}
+function agPick(k,lab){var m=agM(k);if(!m)return "";var o=m.meilleur,u=safeUrl(o.url);
+  return '<div class="row2"><span><span class="pill good">Agent IA</span> <b>'+esc(o.nom)+'</b><br><span class="mute small">'+esc(o.site)+'</span></span><span class="r"><b>'+agPx(o)+'</b>'+(u?'<br><a class="lnk small" href="'+u+'" target="_blank" rel="noopener noreferrer">Voir →</a>':'')+'</span></div>'}
+function agPanier(){var pa=AG&&AG.panier;if(!pa||!pa.lignes||!pa.lignes.length)return "";
+  return '<div class="card"><b style="font-size:17px">Panier conseillé par l\'agent</b>'+pa.lignes.map(function(l){var m=agM(l.mission),u=m?safeUrl(m.meilleur.url):null;
+      return '<div class="row2"><span><b>'+esc(l.nom)+'</b><br><span class="mute small">'+esc(m?m.titre:l.mission)+' · '+esc(l.site)+(l.illicado?' · carte Illicado possible':'')+'</span></span><span class="r"><b>'+(l.prix!=null?eur(l.prix):"prix non lu")+'</b>'+(u?'<br><a class="lnk small" href="'+u+'" target="_blank" rel="noopener noreferrer">Voir →</a>':'')+'</span></div>'}).join("")+
+    '<div class="row2"><span><b>Total</b>'+(pa.illicado_utilise?'<br><span class="mute small">dont '+eur(pa.illicado_utilise)+' sur la carte Illicado</span>':'')+'</span><span class="r"><b>'+eur(pa.total||0)+'</b>'+(pa.reste_a_payer!=null?'<br><span class="small">reste à payer '+eur(pa.reste_a_payer)+'</span>':'')+'</span></div>'+
+    (pa.conseil?'<p class="small" style="margin:8px 0 0">'+esc(pa.conseil)+'</p>':'')+'</div>'}
+
 /* ===== Ma config ===== */
 function vConfig(){
   var chg=C.ma.filter(function(c){return c.statut==="change"}).length;
-  return '<h2>Ce que j\'ai</h2><p class="sub">'+(C.ma.length-chg)+' pièces à garder, '+chg+' à changer.</p><div class="grid g2">'+C.ma.map(function(c){
-    return '<div class="card cfg"><div class="top"><h3>'+c.nom+'</h3><span class="pill '+c.statut+'">'+(c.statut==="garde"?"Je garde":"À changer")+'</span></div><b>'+c.val+'</b><p>'+c.detail+'</p><p style="color:var(--fg)">'+c.note+'</p></div>'}).join("")+'</div>'}
+  var pa=agOn()&&AG.panier;
+  return '<h2>Ce que j\'ai</h2><p class="sub">'+(C.ma.length-chg)+' pièces à garder, '+chg+' à changer.'+(pa?' '+agStamp()+' : panier à '+eur(pa.total||0)+'.':'')+'</p><div class="grid g2">'+C.ma.map(function(c){var m=agM(MA2AG[c.id]),o=m&&m.meilleur;
+    var note=o?'<p style="color:var(--fg)"><span class="pill good">Agent IA</span> '+(c.id==="screen"?'Écran principal : ':c.id==="psu"?'':'Remplacé par ')+'<b>'+esc(o.nom)+'</b>'+(o.prix?' · '+eur(o.prix)+' ('+esc(o.site)+')':o.prix==null?' · prix non lu ('+esc(o.site)+')':'')+'</p><p class="mute small">'+esc(m.compare_au_choix_actuel||m.resume)+'</p>':'<p style="color:var(--fg)">'+c.note+'</p>';
+    return '<div class="card cfg"><div class="top"><h3>'+c.nom+'</h3><span class="pill '+c.statut+'">'+(c.statut==="garde"?"Je garde":"À changer")+'</span></div><b>'+c.val+'</b><p>'+c.detail+'</p>'+note+'</div>'}).join("")+'</div>'}
 
 /* ===== Objectif ===== */
-function vObjectif(){var p=pal(),t=total(p);var r=S.resale;var net={lo:Math.max(0,t.lo-r),hi:Math.max(0,t.hi-r)};
-  return '<h2>Ce que je dois avoir</h2><p class="sub">Choisis une carte : tout le site se cale dessus (alimentation comprise).</p>'+palSeg()+
-  '<div class="card"><div class="mute small">'+(p.custom?(p.items.some(function(i){return i.inconnu})?'Total hors carte graphique : aucun prix en stock trouvé, saisis le tien':(manual(p.nom)?'Total avec la carte à ton prix':'Total avec la carte à son meilleur prix en stock')):'Budget annoncé '+p.cible)+'</div><div class="big" style="color:'+p.accent+'">'+tl(p,t)+'</div><div class="mute small">total estimé · '+p.sous+'</div>'+gpuInput(p)+
+function vObjectif(){if(agOn()&&AG.panier)return vObjectifAg()+'<h2 style="margin-top:30px;font-size:20px">Simuler une autre carte</h2><p class="sub">Ancien calcul : paliers du document et relevé horaire des prix.</p>'+vObjectifDoc(true);return vObjectifDoc(false)}
+function vObjectifAg(){var pa=AG.panier,r=S.resale,rest=pa.reste_a_payer!=null?pa.reste_a_payer:(pa.total||0),alim=agM("alim");
+  var h='<h2>Ce que je dois avoir</h2><p class="sub">'+agStamp()+' : le meilleur choix de chaque pièce, revérifié chaque jour.</p>'+
+  '<div class="card"><div class="mute small">Total du panier de l\'agent</div><div class="big" style="color:#8fd3ff">'+eur(pa.total||0)+'</div><div class="mute small">'+(pa.illicado_utilise?'dont '+eur(pa.illicado_utilise)+' sur la carte Illicado · reste à payer '+eur(rest):'carte Illicado pas encore utilisée dans ce total')+(pa.lignes.some(function(l){return l.prix==null})?' · certains prix non lus, non comptés':'')+'</div>'+
   '<div class="row2" style="margin-top:14px"><span>Revente de la 1070 et de l\'alim (€)</span><input id="resale" type="number" inputmode="numeric" min="0" placeholder="0" value="'+(r||"")+'" style="width:100px;background:#101217;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--fg);font-size:16px"></div>'+
+  (r?'<div class="row2"><span>Reste à payer après revente</span><span class="r"><b>'+eur(Math.max(0,Math.round((rest-r)*100)/100))+'</b></span></div>':'')+'</div>'+
+  (pa.conseil?'<div class="note ok">'+esc(pa.conseil)+'</div>':'');
+  h+='<h2 style="margin-top:26px;font-size:20px">À acheter</h2><div class="grid">'+pa.lignes.map(function(l){var m=agM(l.mission),u=m?safeUrl(m.meilleur.url):null;
+    return '<div class="card"><div class="mute small">'+esc(m?m.titre:l.mission)+'</div><b style="font-size:17px">'+esc(l.nom)+'</b><div class="price-line"><span class="big" style="font-size:24px">'+(l.prix!=null?eur(l.prix):"Prix non lu")+'</span><span class="small mute">'+esc(l.site)+(l.illicado?' · carte Illicado':'')+'</span></div>'+(u?'<a class="lnk small" href="'+u+'" target="_blank" rel="noopener noreferrer">Voir l\'offre →</a>':'')+'</div>'}).join("")+'</div>';
+  h+='<h2 style="margin-top:26px;font-size:20px">Je garde</h2><div class="card">'+(alim?'<div class="row2"><span><b>Alimentation</b><br><span class="mute small">'+esc(alim.resume)+'</span></span><span class="r">'+esc(alim.meilleur.nom)+'</span></div>':'')+D.gardes.map(function(g){return '<div class="row2"><span><b>'+g[0]+'</b><br><span class="mute small">'+g[2]+'</span></span><span class="r">'+g[1]+'</span></div>'}).join("")+'</div>';
+  return h}
+function vObjectifDoc(sim){var p=pal(),t=total(p);var r=sim?0:S.resale;var net={lo:Math.max(0,t.lo-r),hi:Math.max(0,t.hi-r)};
+  return (sim?'':'<h2>Ce que je dois avoir</h2><p class="sub">Choisis une carte : tout le site se cale dessus (alimentation comprise).</p>')+palSeg()+
+  '<div class="card"><div class="mute small">'+(p.custom?(p.items.some(function(i){return i.inconnu})?'Total hors carte graphique : aucun prix en stock trouvé, saisis le tien':(manual(p.nom)?'Total avec la carte à ton prix':'Total avec la carte à son meilleur prix en stock')):'Budget annoncé '+p.cible)+'</div><div class="big" style="color:'+p.accent+'">'+tl(p,t)+'</div><div class="mute small">total estimé · '+p.sous+'</div>'+gpuInput(p)+
+  (sim?'':'<div class="row2" style="margin-top:14px"><span>Revente de la 1070 et de l\'alim (€)</span><input id="resale" type="number" inputmode="numeric" min="0" placeholder="0" value="'+(r||"")+'" style="width:100px;background:#101217;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--fg);font-size:16px"></div>')+
   (r?'<div class="row2"><span>Total après revente</span><span class="r"><b>'+tl(p,net)+'</b></span></div>':'')+'</div>'+
   '<h2 style="margin-top:26px;font-size:20px">À acheter</h2><div class="grid">'+p.items.map(function(it){var x=pr(it);
     return '<div class="card"><div class="mute small">'+it.k+'</div><b style="font-size:17px">'+it.n+'</b><div class="price-line"><span class="big" style="font-size:24px">'+(it.inconnu?'À relever':it.lo===it.hi?eur(x.lo):"env. "+eur(it.lo)+" à "+eur(it.hi))+'</span><span class="small mute">'+(x.live?"relevé "+ago(x.checked):it.s)+'</span></div></div>'}).join("")+'</div>'+
-  deBlock([S.card],"Ta carte en Allemagne")+
-  '<h2 style="margin-top:26px;font-size:20px">Je garde</h2><div class="card">'+D.gardes.map(function(g){return '<div class="row2"><span><b>'+g[0]+'</b><br><span class="mute small">'+g[2]+'</span></span><span class="r">'+g[1]+'</span></div>'}).join("")+'</div>'}
+  deBlock([S.card],"Ta carte en Allemagne")+(sim?'':
+  '<h2 style="margin-top:26px;font-size:20px">Je garde</h2><div class="card">'+D.gardes.map(function(g){return '<div class="row2"><span><b>'+g[0]+'</b><br><span class="mute small">'+g[2]+'</span></span><span class="r">'+g[1]+'</span></div>'}).join("")+'</div>')}
 
 /* ===== Pièces ===== */
-function vCompo(){var p=pal(),CP=COMPS.filter(function(c){return item(p,c[0])}).concat([["clavier","Clavier"],["souris","Souris"]]);if(S.comp!=="clavier"&&S.comp!=="souris"&&!item(p,S.comp))S.comp="gpu";
+function vCompo(){if(agOn())return vCompoAg();var p=pal(),CP=COMPS.filter(function(c){return item(p,c[0])}).concat([["clavier","Clavier"],["souris","Souris"]]);if(S.comp!=="clavier"&&S.comp!=="souris"&&!item(p,S.comp))S.comp="gpu";
   if(S.comp==="clavier"||S.comp==="souris"){var ac=achCat(S.comp);return '<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre ce que je dois avoir.</p>'+palSeg()+seg(CP,S.comp,"comp")+'<div class="note">'+ac.why+'</div>'+achList(S.comp)}var it=item(p,S.comp),m=C.ma.filter(function(c){return c.id===MAPMA[S.comp]})[0];var x=pr(it);
   var h='<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre ce que je dois avoir.</p>'+palSeg()+seg(CP,S.comp,"comp");
   h+='<div class="vs"><div class="c"><small>Actuel</small><b>'+(S.comp==="gpu"?C.ma[1].val:S.comp==="psu"?C.ma[2].val:m.val)+'</b><span class="mute small">'+(S.comp==="gpu"?C.ma[1].detail:S.comp==="psu"?C.ma[2].detail:m.detail)+'</span></div><div class="c t"><small>Cible</small><b>'+it.n+'</b><span class="mute small">'+it.s+'</span></div></div>';
@@ -67,12 +96,22 @@ function vCompo(){var p=pal(),CP=COMPS.filter(function(c){return item(p,c[0])}).
   if(S.comp==="gpu")h+=deBlock([S.card]);
   var tips={gpu:"Vérifier la longueur de la carte dans le boîtier. "+G(S.card).vram+" Go de mémoire vidéo ("+G(S.card).type+"), "+G(S.card).w+" W.",psu:"Puissance recommandée par le fabricant : "+G(S.card).psu+" W minimum pour cette carte.",case:"Mesurer la hauteur maximale de ventirad et la longueur maximale de carte avant de commander.",cooler:"Le DeepCool AG400 Digital Plus mesure 152,7 mm de haut (limite du boîtier : 165 mm). L'afficheur demande un connecteur USB 2.0 interne libre.",fans:"Pack de 5 : prévoir le sens du flux (entrée devant, sortie derrière et dessus).",paste:"Refaire la pâte lors du changement de ventirad.",msi:"27 pouces 1440p 240 Hz : ta RX 9070 y donne tout. Ton MSI G2442C reste en second écran pour YouTube et Discord (dalle et couleurs différentes, ce n'est pas gênant pour ça)."};
   return h+'<div class="note ok">'+tips[S.comp]+'</div>'+((S.comp==="case"||S.comp==="cooler")?achList(S.comp==="case"?"boitier":"ventirad"):"")}
+function cpActuel(k){var id={gpu:"gpu",psu:"psu",case:"case",cooler:"cool",fans:"case",paste:"cool",msi:"screen",clavier:"kb",souris:"mouse"}[k];return C.ma.filter(function(c){return c.id===id})[0]}
+function vCompoAg(){var ks=AGCOMPS.map(function(c){return c[0]});if(ks.indexOf(S.comp)<0)S.comp="gpu";var k=S.comp,m=agM(CP2AG[k]),a=cpActuel(k);
+  var h='<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre le choix de l\'agent IA ('+ago(AG.updated)+').</p>'+seg(AGCOMPS,k,"comp");
+  if(!m)return h+'<div class="note">L\'agent n\'a pas encore de résultat pour cette pièce.</div>';var o=m.meilleur;
+  h+='<div class="vs"><div class="c"><small>Actuel</small><b>'+(k==="fans"?"Ventilateurs du boîtier actuel":k==="paste"?"Pâte d'origine":a.val)+'</b><span class="mute small">'+(a?a.detail:"")+'</span></div><div class="c t"><small>Choix de l\'agent</small><b>'+esc(o.nom)+'</b><span class="mute small">'+esc(o.site)+' · '+esc(o.stock)+'</span></div></div>';
+  h+='<div class="card" style="margin-top:12px"><b style="font-size:17px">'+esc(m.titre)+'</b>'+(m.erreur?'<div class="mute small" style="margin:4px 0">'+esc(m.erreur)+'</div>':'')+'<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agOffre(o,true)+(m.alternatives||[]).map(function(x){return agOffre(x,false)}).join("")+
+    (m.avertissements&&m.avertissements.length?'<div class="mute small" style="margin-top:6px">⚠ '+m.avertissements.map(esc).join("<br>⚠ ")+'</div>':'')+(m.verifie?'<div class="mute small" style="margin-top:6px">Recherche du '+fmtDate(m.verifie)+'</div>':'')+'</div>';
+  if(m.compare_au_choix_actuel)h+='<div class="note ok">'+esc(m.compare_au_choix_actuel)+'</div>';
+  if(k==="gpu")h+=deBlock(["RX 9070","RX 9070 XT"]);
+  return h}
 function prAlt(a){var r=P.items[a.id];return r&&r.source==="site"?r.price:a.p}
 
 /* ===== Bench ===== */
 function vBench(){var h='<h2>Benchmarks</h2><p class="sub">Cartes proposées et pièces que je garde. Sources du '+C.bench_date+'.</p>'+seg([["cartes","Cartes graphiques"],["gardes","Pièces que je garde"],["achats","Ventirads, boîtiers, claviers, souris"]],S.bsec,"bsec");
   if(S.bsec==="gardes")return h+vGardes();
-  if(S.bsec==="achats")return h+["ventirad","boitier","clavier","souris"].map(function(i){return '<h2 style="margin-top:20px;font-size:20px">'+achCat(i).n+'</h2>'+achList(i)}).join("");
+  if(S.bsec==="achats")return h+["ventirad","boitier","clavier","souris"].map(function(i){return '<h2 style="margin-top:20px;font-size:20px">'+achCat(i).n+'</h2>'+(agM(i)?'<div class="card">'+agPick(i)+'</div>':'')+achList(i)}).join("");
   var withPerf=C.cartes.filter(function(c){return c.perf!=null}).sort(function(a,b){return b.perf-a.perf}),max=withPerf[0].perf;
   var col=function(c){return c.actuel?"#6b7080":"#8fd3ff"};
   h+='<div class="card"><div class="mute small" style="margin-bottom:6px">Performance relative en jeu 4K · RTX 5070 Ti = 100</div>'+withPerf.map(function(c){
@@ -101,21 +140,22 @@ function vGoulot(){var spec=C.cartes[Math.min(S.gpu,C.cartes.length-1)],g=spec.n
   var items=[];
   items.push({t:"Carte graphique",c:gpuBound?(cur?"bad":"mid"):"good",d:gpuBound?(cur?"La carte limite presque tout en "+res.toUpperCase()+" : le processeur attend la GTX 1070.":"En "+res.toUpperCase()+", c'est la carte qui fixe les FPS, pas le processeur. C'est le comportement voulu."):"En "+res.toUpperCase()+" avec la "+g+", le processeur peut commencer à limiter. Règle générale, pas une mesure."});
   items.push({t:"Mémoire vidéo ("+spec.vram+" Go)",c:spec.vram<=8?"bad":spec.vram<16?"mid":"good",d:spec.vram<=8?"8 Go est souvent insuffisant en 4K avec textures élevées : risque de saccades.":spec.vram<16?"12 Go : juste pour le 4K, et sous ton minimum de 16 Go.":"Suffisant pour le 4K sur les jeux actuels."});
-  items.push({t:"Alimentation actuelle (750 W)",c:pc,d:"Charge estimée "+load+" W ("+spec.w+" carte + "+C.cpuW+" processeur max + "+C.autresW+" reste) soit "+pct+" % de l'alim. "+(spec.psu>750?"Le fabricant conseille "+spec.psu+" W : à remplacer.":"Marge correcte.")});
-  items.push({t:"Ventirad actuel (Pure Rock Slim 2)",c:"bad",d:"Donné pour ~145 W alors que le processeur monte à "+C.cpuW+" W : il bride le processeur en jeu lourd. Le DeepCool AG400 Digital Plus (152,7 mm, 2 ventilateurs) règle le problème."});
+  items.push({t:"Alimentation actuelle (750 W)",c:pc,d:"Charge estimée "+load+" W ("+spec.w+" carte + "+C.cpuW+" processeur max + "+C.autresW+" reste) soit "+pct+" % de l'alim. "+(spec.psu>750?"Le fabricant conseille "+spec.psu+" W : à remplacer.":"Marge correcte.")+(agM("alim")?" Agent IA : "+esc(agM("alim").meilleur.nom)+".":"")});
+  items.push({t:"Ventirad actuel (Pure Rock Slim 2)",c:"bad",d:"Donné pour ~145 W alors que le processeur monte à "+C.cpuW+" W : il bride le processeur en jeu lourd. "+(agM("ventirad")?"Choix de l'agent IA : "+esc(agM("ventirad").meilleur.nom)+" ("+agPx(agM("ventirad").meilleur)+").":"Le DeepCool AG400 Digital Plus (152,7 mm, 2 ventilateurs) règle le problème.")});
   items.push({t:"Processeur i5-14600KF",c:"good",d:"14 cœurs, largement suffisant pour le 4K. À surveiller seulement en 1080p avec une carte très rapide."});
   items.push({t:"Mémoire DDR5 32 Go",c:"good",d:"Aucun frein pour le jeu. Vérifie que XMP/EXPO est activé."});
   items.push({t:"Carte mère B760",c:"good",d:"Pas un frein de performance. BIOS à jour : la stabilité des 13e/14e générations est couverte."});
   var worst=items.filter(function(i){return i.c==="bad"});
   var lab={bad:"Limite",mid:"À surveiller",good:"OK"};
-  return '<h2>Goulots d\'étranglement</h2><p class="sub">Où ma config se fait freiner, selon la carte et la résolution.</p>'+
+  var ag=agM("gpu");
+  return '<h2>Goulots d\'étranglement</h2><p class="sub">Où ma config se fait freiner, selon la carte et la résolution.</p>'+(ag?'<div class="note ok"><span class="pill good">Agent IA</span> Carte conseillée : <b>'+esc(ag.meilleur.nom)+'</b> à '+agPx(ag.meilleur)+'. Choisis-la ci-dessous pour voir ses goulots.</div>':'')+
   seg(C.cartes.map(function(c,i){return [i,c.actuel?c.n+" (actuel)":c.n]}),S.gpu,"gpu")+seg([["1080p","1080p"],["1440p","1440p"],["4k","4K"]],S.res,"res")+
   '<div class="note '+(worst.length?"bad":"ok")+'"><b>'+(worst.length?worst.length+" maillon"+(worst.length>1?"s":"")+" limitant"+(worst.length>1?"s":""):"Aucun maillon bloquant")+'</b><br>'+(worst.length?worst.map(function(w){return w.t}).join(" · "):"Cette configuration est équilibrée pour "+res.toUpperCase()+".")+'</div>'+
   '<div class="card gauge" style="margin-top:12px"><div class="lab"><span>Charge de l\'alimentation actuelle</span><b>'+load+' / '+psu+' W</b></div><div class="track"><div class="fill" data-w="'+Math.min(pct,100)+'" style="background:'+(pc==="bad"?"var(--warn)":pc==="mid"?"var(--a3)":"var(--ok)")+'"></div></div><div class="mute small">Estimation : puissance max de la carte + processeur à pleine charge + 75 W pour le reste. Pas une mesure.</div></div>'+
   items.map(function(i){return '<div class="verdict"><span class="pill '+i.c+'">'+lab[i.c]+'</span><div><b>'+i.t+'</b>'+i.d+'</div></div>'}).join("")}
 
 /* ===== Prix ===== */
-function vPrix(){if(S.psec==='agent')return vAgent();if(S.psec==='bench')return vTarifs();if(S.psec==='ecrans')return vEcrans();if(S.psec==='achats')return vAchats();var p=pal();var rows=p.items.slice();var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec")+'<p class="sub">'+(live()?"Relevé automatique toutes les heures, quand les sites répondent.":"Pour l'instant : prix du document du "+D.releve+". Le relevé automatique n'a pas encore lu de page.")+'</p>'+palSeg();
+function vPrix(){if(S.psec==='agent')return vAgent();if(S.psec==='bench')return vTarifs();if(S.psec==='ecrans')return vEcrans();if(S.psec==='achats')return vAchats();var p=pal();var rows=p.items.slice();var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec")+(agOn()&&AG.panier?'<p class="sub">'+agStamp()+'. Détail pièce par pièce : onglet Agent IA.</p>'+agPanier()+'<h2 style="margin-top:26px;font-size:20px">Simulation par carte</h2>':'')+'<p class="sub">'+(live()?"Relevé automatique toutes les heures, quand les sites répondent.":"Pour l'instant : prix du document du "+D.releve+". Le relevé automatique n'a pas encore lu de page.")+'</p>'+palSeg();
   var deals=[];
   h+='<div class="card">'+rows.map(function(it){var x=pr(it),r=P.items[it.id]||{},ref=(r.ref||it.lo)*(it.q||1);var d=x.live&&it.lo===it.hi?x.lo-ref:0;if(d<=-ref*0.03)deals.push([it,x.lo,ref]);
     var st=x.live?'<span class="pill good">Relevé '+ago(x.checked)+'</span>':'<span class="pill mid">Document</span>';
@@ -155,10 +195,11 @@ function vAchats(){
   function mn(o,k){return o[k]?o[k].p:null}
   function best(c,k){var b=null;c.opts.forEach(function(o){var p=mn(o,k);if(p!==null&&(b===null||p<b))b=p});return b}
   
+  if(agOn()&&AG.panier){var il=AG.panier.lignes.filter(function(l){return l.illicado});h+='<div class="card"><span class="pill good">Agent IA</span> <b>Carte Illicado dans le panier du jour</b><p class="small" style="margin:6px 0">'+(AG.panier.illicado_utilise?eur(AG.panier.illicado_utilise)+' payés avec la carte, reste à payer '+eur(AG.panier.reste_a_payer)+'.':'Aucun prix lu chez une enseigne Illicado aujourd\'hui : la carte n\'est pas encore comptée.')+'</p>'+il.map(function(l){return '<div class="row2"><span><b>'+esc(l.nom)+'</b><br><span class="mute small">'+esc(l.site)+'</span></span><span class="r"><b>'+(l.prix!=null?eur(l.prix):"prix non lu")+'</b></span></div>'}).join("")+'<div class="mute small" style="margin-top:6px">'+agStamp()+'. Les cartes ci-dessous sont l\'ancien relevé du '+A.releve+'.</div></div>'}
   h+='<p class="sub">Prix relevés le '+A.releve+' (photos du moment, à revérifier sur la fiche). « Avec carte » = uniquement les enseignes Illicado en ligne (Amazon.fr, Boulanger, Cdiscount, Fnac, Électro Dépôt) ; Darty et Gamecash sont en magasin seulement.</p>';
   h+='<div class="card"><b>Que prendre en premier ?</b>'+
    '<div class="verdict"><span class="pill bad">1</span><div><b>Ventirad</b>Ton Slim 2 bride le processeur (145 W annoncés pour 181 W demandés). Le plus utile pour la même somme.</div></div>'+
-   '<div class="verdict"><span class="pill mid">2</span><div><b>Boîtier</b>Il faut surtout du flux d\'air et de la place pour la RX 9070. Le HYTE Y60 à 119 € sur Amazon (ATX, noir, double vitre, 3 ventilateurs fournis) est choisi ; l\'Aerocool P500C à 84,99 € reste l\'alternative.</div></div>'+
+   '<div class="verdict"><span class="pill mid">2</span><div><b>Boîtier</b>Il faut surtout du flux d\'air et de la place pour la RX 9070. '+(agM("boitier")?'Choix de l\'agent IA : '+esc(agM("boitier").meilleur.nom)+' à '+agPx(agM("boitier").meilleur)+'.':'Le HYTE Y60 à 119 € sur Amazon (ATX, noir, double vitre, 3 ventilateurs fournis) est choisi ; l\'Aerocool P500C à 84,99 € reste l\'alternative.')+'</div></div>'+
    '<div class="verdict"><span class="pill good">3</span><div><b>Clavier</b>Confort et plaisir, pas de gain de performance.</div></div>'+
    '<div class="verdict"><span class="pill good">4</span><div><b>Souris</b>Tu t\'en fiches : la moins chère RGB suffit.</div></div></div>';
   var tK=best(A.cats[2],"avec"),sK=A.cats[2].opts[1],g=sK.avec.p,m=A.cats[3].opts[0].avec.p,v=A.cats[0].opts[0].avec.p,b=A.cats[1].opts[0].sans.p;
@@ -238,7 +279,7 @@ function render(){
   bars();
 }
 function head(){var ls=T.updated||null;Object.keys(P.items).forEach(function(k){var i=P.items[k];if(i.source==="site"&&(!ls||i.checked>ls))ls=i.checked});
-  $("dot").className=ls?"":"off";$("maj").textContent=ls?"Prix relevés "+ago(ls):"Prix du document · "+D.releve}
+  $("dot").className=ls?"":"off";$("maj").textContent=(ls?"Prix relevés "+ago(ls):"Prix du document · "+D.releve)+(agOn()?" · Agent IA "+ago(AG.updated):"")}
 $("tabbar").innerHTML=TABS.map(function(t){return '<button data-t="'+t[0]+'"><svg viewBox="0 0 24 24">'+ICON[t[0]]+'</svg>'+t[1]+'</button>'}).join("");
 $("tabbar").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;save("tab",b.dataset.t);render();window.scrollTo({top:0,behavior:"smooth"})});
 document.querySelector("main").addEventListener("click",function(e){var b=e.target.closest(".seg button");if(!b)return;var v=b.dataset.v;save(b.dataset.k,/^\d+$/.test(v)?+v:v);render()});
@@ -252,6 +293,6 @@ window.addEventListener("mouseup",function(){if(dr){var s=dr.s;setTimeout(functi
 render();head();
 fetch("tarifs.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j){T=j;render();head()}}).catch(function(){});
 fetch("prices.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j){P=j;render();head()}}).catch(function(){});
-fetch("agent.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j){AG=j;render()}}).catch(function(){});
+fetch("agent.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j){AG=j;render();head()}}).catch(function(){});
 setInterval(function(){head()},60000);
 })();
