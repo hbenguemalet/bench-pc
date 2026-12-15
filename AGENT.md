@@ -15,8 +15,8 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 | Mission | Choix actuel |
 |---|---|
 | gpu | AMD Radeon RX 9070 (16 Go) ; RX 9070 XT si l'écart de prix est faible |
-| boitier | HYTE Y60 noir, 119 € Amazon.fr (limites : carte 375 × 75 mm, ventirad 160 mm, livré sans ventilateurs utiles) |
-| ventilateurs | à acheter si le boîtier n'en fournit pas assez (30 à 60 €) |
+| boitier | Antec C5 ARGB noir, 124,95 € LDLC (limites : carte 410 mm, ventirad 160 mm ; 7 ventilateurs ARGB fournis) |
+| ventilateurs | rien à acheter avec le C5 (7 ventilateurs ARGB fournis) |
 | ventirad | DeepCool AG400 Digital Plus, 152,7 mm, 35 € Darty en magasin |
 | pate | à choisir (~10 €) |
 | ecran | MSI MAG 274QF X24 (27", 1440p, 240 Hz), 169,90 € Grosbill |
