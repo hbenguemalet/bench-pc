@@ -17,7 +17,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 | gpu | AMD Radeon RX 9070 (16 Go) ; RX 9070 XT si l'écart de prix est faible |
 | boitier | Antec C5 ARGB noir, 124,95 € LDLC (limites : carte 410 mm, ventirad 160 mm ; 7 ventilateurs ARGB fournis) |
 | ventilateurs | rien à acheter avec le C5 (7 ventilateurs ARGB fournis) |
-| ventirad | DeepCool AG400 Digital Plus, 152,7 mm, 35 € Darty en magasin |
+| ventirad | DeepCool AG400 Digital Plus, 152,7 mm, 35 € Darty en magasin (fiche : https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/deepcool_ag400_digital_plus.html) |
 | pate | à choisir (~10 €) |
 | ecran | MSI MAG 274QF X24 (27", 1440p, 240 Hz), 169,90 € Grosbill |
 | clavier | mécanique hot-swap RGB, AZERTY de préférence |
