@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:40:36Z",
+ "updated": "2026-12-16T09:14:09Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 11,
+     "nb": 12,
      "nb_stock": 6,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -20,15 +20,14 @@
      "site": "LDLC",
      "lu": true,
      "erreur": null,
-     "nb": 16,
-     "nb_stock": 13,
+     "nb": 17,
+     "nb_stock": 14,
      "meilleur": {
-      "nom": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 1049.95,
-      "url": "https://www.ldlc.com/fiche/PB00676216.html"
+      "nom": "ASUS PRIME GeForce RTX 5060 Ti OC Edition 16GB - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 1044.95,
+      "url": "https://www.ldlc.com/fiche/PB00761500.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -78,14 +77,13 @@
      "lu": true,
      "erreur": null,
      "nb": 14,
-     "nb_stock": 9,
+     "nb_stock": 10,
      "meilleur": {
-      "nom": "Gainward GeForce RTX 5070 Python III OC - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 1149.95,
-      "url": "https://www.ldlc.com/fiche/PB00669923.html"
+      "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 1119.95,
+      "url": "https://www.ldlc.com/fiche/PB00671172.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -133,8 +131,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -174,8 +171,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -215,8 +211,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -256,8 +251,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -299,14 +293,13 @@
      "lu": true,
      "erreur": null,
      "nb": 18,
-     "nb_stock": 9,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 1739.95,
       "url": "https://www.ldlc.com/fiche/PB00666549.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -343,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 10,
+     "nb_stock": 9,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
       "prix": 2089.0,
@@ -356,14 +349,13 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 16,
+     "nb_stock": 18,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 2229.95,
       "url": "https://www.ldlc.com/fiche/PB00753812.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -412,15 +404,14 @@
      "site": "LDLC",
      "lu": true,
      "erreur": null,
-     "nb": 10,
-     "nb_stock": 10,
+     "nb": 11,
+     "nb_stock": 11,
      "meilleur": {
       "nom": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB - 16 Go GDDR6 - HDMI/Dual-DisplayPort - PCI Express ",
       "prix": 949.95,
       "url": "https://www.ldlc.com/fiche/PB00686779.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -476,8 +467,7 @@
       "prix": 1199.95,
       "url": "https://www.ldlc.com/fiche/PB00671036.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -500,7 +490,7 @@
      "nb_stock": 1,
      "meilleur": {
       "nom": "Gigabyte Radeon RX 9070 GAMING OC 16G",
-      "prix": 1169.9,
+      "prix": 1099.0,
       "url": "https://www.grosbill.com/gigabyte-radeon-rx-9070-gaming-oc-16g-150374"
      },
      "moins_cher_hors_stock": null
@@ -533,8 +523,7 @@
       "prix": 1449.95,
       "url": "https://www.ldlc.com/fiche/PB00671204.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -582,8 +571,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -623,8 +611,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -665,15 +652,14 @@
      "site": "LDLC",
      "lu": true,
      "erreur": null,
-     "nb": 17,
+     "nb": 16,
      "nb_stock": 15,
      "meilleur": {
-      "nom": "MSI GeForce RTX 5090 32G VENTUS 3X OC - 32 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 9299.95,
-      "url": "https://www.ldlc.com/fiche/PB00661910.html"
+      "nom": "Gigabyte AORUS GeForce RTX 5090 MASTER 32G - 32 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 8454.95,
+      "url": "https://www.ldlc.com/fiche/PB00764942.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -683,7 +669,7 @@
      "nb_stock": 4,
      "meilleur": {
       "nom": "Gigabyte AORUS GeForce RTX 5090 MASTER 32G",
-      "prix": 8929.96,
+      "prix": 8454.95,
       "url": "https://www.materiel.net/produit/202611190039.html"
      },
      "moins_cher_hors_stock": null

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:38:26Z",
+ "updated": "2026-12-16T09:13:33Z",
  "note": "Valeurs initiales du document. Le workflow bench-prix remplace price/stock/checked quand la lecture réussit.",
  "items": {
   "p1-gpu": {
@@ -7,7 +7,7 @@
    "ref": 1553,
    "price": 1571.0,
    "stock": true,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -30,16 +30,15 @@
    "ref": 109.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-14T17:33:12Z",
-   "status": "stale",
+   "checked": "2026-12-16T09:13:33Z",
+   "status": "live",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      119.95
     ]
-   ],
-   "erreur": "URLError"
+   ]
   },
   "p1-paste": {
    "url": null,
@@ -55,7 +54,7 @@
    "ref": 1385,
    "price": 1400.0,
    "stock": false,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -78,7 +77,7 @@
    "ref": 1939,
    "price": 2089.0,
    "stock": true,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -105,16 +104,15 @@
    "ref": 119.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-14T17:33:12Z",
-   "status": "stale",
+   "checked": "2026-12-16T09:13:33Z",
+   "status": "live",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      119.95
     ]
-   ],
-   "erreur": "URLError"
+   ]
   },
   "p2-paste": {
    "url": null,
@@ -130,7 +128,7 @@
    "ref": 2205,
    "price": 2229.0,
    "stock": true,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -153,32 +151,30 @@
    "ref": 9199.99,
    "price": 9199.99,
    "stock": true,
-   "checked": "2026-12-14T17:33:12Z",
-   "status": "stale",
+   "checked": "2026-12-16T09:13:33Z",
+   "status": "live",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      9199.99
     ]
-   ],
-   "erreur": "URLError"
+   ]
   },
   "p3-psu": {
    "url": "https://www.ldlc.com/fiche/PB00652458.html",
    "ref": 149.95,
    "price": 119.95,
    "stock": true,
-   "checked": "2026-12-14T17:33:12Z",
-   "status": "stale",
+   "checked": "2026-12-16T09:13:33Z",
+   "status": "live",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      119.95
     ]
-   ],
-   "erreur": "URLError"
+   ]
   },
   "p3-paste": {
    "url": null,
@@ -194,7 +190,7 @@
    "ref": 119.9,
    "price": 119.9,
    "stock": true,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -209,7 +205,7 @@
    "ref": 144.9,
    "price": 144.9,
    "stock": true,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -224,7 +220,7 @@
    "ref": 162.9,
    "price": 162.9,
    "stock": true,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -239,7 +235,7 @@
    "ref": 169.9,
    "price": 169.9,
    "stock": true,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -254,7 +250,7 @@
    "ref": 379.9,
    "price": 379.9,
    "stock": true,
-   "checked": "2026-12-15T19:38:26Z",
+   "checked": "2026-12-16T09:13:33Z",
    "status": "live",
    "source": "site",
    "hist": [
