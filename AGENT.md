@@ -15,7 +15,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 | Mission | Choix actuel |
 |---|---|
 | gpu | AMD Radeon RX 9070 (16 Go) ; RX 9070 XT si l'écart de prix est faible |
-| boitier | M.RED Crystal Sea Air Black, 129,99 € Grosbill / Cybertek (prix donné par Hugo ; fiches illisibles par curl). D'après la recherche web : 7 ventilateurs ARGB 120 mm fournis, ATX ; longueur de carte et hauteur de ventirad à confirmer (variantes Crystal Sea : carte 400 mm). Choix principal d'Hugo. Second choix d'Hugo : MUSETEX Y6 noir, 97,99 € Amazon.fr (B0GDFFSFTF, 7 ventilateurs ARGB Infinity Mirror, carte 410 mm, ventirad 160 mm), indisponible le 16/12. Ne proposer autre chose que si c'est aussi un aquarium avec ventilateurs ARGB fournis à prix égal ou inférieur ; garder le Y6 en alternative |
+| boitier | M.RED Crystal Sea Air Black, 129,99 € Grosbill / Cybertek (prix donné par Hugo). Fiche Grosbill lue par Hugo le 16/12 : moyen tour ATX/mATX/ITX, carte 400 mm, ventirad 160 mm, alim 180 mm, 7 ventilateurs ARGB 120 mm fournis (contrôleur NOVA by M.RED), façade et côté en verre trempé, radiateurs 360 mm haut et bas, USB 3.0 + 2.0 (pas d'USB-C). Choix principal d'Hugo. Second choix : MUSETEX Y6 noir, 97,99 € Amazon.fr (B0GDFFSFTF, indisponible le 16/12). Ne proposer autre chose que si c'est aussi un aquarium avec ventilateurs ARGB fournis à prix égal ou inférieur ; garder le Y6 en alternative |
 | ventilateurs | rien à acheter avec le C5 (7 ventilateurs ARGB fournis) |
 | ventirad | DeepCool AG400 Digital Plus, 152,7 mm, 35 € Darty en magasin (fiche : https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/deepcool_ag400_digital_plus.html) |
 | pate | à choisir (~10 €) |

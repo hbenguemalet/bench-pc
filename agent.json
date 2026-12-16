@@ -154,18 +154,20 @@
   },
   "boitier": {
    "titre": "Boîtier",
-   "resume": "Choix principal d'Hugo : M.RED Crystal Sea Air Black à 129,99 € chez Grosbill / Cybertek (prix donné par Hugo : les fiches bloquent la lecture automatique). Le MUSETEX Y6 à 97,99 € est le second choix, mais il est indisponible sur Amazon.fr le 16/12. L'Antec C5 ARGB à 124,95 € chez LDLC est le moins cher disponible avec 7 ventilateurs ARGB.",
+   "resume": "Choix principal d'Hugo : M.RED Crystal Sea Air Black à 129,99 € chez Grosbill / Cybertek. Fiche confirmée : carte 400 mm, ventirad 160 mm, alim 180 mm, 7 ventilateurs ARGB fournis ; la RX 9070 XT Pulse (320 mm) et l'AG400 (152,7 mm) passent. Second choix : MUSETEX Y6 à 97,99 €, indisponible sur Amazon.fr le 16/12 ; l'Antec C5 ARGB à 124,95 € (LDLC) est le moins cher disponible.",
    "meilleur": {
     "nom": "M.RED Crystal Sea Air Black (aquarium) — choix principal d'Hugo",
     "prix": 129.99,
     "port": null,
     "site": "Grosbill / Cybertek (prix donné par Hugo)",
     "url": "https://www.grosbill.com/m-red-crystal-sea-air-black-169614",
-    "stock": "inconnu (fiches Grosbill et Cybertek refusées en 403, anti-robot)",
+    "stock": "inconnu (fiche Grosbill lue par Hugo, stock non relevé)",
     "livraison_france": "inconnu",
-    "points_forts": "D'après les résultats de recherche : 7 ventilateurs ARGB 120 mm (3 haut, 3 côté, 3 supports bas, 1 arrière), ATX/Micro-ATX/Mini-ITX, watercooling compatible. Choisi par Hugo pour le look.",
-    "points_faibles": "5 € de plus que l'Antec C5 et 32 € de plus que le Y6. Longueur de carte (variantes Crystal Sea : 400 mm) et hauteur de ventirad non confirmées pour la version Air : la RX 9070 XT Pulse fait 320 mm, l'AG400 152,7 mm. Pas une enseigne Illicado.",
-    "sources_tests": []
+    "points_forts": "Fiche Grosbill (relevée par Hugo le 16/12) : moyen tour ATX / Micro-ATX / Mini-ITX, carte graphique jusqu'à 400 mm, ventirad jusqu'à 160 mm, alimentation jusqu'à 180 mm, 7 ventilateurs ARGB 120 mm fournis (contrôleur NOVA by M.RED), façade et panneau latéral en verre trempé, radiateurs 360 mm en haut et en bas, filtre magnétique en haut, 7 slots. Choisi par Hugo pour le look.",
+    "points_faibles": "5 € de plus que l'Antec C5 et 32 € de plus que le Y6. Connectique façade : USB 3.0 et USB 2.0, pas d'USB-C. Alimentation limitée à 180 mm (vérifier la CX750). Pas une enseigne Illicado. Prix donné par Hugo, non relu.",
+    "sources_tests": [
+     "Fiche technique Grosbill M.RED Crystal Sea Air Black (relevée par Hugo)"
+    ]
    },
    "alternatives": [
     {
@@ -201,7 +203,7 @@
     "Vendeur du Y6 non vérifiable (aucune offre), donc compatibilité carte Illicado non confirmée.",
     "Sites bloqués par le réseau (connect_rejected) : idealo.fr, ledenicheur.fr, comparateur-gamer.fr.",
     "Non consultés faute de temps : labonneconfig.fr, dealabs.com, Alternate, TopAchat, Materiel.net.",
-    "Prix de l'Air (129,99 €) donné par Hugo, non relu : Grosbill et Cybertek refusent la lecture automatique (403 anti-robot). Longueur de carte, hauteur de ventirad et nombre de ventilateurs non confirmés sur fiche."
+    "Prix de l'Air (129,99 €) donné par Hugo, non relu : Grosbill et Cybertek refusent la lecture automatique (403 anti-robot). Caractéristiques de la fiche Grosbill relevées par Hugo."
    ],
    "verifie": "2026-12-16T05:52:00+00:00",
    "erreur": null
@@ -267,8 +269,7 @@
     "Bloqués par le réseau (connect_rejected) : idealo.fr, ledenicheur.fr, comparateur-gamer.fr, dealabs.com, labonneconfig.fr.",
     "Fiche Amazon.fr lue (HTTP 200) mais prix et stock du boîtier non extraits de la page.",
     "Nombre de ventilateurs : 7 selon Amazon.fr et la plupart des sources, 6 sur certains listings Newegg de variantes.",
-    "Aucun kit vérifié chez une enseigne Illicado ; frais de port Materiel.net non lus.",
-    "Le Crystal Sea Air Black (choix principal) : 7 ventilateurs ARGB annoncés d'après la recherche web, non confirmés sur fiche."
+    "Aucun kit vérifié chez une enseigne Illicado ; frais de port Materiel.net non lus."
    ],
    "verifie": "2026-12-16T05:55:00+00:00",
    "erreur": null
@@ -346,7 +347,7 @@
     "Les prix TopAchat, LDLC, Grosbill et Materiel.net viennent de l'index WebSearch, pas des fiches lues.",
     "Aucun test trouvé avec un i5-14600K précisément (tests sur i9-13900K, i7-14700K, i9-12900K).",
     "Pâte thermique fournie d'après les fabricants, non relue sur les fiches.",
-    "Hauteur maximale de ventirad du Crystal Sea Air Black non confirmée : l'AG400 mesure 152,7 mm (le Y6 accepte 160 mm)."
+    "Boîtier Crystal Sea Air Black : ventirad jusqu'à 160 mm (fiche Grosbill) : l'AG400 (152,7 mm) passe."
    ],
    "verifie": "2026-12-16T05:47:00+00:00",
    "erreur": null
