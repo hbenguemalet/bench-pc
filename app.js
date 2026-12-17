@@ -72,7 +72,7 @@ function vObjectifAg(){var pa0=AG.panier,r=S.resale,alim=agM("alim");var lg=pa0.
   '<div class="row2" style="margin-top:14px"><span>Revente de la 1070 et de l\'alim (€)</span><input id="resale" type="number" inputmode="numeric" min="0" placeholder="0" value="'+(r||"")+'" style="width:100px;background:#101217;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--fg);font-size:16px"></div>'+
   (r?'<div class="row2"><span>Reste à payer après revente</span><span class="r"><b>'+eur(Math.max(0,Math.round((rest-r)*100)/100))+'</b></span></div>':'')+'</div>'+
   '<div class="mute small" style="margin:8px 0">Écran, clavier et souris : voir Prix &gt; Mon panier.</div>';
-  h+='<h2 style="margin-top:26px;font-size:20px">À acheter</h2><div class="grid">'+pa.lignes.map(function(l){var m=agM(l.mission),u=m?safeUrl(m.meilleur.url):null;
+  h+='<div id="pc3d-slot"></div><h2 style="margin-top:26px;font-size:20px">À acheter</h2><div class="grid">'+pa.lignes.map(function(l){var m=agM(l.mission),u=m?safeUrl(m.meilleur.url):null;
     return '<div class="card"><div class="mute small">'+esc(m?m.titre:l.mission)+'</div><b style="font-size:17px">'+esc(l.nom)+'</b><div class="price-line"><span class="big" style="font-size:24px">'+(l.prix!=null?eur(l.prix):"Prix non lu")+'</span><span class="small mute">'+esc(l.site)+(l.illicado?' · carte Illicado':'')+'</span></div>'+(u?'<a class="lnk small" href="'+u+'" target="_blank" rel="noopener noreferrer">Voir l\'offre →</a>':'')+'</div>'}).join("")+'</div>';
   h+='<h2 style="margin-top:26px;font-size:20px">Je garde</h2><div class="card">'+(alim?'<div class="row2"><span><b>Alimentation</b><br><span class="mute small">'+esc(alim.resume)+'</span></span><span class="r">'+esc(alim.meilleur.nom)+'</span></div>':'')+D.gardes.map(function(g){return '<div class="row2"><span><b>'+g[0]+'</b><br><span class="mute small">'+g[2]+'</span></span><span class="r">'+g[1]+'</span></div>'}).join("")+'</div>';
   return h}
@@ -81,7 +81,7 @@ function vObjectifDoc(sim){var p0=pal(),p=Object.assign({},p0,{items:p0.items.fi
   '<div class="card"><div class="mute small">'+(p.custom?(p.items.some(function(i){return i.inconnu})?'Total hors carte graphique : aucun prix en stock trouvé, saisis le tien':(manual(p.nom)?'Total avec la carte à ton prix':'Total avec la carte à son meilleur prix en stock')):'Budget annoncé (écran compris) '+p.cible)+'</div><div class="big" style="color:'+p.accent+'">'+tl(p,t)+'</div><div class="mute small">total estimé · '+p.sous+'</div>'+gpuInput(p)+
   (sim?'':'<div class="row2" style="margin-top:14px"><span>Revente de la 1070 et de l\'alim (€)</span><input id="resale" type="number" inputmode="numeric" min="0" placeholder="0" value="'+(r||"")+'" style="width:100px;background:#101217;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--fg);font-size:16px"></div>')+
   (r?'<div class="row2"><span>Total après revente</span><span class="r"><b>'+tl(p,net)+'</b></span></div>':'')+'</div>'+
-  '<h2 style="margin-top:26px;font-size:20px">À acheter</h2><div class="grid">'+p.items.map(function(it){var x=pr(it);
+  (sim?'':'<div id="pc3d-slot"></div>')+'<h2 style="margin-top:26px;font-size:20px">À acheter</h2><div class="grid">'+p.items.map(function(it){var x=pr(it);
     return '<div class="card"><div class="mute small">'+it.k+'</div><b style="font-size:17px">'+it.n+'</b><div class="price-line"><span class="big" style="font-size:24px">'+(it.inconnu?'À relever':it.lo===it.hi?eur(x.lo):"env. "+eur(it.lo)+" à "+eur(it.hi))+'</span><span class="small mute">'+(x.live?"relevé "+ago(x.checked):it.s)+'</span></div></div>'}).join("")+'</div>'+
   deBlock([S.card],"Ta carte en Allemagne")+(sim?'':
   '<h2 style="margin-top:26px;font-size:20px">Je garde</h2><div class="card">'+D.gardes.map(function(g){return '<div class="row2"><span><b>'+g[0]+'</b><br><span class="mute small">'+g[2]+'</span></span><span class="r">'+g[1]+'</span></div>'}).join("")+'</div>')}
@@ -277,8 +277,27 @@ function render(){
   document.querySelectorAll("#tabbar button").forEach(function(b){b.classList.toggle("on",b.dataset.t===S.tab)});
   var gp=$("gpuprice");if(gp)gp.addEventListener("input",function(e){ls.set("gpuprice:"+S.card,Math.max(0,+e.target.value||0));var pos=e.target.selectionStart;render();var n=$("gpuprice");n.focus();try{n.setSelectionRange(pos,pos)}catch(x){}});
   var r=$("resale");if(r)r.addEventListener("input",function(e){save("resale",Math.max(0,+e.target.value||0));var pos=e.target.selectionStart;render();var n=$("resale");n.focus();try{n.setSelectionRange(pos,pos)}catch(x){}});
-  bars();
+  bars();mount3d();
 }
+/* ===== Vue 3D (onglet Objectif) : pc3d.js chargé à la demande, la scène est gardée entre deux rendus ===== */
+var P3=null,P3state=0;
+function build3d(){var parts={},pa=agOn()&&AG.panier;
+  if(pa)pa.lignes.forEach(function(l){parts[l.mission]={nom:l.nom,prix:l.prix,site:l.site}});
+  else pal().items.forEach(function(it){var k={"Carte graphique":"gpu","Boîtier":"boitier","Refroidissement CPU":"ventirad","Pâte thermique":"pate"}[it.k];if(k)parts[k]={nom:it.n,prix:it.lo===it.hi?it.lo:null,site:it.s}});
+  ["gpu","boitier","ventirad","ventilateurs","alim"].forEach(function(k){var m=agM(k);if(m&&!parts[k])parts[k]={nom:m.meilleur.nom,prix:m.meilleur.prix,site:m.meilleur.site}});
+  if(parts.boitier)parts.boitier.nom=parts.boitier.nom.replace(/\s*\(.*$/,"");
+  if(!parts.alim||/gard/i.test(parts.alim.nom||""))parts.alim={nom:"Corsair CX750 (gardée)",prix:null,site:"déjà possédée"};
+  parts.cm={nom:"ASUS TUF Gaming B760-PLUS WIFI",prix:null,site:"gardée"};parts.ram={nom:"Corsair Vengeance DDR5-6000 CL36 · 2 × 16 Go",prix:null,site:"gardée"};
+  parts.cpu={nom:"Intel Core i5-14600KF",prix:null,site:"gardé"};
+  return {parts:parts}}
+function mount3d(){var slot=$("pc3d-slot");
+  if(!slot||S.tab!=="objectif"){if(P3)P3.setActive(false);return}
+  if(!P3){if(P3state===2){slot.innerHTML='<div class="note">La vue 3D n\'a pas pu se charger sur ce navigateur.</div>';return}
+    slot.innerHTML='<div class="card" style="margin:14px 0 4px"><div class="mute small">Chargement de la vue 3D…</div></div>';
+    if(!P3state){P3state=1;import("./pc3d.js").then(function(m){P3=m.create();mount3d()}).catch(function(e){P3state=2;console.error(e);mount3d()})}
+    return}
+  if(P3.el.parentNode!==slot){slot.innerHTML="";slot.appendChild(P3.el)}
+  P3.setBuild(build3d());P3.setActive(true)}
 function head(){var ls=T.updated||null;Object.keys(P.items).forEach(function(k){var i=P.items[k];if(i.source==="site"&&(!ls||i.checked>ls))ls=i.checked});
   $("dot").className=ls?"":"off";$("maj").textContent=(ls?"Prix relevés "+ago(ls):"Prix du document · "+D.releve)+(agOn()?" · Agent IA "+ago(AG.updated):"")}
 $("tabbar").innerHTML=TABS.map(function(t){return '<button data-t="'+t[0]+'"><svg viewBox="0 0 24 24">'+ICON[t[0]]+'</svg>'+t[1]+'</button>'}).join("");
