@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:31:13Z",
+ "updated": "2026-12-17T01:27:05Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -336,11 +336,11 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 12,
+     "nb_stock": 13,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
-      "prix": 2089.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363"
+      "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
+      "prix": 2050.0,
+      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
      },
      "moins_cher_hors_stock": null
     },
