@@ -17,25 +17,81 @@ const HDR = 1.45; // intensité des LED (> 1 : déclenche le bloom)
 /* ---------- Réglages gardés ---------- */
 const KEY = 'benchpc:pc3d';
 const DEF = { col: { fans: '#ff1e1e', cooler: '#ff1e1e', cables: '#ff1e1e' }, zone: 'all', effect: 'static', bright: 1, speed: 1,
-  layout: null, cables: false, rotate: true, quality: 'auto', spin: true };
+  layout: null, cables: false, rotate: true, quality: 'auto', spin: true, fanMode: 'completer', test: { on: false, case: null, gpu: null, cooler: null, psu: null } };
 function loadSt() { try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v && typeof v === 'object') return Object.assign({}, DEF, v, { col: Object.assign({}, DEF.col, v.col || {}) }); } catch (e) {} return JSON.parse(JSON.stringify(DEF)); }
 function saveSt(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
 
-/* ---------- Catalogue des modèles ---------- */
-const CASES = {
-  crystal: { id: 'crystal', nom: 'M.RED Crystal Sea Air Black', W: 0.277, H: 0.415, D: 0.415, fanStyle: 'ring', layouts: ['bas', 'haut'], defLayout: 'bas', brand: 'M.RED', frame: 0x0a0b0d, glass: 0x10141a },
-  y6: { id: 'y6', nom: 'MUSETEX Y6', W: 0.285, H: 0.43, D: 0.44, fanStyle: 'infinity', layouts: ['haut', 'bas'], defLayout: 'haut', brand: 'MUSETEX', frame: 0x09090b, glass: 0x0e1116 },
-  c5: { id: 'c5', nom: 'Antec C5 ARGB', W: 0.27, H: 0.43, D: 0.425, fanStyle: 'ring', layouts: ['bas', 'haut'], defLayout: 'bas', brand: 'ANTEC', frame: 0x0b0b0c, glass: 0x10131a }
-};
-function pickCase(n) { n = (n || '').toLowerCase(); if (/y6|musetex/.test(n)) return CASES.y6; if (/antec|c5/.test(n)) return CASES.c5; return CASES.crystal; }
-const GPUS = [
-  { re: /9070\s*xt/i, L: 0.32, Hc: 0.12, T: 0.0616, fans: 3, brand: 'SAPPHIRE', line: 'PULSE', model: 'AMD RADEON RX 9070 XT', accent: '#d8262c', shroud: 0x1c1e22 },
-  { re: /9070/i, L: 0.312, Hc: 0.13, T: 0.05, fans: 3, brand: 'ASUS', line: 'PRIME', model: 'AMD RADEON RX 9070', accent: '#b8c0c8', shroud: 0x23262b },
-  { re: /5070\s*ti/i, L: 0.304, Hc: 0.126, T: 0.061, fans: 3, brand: 'GEFORCE', line: 'RTX', model: 'GEFORCE RTX 5070 Ti', accent: '#76b900', shroud: 0x1d1f22 },
-  { re: /5070/i, L: 0.249, Hc: 0.126, T: 0.0506, fans: 2, brand: 'ASUS', line: 'DUAL', model: 'GEFORCE RTX 5070', accent: '#76b900', shroud: 0x202327 }
+/* ---------- Catalogue (fiches lues sur le site ou pendant nos recherches) ----------
+   type : aqua = vitres avant + gauche, chambre arrière pour l'alim ; classic = façade maillée, vitre gauche, cache-alim.
+   slots : emplacements utilisés pour les ventilateurs (low = bas ou haut selon le montage choisi).
+   incl : ventilateurs fournis [emplacement, nombre, style] (style plain = sans RGB).
+   dimsOk : dimensions lues sur une fiche ; sinon approximatives. */
+const CASE_DB = [
+  { id: 'crystal', re: /crystal\s*sea/i, nom: 'M.RED Crystal Sea Air Black', type: 'aqua', W: 0.277, H: 0.415, D: 0.415, dimsOk: true, gpuMax: 400, coolMax: 160, psuMax: 180,
+    slots: { side: 3, low: 3, rear: 1 }, layouts: ['bas', 'haut'], defLayout: 'bas', incl: [['side', 3, 'ring'], ['low', 3, 'ring'], ['rear', 1, 'ring']], brand: 'M.RED', prix: 129.99, site: 'Grosbill / Cybertek (prix donné par toi)', src: 'fiche Grosbill relevée par toi le 16/12' },
+  { id: 'y6', re: /musetex|\by6\b/i, nom: 'MUSETEX Y6 noir', type: 'aqua', W: 0.285, H: 0.43, D: 0.44, dimsOk: false, gpuMax: 410, coolMax: 160, psuMax: 230,
+    slots: { side: 3, low: 3, rear: 1 }, layouts: ['haut', 'bas'], defLayout: 'haut', incl: [['side', 3, 'infinity'], ['low', 3, 'infinity'], ['rear', 1, 'infinity']], brand: 'MUSETEX', prix: 97.99, site: 'Amazon.fr (prix donné par toi, indisponible le 16/12)', src: 'fiche Amazon.fr' },
+  { id: 'c5', re: /antec|\bc5\b/i, nom: 'Antec C5 ARGB noir', type: 'aqua', W: 0.27, H: 0.43, D: 0.425, dimsOk: false, gpuMax: 410, coolMax: 160, psuMax: null,
+    slots: { side: 3, low: 3, rear: 1 }, layouts: ['bas', 'haut'], defLayout: 'bas', incl: [['side', 3, 'ring'], ['low', 3, 'ring'], ['rear', 1, 'ring']], brand: 'ANTEC', prix: 124.95, site: 'LDLC', src: 'fiche LDLC' },
+  { id: 'o11c', re: /o11/i, nom: 'Lian Li O11 Vision Compact noir', type: 'aqua', W: 0.2875, H: 0.4464, D: 0.4475, dimsOk: true, gpuMax: 408, coolMax: 164, psuMax: 220,
+    slots: { side: 3, low: 3, rear: 1 }, layouts: ['bas', 'haut'], defLayout: 'bas', incl: [], brand: 'LIAN LI', prix: 129.95, site: 'LDLC (lu le 16/12)', src: 'fiche LDLC' },
+  { id: 'ds900w', re: /ds900/i, nom: 'darkFlash DS900W noir', type: 'aqua', W: 0.218, H: 0.454, D: 0.434, dimsOk: true, gpuMax: 425, coolMax: 170, psuMax: null,
+    slots: { side: 3, low: 3, rear: 1 }, layouts: ['bas'], defLayout: 'bas', incl: [['side', 3, 'ring'], ['low', 3, 'ring'], ['rear', 1, 'ring']], brand: 'darkFlash', prix: 89.95, site: 'LDLC (lu le 16/12)', src: 'fiche LDLC' },
+  { id: 'hyte', re: /hyte|y60/i, nom: 'HYTE Y60 noir', type: 'aqua', W: 0.285, H: 0.462, D: 0.456, dimsOk: false, gpuMax: 375, gpuThick: 75, coolMax: 160, psuMax: null,
+    slots: { side: 3, low: 2, rear: 1 }, layouts: ['bas'], defLayout: 'bas', incl: [['low', 2, 'plain'], ['rear', 1, 'plain']], brand: 'HYTE', prix: 131.9, port: 9.9, site: 'Alternate.fr (relevé du 15/12)', src: 'relevés du site' },
+  { id: 'al118', re: /al118|bitfenix/i, nom: 'BitFenix AL118 noir', type: 'aqua', W: 0.23, H: 0.45, D: 0.42, dimsOk: false, gpuMax: null, coolMax: null, psuMax: null,
+    slots: { side: 3, low: 3, rear: 1 }, layouts: ['haut'], defLayout: 'haut', incl: [['side', 3, 'infinity'], ['rear', 1, 'ring']], brand: 'BITFENIX', prix: 79.95, site: 'LDLC (lu le 16/12)', src: 'fiche LDLC' },
+  { id: 'p500c', re: /p500c|aerocool/i, nom: 'Aerocool P500C noir', type: 'classic', W: 0.21, H: 0.47, D: 0.44, dimsOk: false, gpuMax: 450, coolMax: 162, psuMax: null,
+    slots: { front: 3, top: 2, rear: 1 }, layouts: ['haut'], defLayout: 'haut', incl: [['front', 3, 'ring'], ['rear', 1, 'ring']], brand: 'AEROCOOL', prix: 84.99, site: 'TopAchat (relevé du site)', src: 'relevés du site' },
+  { id: 'nox', re: /\bnox\b|infinity\s*beta/i, nom: 'NOX Infinity Beta noir', type: 'classic', W: 0.216, H: 0.487, D: 0.384, dimsOk: true, gpuMax: 300, coolMax: 165, psuMax: null,
+    slots: { front: 3, top: 2, rear: 1 }, layouts: ['haut'], defLayout: 'haut', incl: [], brand: 'NOX', prix: 19.99, port: 10.99, site: 'Outlet PC (deal Dealabs de ta capture)', src: 'revendeurs espagnols' }
 ];
-function pickGpu(n) { for (const g of GPUS) if (g.re.test(n || '')) return g; return GPUS[0]; }
-function pickCooler(n) { n = (n || '').toLowerCase(); if (/peerless|assassin|pa120/.test(n)) return { id: 'pa120', h: 0.155, argb: /argb/.test(n) }; return { id: 'ag400', h: 0.1527, plus: !/digital(?!\s*plus)/.test(n) || /plus/.test(n) }; }
+function caseFor(n) { n = n || ''; for (const c of CASE_DB) if (c.re.test(n)) return c; return CASE_DB[0]; }
+const GPU_DB = [
+  { re: /9070\s*xt/i, model: 'AMD RADEON RX 9070 XT', L: 0.32, Hc: 0.12, T: 0.0616, fans: 3, amd: 1, pins: '8x2', exact: /pulse/i },
+  { re: /9070/i, model: 'AMD RADEON RX 9070', L: 0.312, Hc: 0.13, T: 0.05, fans: 3, amd: 1, pins: '8x2', exact: /prime/i },
+  { re: /9060/i, model: 'AMD RADEON RX 9060 XT', L: 0.24, Hc: 0.12, T: 0.04, fans: 2, amd: 1, pins: '8' },
+  { re: /7900\s*xtx/i, model: 'AMD RADEON RX 7900 XTX', L: 0.287, Hc: 0.123, T: 0.051, fans: 3, amd: 1, pins: '8x2' },
+  { re: /7900/i, model: 'AMD RADEON RX 7900 XT', L: 0.276, Hc: 0.113, T: 0.051, fans: 3, amd: 1, pins: '8x2' },
+  { re: /5090/i, model: 'GEFORCE RTX 5090', L: 0.335, Hc: 0.14, T: 0.07, fans: 3, pins: '16' },
+  { re: /5080/i, model: 'GEFORCE RTX 5080', L: 0.31, Hc: 0.13, T: 0.06, fans: 3, pins: '16' },
+  { re: /5070\s*ti/i, model: 'GEFORCE RTX 5070 Ti', L: 0.305, Hc: 0.126, T: 0.06, fans: 3, pins: '16' },
+  { re: /5070/i, model: 'GEFORCE RTX 5070', L: 0.249, Hc: 0.126, T: 0.0506, fans: 2, pins: '16', exact: /dual/i },
+  { re: /5060/i, model: 'GEFORCE RTX 5060 Ti', L: 0.229, Hc: 0.12, T: 0.04, fans: 2, pins: '8' },
+  { re: /4080/i, model: 'GEFORCE RTX 4080 SUPER', L: 0.31, Hc: 0.13, T: 0.065, fans: 3, pins: '16' },
+  { re: /4070\s*ti/i, model: 'GEFORCE RTX 4070 Ti SUPER', L: 0.3, Hc: 0.125, T: 0.06, fans: 3, pins: '16' },
+  { re: /4070/i, model: 'GEFORCE RTX 4070 SUPER', L: 0.27, Hc: 0.12, T: 0.05, fans: 2, pins: '16' },
+  { re: /3090/i, model: 'GEFORCE RTX 3090', L: 0.31, Hc: 0.13, T: 0.06, fans: 3, pins: '8x2' }
+];
+const BRANDS = ['SAPPHIRE', 'ASUS', 'MSI', 'GIGABYTE', 'ZOTAC', 'PNY', 'XFX', 'POWERCOLOR', 'ASROCK', 'GAINWARD', 'PALIT', 'INNO3D', 'KFA2'];
+const LINES = ['PULSE', 'NITRO+', 'PURE', 'PRIME', 'DUAL', 'TUF', 'VENTUS', 'WINDFORCE', 'AERO', 'SOLID', 'STEEL LEGEND', 'CHALLENGER', 'REAPER', 'HELLHOUND', 'PYTHON', 'ICHILL', 'AORUS', 'EAGLE', 'TAICHI', 'SWIFT', 'MERC', 'GAMING OC', 'GAMING'];
+function gpuSpec(o) {
+  const n = ((o && o.nom) || '') + ' ' + ((o && o.carte) || ''), up = n.toUpperCase();
+  const g = GPU_DB.find(d => d.re.test(n)) || GPU_DB[0];
+  return Object.assign({}, g, { brand: BRANDS.find(b => up.includes(b)) || (g.amd ? 'RADEON' : 'GEFORCE'), line: LINES.find(l => up.includes(l)) || '', accent: g.amd ? '#d8262c' : '#76b900', exact: !!(g.exact && g.exact.test(n)) });
+}
+function coolerSpec(n) {
+  n = (n || '').toLowerCase();
+  if (/ag400/.test(n)) { const plus = /plus/.test(n); return { id: 'ag400', h: 0.1527, plus, fanStyle: 'hub', argb: true, exact: true }; }
+  if (/peerless|assassin|pa120/.test(n)) { const argb = /argb/.test(n) && !/sans\s*rgb/.test(n); return { id: 'pa120', h: 0.155, plus: true, fanStyle: argb ? 'ring' : 'plain', argb, exact: true }; }
+  return { id: 'generic', h: 0.155, plus: false, fanStyle: 'ring', argb: true, exact: false };
+}
+function psuSpec(n) {
+  n = n || ''; const m = n.match(/(\d{3,4})/), words = n.replace(/\(.*?\)/g, '').trim().split(/\s+/);
+  return { W: m ? +m[1] : null, brand: (words[0] || 'ALIM').toUpperCase(), model: words.slice(1, 4).join(' ').toUpperCase().replace(/\s*GARDÉE?/i, '') };
+}
+/* Plan des ventilateurs : fournis seulement, compléter les emplacements vides (ou sans RGB) en miroirs, ou tout en miroirs */
+function fanPlan(C, mode) {
+  const inc = {}; C.incl.forEach(([s, n, style]) => inc[s] = { n, style });
+  const fill = C.type === 'aqua' ? ['side', 'low', 'rear'] : ['front', 'top', 'rear'], out = [];
+  fill.forEach(s => { const n = C.slots[s] || 0, i = inc[s]; for (let k = 0; k < n; k++) {
+    const has = !!(i && k < i.n), lit = has && i.style !== 'plain';
+    if (mode === 'fournis') { if (has) out.push({ slot: s, k, style: i.style, added: false }); }
+    else if (mode === 'tout') out.push({ slot: s, k, style: 'infinity', added: !(has && i.style === 'infinity') });
+    else out.push(lit ? { slot: s, k, style: i.style, added: false } : { slot: s, k, style: 'infinity', added: true });
+  } });
+  return out;
+}
 
 /* ---------- Petits utilitaires ---------- */
 function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
@@ -118,6 +174,7 @@ function makeFan(ctx, o) {
     for (let k = 0; k < 8; k++) addRing(rHole * 0.9 * Math.pow(0.968, k), 0.0014 * Math.pow(0.9, k), thick / 2 - 0.001 - k * 0.0034, Math.pow(0.7, k), k < 2);
     const back = new THREE.Mesh(new THREE.CircleGeometry(rHole * 0.9, 48), ctx.mats.mirror); back.position.z = thick / 2 - 0.03; g.add(back);
     addRing(a * 0.93, 0.0011, thick / 2 + 0.0016, 0.5).userData.square = true;
+  } else if (style === 'plain') { // ventilateur sans éclairage
   } else { // hub : LED dans le moyeu + pales translucides
     const disc = new THREE.Mesh(new THREE.CircleGeometry(size * 0.15, 40), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false })); disc.position.z = thick * 0.29; rotor.add(disc); g.userData.hubDisc = disc;
     addRing(rHole + 0.002, 0.0013, thick / 2 + 0.0008, 0.5);
@@ -157,13 +214,14 @@ function labelTex(w, h, draw) { return canvasTex(w, h, draw); }
 
 /* ---------- Construction du PC ---------- */
 function buildPC(ctx, b) {
-  const st = ctx.st, C = b.caseP, G = b.gpuP, K = b.coolerP;
+  const st = ctx.st, C = b.caseP, G = b.gpuP, K = b.coolerP, aqua = C.type === 'aqua';
   const root = new THREE.Group();
   const { W, H, D } = C;
   const M = ctx.mats;
   const wallT = 0.012, glassInner = -W / 2 + 0.005;
-  const boardFront = glassInner + 0.165;            // 165 mm entre la carte mère et la vitre (ventirad 160 mm max)
-  const trayX = boardFront + 0.0016 + 0.0065;       // plateau carte mère
+  // distance carte mère ↔ vitre = hauteur max de ventirad du boîtier (+5 mm)
+  const trayX = aqua ? glassInner + (C.coolMax || 160) / 1000 + 0.005 + 0.0081 : W / 2 - 0.022;
+  const boardFront = trayX - 0.0081;
   const boardTop = H / 2 - wallT - 0.048, boardRear = -D / 2 + 0.02;
   ctx.dims = { W, H, D, trayX, boardFront, boardTop, boardRear };
   const reg = (obj, part) => { obj.userData.part = part; ctx.parts[part] = ctx.parts[part] || []; ctx.parts[part].push(obj); return obj; };
@@ -172,38 +230,46 @@ function buildPC(ctx, b) {
   /* ===== Boîtier ===== */
   const kase = reg(new THREE.Group(), 'case'); root.add(kase);
   const frame = M.caseFrame;
+  const trayEnd = boardRear + 0.244 + 0.012, sfz = (trayEnd + D / 2 - 0.008) / 2;
+  const brandTex = () => labelTex(256, 64, (x, w, h) => { x.clearRect(0, 0, w, h); x.fillStyle = '#e8e8ea'; x.font = 'bold 40px Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(C.brand, w / 2, h / 2 + 2); });
   box(W, wallT, D, M.caseFloor, 0, -H / 2 + wallT / 2, 0, kase);                              // fond
-  // dessus : grille hexagonale au-dessus de la chambre principale, tôle au-dessus de la chambre arrière
-  const meshW = trayX - (-W / 2);
+  const holeX1 = aqua ? trayX - 0.006 : W / 2 - 0.012;
+  const meshW = holeX1 + 0.006 - (-W / 2);
   const topMesh = new THREE.Mesh(new THREE.BoxGeometry(meshW - 0.012, 0.0025, D - 0.03), M.mesh); topMesh.position.set(-W / 2 + meshW / 2, H / 2 - 0.004, 0); kase.add(topMesh);
   const tf = new THREE.Shape(); roundRect(tf, -W / 2, -D / 2, W, D, 0.004);
-  const th = new THREE.Path(); th.moveTo(-W / 2 + 0.006, -D / 2 + 0.015); th.lineTo(trayX - 0.006, -D / 2 + 0.015); th.lineTo(trayX - 0.006, D / 2 - 0.015); th.lineTo(-W / 2 + 0.006, D / 2 - 0.015); th.lineTo(-W / 2 + 0.006, -D / 2 + 0.015); tf.holes.push(th);
+  const th = new THREE.Path(); th.moveTo(-W / 2 + 0.006, -D / 2 + 0.015); th.lineTo(holeX1, -D / 2 + 0.015); th.lineTo(holeX1, D / 2 - 0.015); th.lineTo(-W / 2 + 0.006, D / 2 - 0.015); th.lineTo(-W / 2 + 0.006, -D / 2 + 0.015); tf.holes.push(th);
   const topFrame = new THREE.Mesh(new THREE.ExtrudeGeometry(tf, { depth: wallT, bevelEnabled: false }), frame); topFrame.rotation.x = Math.PI / 2; topFrame.position.y = H / 2; kase.add(topFrame);
-  // face arrière (tôle perforée)
-  const back = box(W, H - 2 * wallT, 0.002, M.backWall, 0, 0, -D / 2 + 0.001, kase);
-  // grille du ventilateur arrière
-  // panneau droit (tôle)
-  box(0.002, H - 2 * wallT, D, M.sidePanel, W / 2 - 0.001, 0, 0, kase);
-  // montant avant droit + cache de la chambre arrière
-  const cover = box(W / 2 - trayX, H - 2 * wallT, 0.003, M.caseFrame, (trayX + W / 2) / 2, 0, D / 2 - 0.004, kase);
-  const logo = new THREE.Mesh(new THREE.PlaneGeometry(0.06, 0.016), new THREE.MeshBasicMaterial({ map: labelTex(256, 64, (x, w, h) => { x.clearRect(0, 0, w, h); x.fillStyle = '#e8e8ea'; x.font = 'bold 44px Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(C.brand, w / 2, h / 2 + 2); }), transparent: true }));
-  logo.material.color.setScalar(0.7); logo.position.set((trayX + W / 2) / 2, -H / 2 + 0.05, D / 2 - 0.0024); kase.add(logo);
-  // plateau carte mère (s'arrête devant la carte : ouverture pour les ventilateurs latéraux)
-  const trayEnd = boardRear + 0.244 + 0.012;
-  box(0.002, H - 2 * wallT, trayEnd + D / 2, M.tray, trayX + 0.001, 0, (trayEnd - D / 2) / 2, kase);
-  // passe-câbles caoutchouc
+  box(W, H - 2 * wallT, 0.002, M.backWall, 0, 0, -D / 2 + 0.001, kase);                       // face arrière
+  box(0.002, H - 2 * wallT, D, M.sidePanel, W / 2 - 0.001, 0, 0, kase);                        // panneau droit
+  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => kase.add(rbox(0.045, 0.014, 0.03, 0.004, M.rubber, sx * (W / 2 - 0.035), -H / 2 - 0.007, sz * (D / 2 - 0.04))));
   [[-0.085, 0.064], [-0.128, 0.04], [-0.25, 0.05]].forEach(([by, h]) => box(0.004, h, 0.012, M.rubber, trayX, boardTop + by, boardRear + 0.25, kase));
   box(0.004, 0.012, 0.06, M.rubber, trayX, boardTop + 0.02, boardRear + 0.04, kase);
-  // support des ventilateurs latéraux
-  const sfz = (trayEnd + D / 2 - 0.008) / 2;
-  [[-1], [1]].forEach(([s]) => box(0.003, H - 2 * wallT, 0.006, M.caseFrame, trayX + 0.002, 0, sfz + s * 0.063, kase));
-  // pieds
-  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => { const f = rbox(0.045, 0.014, 0.03, 0.004, M.rubber, sx * (W / 2 - 0.035), -H / 2 - 0.007, sz * (D / 2 - 0.04)); kase.add(f); });
-  // vitres (gauche + avant, sans montant) + chants
   const glassL = new THREE.Mesh(new THREE.BoxGeometry(0.004, H - 2 * wallT - 0.001, D - 0.002), M.glass); glassL.position.set(-W / 2 + 0.002, 0, 0); glassL.renderOrder = 10; root.add(glassL); reg(glassL, 'case');
-  const glassF = new THREE.Mesh(new THREE.BoxGeometry(W - 0.006, H - 2 * wallT - 0.001, 0.004), M.glass); glassF.position.set(0.001, 0, D / 2 - 0.0005); glassF.renderOrder = 10; root.add(glassF); reg(glassF, 'case');
   const edgeMat = new THREE.LineBasicMaterial({ color: 0x5f6e6a, transparent: true, opacity: 0.35 });
-  [glassL, glassF].forEach(gm => { const e = new THREE.LineSegments(new THREE.EdgesGeometry(gm.geometry), edgeMat); gm.add(e); });
+  const glasses = [glassL];
+  const shroudH = 0.09;
+  if (aqua) {
+    // cache de la chambre arrière + logo
+    box(W / 2 - trayX, H - 2 * wallT, 0.003, M.caseFrame, (trayX + W / 2) / 2, 0, D / 2 - 0.004, kase);
+    const logo = new THREE.Mesh(new THREE.PlaneGeometry(0.06, 0.016), new THREE.MeshBasicMaterial({ map: brandTex(), transparent: true }));
+    logo.material.color.setScalar(0.7); logo.position.set((trayX + W / 2) / 2, -H / 2 + 0.05, D / 2 - 0.0024); kase.add(logo);
+    // plateau (ouvert devant la carte mère pour les ventilateurs latéraux) + support
+    box(0.002, H - 2 * wallT, trayEnd + D / 2, M.tray, trayX + 0.001, 0, (trayEnd - D / 2) / 2, kase);
+    [-1, 1].forEach(s => box(0.003, H - 2 * wallT, 0.006, M.caseFrame, trayX + 0.002, 0, sfz + s * 0.063, kase));
+    const glassF = new THREE.Mesh(new THREE.BoxGeometry(W - 0.006, H - 2 * wallT - 0.001, 0.004), M.glass); glassF.position.set(0.001, 0, D / 2 - 0.0005); glassF.renderOrder = 10; root.add(glassF); reg(glassF, 'case'); glasses.push(glassF);
+  } else {
+    // façade maillée, plateau plein, cache-alimentation avec logo
+    box(W - 0.002, H - 2 * wallT, 0.004, M.mesh, 0, 0, D / 2 - 0.002, kase);
+    box(W, 0.016, 0.006, frame, 0, H / 2 - wallT - 0.008, D / 2 - 0.003, kase); box(W, 0.016, 0.006, frame, 0, -H / 2 + wallT + 0.008, D / 2 - 0.003, kase);
+    box(0.002, H - 2 * wallT, D - 0.01, M.tray, trayX + 0.001, 0, 0, kase);
+    const shZ1 = D / 2 - 0.045, shL = shZ1 + D / 2 - 0.004, shC = (shZ1 - D / 2 + 0.004) / 2;
+    box(trayX + W / 2 - 0.006, 0.002, shL, M.tray, (trayX - W / 2) / 2 + 0.001, -H / 2 + wallT + shroudH, shC, kase);
+    box(0.002, shroudH, shL, M.tray, -W / 2 + 0.006, -H / 2 + wallT + shroudH / 2, shC, kase);
+    box(trayX + W / 2 - 0.006, shroudH, 0.002, M.tray, (trayX - W / 2) / 2 + 0.001, -H / 2 + wallT + shroudH / 2, shZ1, kase);
+    const logo = new THREE.Mesh(new THREE.PlaneGeometry(0.07, 0.018), new THREE.MeshBasicMaterial({ map: brandTex(), transparent: true }));
+    logo.material.color.setScalar(0.75); logo.rotation.y = -Math.PI / 2; logo.position.set(-W / 2 + 0.0068, -H / 2 + wallT + shroudH / 2, shC + 0.05); kase.add(logo);
+  }
+  glasses.forEach(gm => gm.add(new THREE.LineSegments(new THREE.EdgesGeometry(gm.geometry), edgeMat)));
 
   /* ===== Carte mère (repère carte : x vers l'avant, y vers le haut, z vers la vitre) ===== */
   const board = reg(new THREE.Group(), 'cm');
@@ -246,7 +312,7 @@ function buildPC(ctx, b) {
   /* ===== Ventirad ===== */
   const cool = reg(new THREE.Group(), 'ventirad'); cool.position.set(0.105, -0.075, 0); board.add(cool);
   const finCount = 58, finMat = M.fin, finG = new THREE.BoxGeometry(0.047, 0.12, 0.0005);
-  const towers = K.id === 'pa120' ? [-0.035, 0.035] : [0];
+  const towers = K.id === 'pa120' ? [-0.035, 0.035] : [0];  // AG400 et modèle générique : une tour
   const fz0 = 0.04, fz1 = K.h - 0.01;
   towers.forEach(tx => {
     const tw = K.id === 'pa120' ? 0.026 : 0.047;
@@ -272,14 +338,14 @@ function buildPC(ctx, b) {
     const lbl = new THREE.Mesh(new THREE.PlaneGeometry(0.044, 0.011), new THREE.MeshBasicMaterial({ map: labelTex(256, 64, (x, w, h) => { x.fillStyle = '#b8bcc4'; x.font = 'bold 40px Arial'; x.textAlign = 'center'; x.fillText('DEEPCOOL', w / 2, 46); }), transparent: true }));
     lbl.position.set(0, -0.036, K.h + 0.0003); cool.add(lbl);
   } else {
-    [-0.035, 0.035].forEach(tx => cool.add(rbox(0.028, 0.122, 0.004, 0.0015, M.coolerTopSilver, tx, 0, K.h - 0.002)));
+    towers.forEach(tx => cool.add(rbox(towers.length === 2 ? 0.028 : 0.05, 0.122, 0.004, 0.0015, M.coolerTopSilver, tx, 0, K.h - 0.002)));
   }
   // ventilateurs du ventirad (face éclairée vers l'avant du boîtier)
   const cfPos = K.id === 'pa120' ? [0, 0.06] : (K.plus ? [-0.0365, 0.0365] : [0.0365]);
   cfPos.forEach((fx, i) => {
-    const f = makeFan(ctx, { part: 'ventirad', style: K.id === 'pa120' ? (K.argb ? 'ring' : 'ring') : 'hub', speed: 0.9 });
+    const f = makeFan(ctx, { part: 'ventirad', style: K.fanStyle, speed: 0.9 });
     f.rotation.y = Math.PI / 2; f.position.set(fx, 0, 0.03 + 0.06); cool.add(f);
-    ctx.fans.push({ g: f, zone: 'cooler', idx: i, cluster: 'cooler' });
+    ctx.fans.push({ g: f, zone: K.fanStyle === 'plain' ? null : 'cooler', idx: i, cluster: 'cooler' });
   });
 
   /* ===== Carte graphique (repère carte) ===== */
@@ -326,32 +392,40 @@ function buildPC(ctx, b) {
   box(0.0012, T + 0.012, Hc + 0.008, M.bracket, -0.0006, -T / 2 + 0.004, Hc / 2 - 0.004, gpu);
   box(0.085, 0.0014, 0.007, M.gold, 0.108, -0.004, 0.0, gpu);
   // connecteurs d'alimentation 2×8 broches (bord supérieur, côté vitre)
-  const pc = []; [L - 0.075, L - 0.05].forEach(px => { box(0.0205, 0.0085, 0.012, M.connector, px, -0.0085, Hc + 0.006, gpu); pc.push(px); });
+  const pinsN = G.pins === '8x3' ? 3 : G.pins === '8x2' ? 2 : 1, pc = [];
+  for (let i = 0; i < pinsN; i++) { const px = L - 0.05 - (pinsN - 1 - i) * 0.025; box(G.pins === '16' ? 0.019 : 0.0205, 0.0085, 0.012, M.connector, px, -0.0085, Hc + 0.006, gpu); pc.push(px); }
   // pied/support anti-affaissement : non
 
   /* ===== Alimentation (chambre arrière) ===== */
   const psu = reg(new THREE.Group(), 'alim'); root.add(psu);
-  psu.position.set(trayX + 0.006 + 0.043, -H / 2 + wallT + 0.076, -D / 2 + 0.01 + 0.075);
-  const psuTex = labelTex(512, 256, (x, w, h) => { x.fillStyle = '#121315'; x.fillRect(0, 0, w, h); x.fillStyle = '#e6e7ea'; x.font = 'bold 54px Arial'; x.fillText('CORSAIR', 40, 110); x.fillStyle = '#f0c419'; x.font = 'bold 44px Arial'; x.fillText('CX750', 40, 176); });
-  psu.add(new THREE.Mesh(new THREE.BoxGeometry(0.086, 0.15, 0.14), [new THREE.MeshStandardMaterial({ map: psuTex, roughness: .6 }), M.psu, M.psu, M.psu, M.psu, M.psu]));
+  const PS = b.psuP || { brand: 'CORSAIR', model: 'CX750' };
+  const psuTex = labelTex(512, 256, (x, w, h) => { x.fillStyle = '#121315'; x.fillRect(0, 0, w, h); x.fillStyle = '#e6e7ea'; x.font = 'bold 50px Arial'; x.fillText(PS.brand.slice(0, 14), 36, 110); x.fillStyle = '#f0c419'; x.font = 'bold 38px Arial'; x.fillText((PS.model || '').slice(0, 20), 36, 172); });
+  const psuMat = new THREE.MeshStandardMaterial({ map: psuTex, roughness: .6 });
+  if (aqua) { const px = Math.min(0.086, W / 2 - trayX - 0.008); psu.position.set(trayX + 0.004 + px / 2, -H / 2 + wallT + 0.076, -D / 2 + 0.01 + 0.075); psu.add(new THREE.Mesh(new THREE.BoxGeometry(px, 0.15, 0.14), [psuMat, M.psu, M.psu, M.psu, M.psu, M.psu])); }
+  else { psu.position.set((trayX - W / 2) / 2, -H / 2 + wallT + 0.044, -D / 2 + 0.08); psu.add(new THREE.Mesh(new THREE.BoxGeometry(0.15, 0.086, 0.14), [M.psu, psuMat, M.psu, M.psu, M.psu, M.psu])); }
   // SSD/disques : rien de visible
 
-  /* ===== Ventilateurs du boîtier ===== */
+  /* ===== Ventilateurs du boîtier (plan : fournis et/ou miroirs ajoutés) ===== */
   const layout = (st.layout && C.layouts.includes(st.layout)) ? st.layout : C.defLayout; ctx.layout = layout;
-  const style = C.fanStyle, mainCx = (-W / 2 + trayX) / 2;
-  const fanZ = [-D / 2 + 0.085, -D / 2 + 0.085 + 0.125, -D / 2 + 0.085 + 0.25].map(z => Math.min(z, D / 2 - 0.075));
-  const addCaseFan = (pos, rot, cluster, idx, reverse) => {
-    const f = makeFan(ctx, { part: 'fans', style, reverse, speed: 1 }); f.position.copy(pos); f.rotation.set(rot[0], rot[1], rot[2]); root.add(f);
-    ctx.fans.push({ g: f, zone: 'fans', idx, cluster }); reg(f, 'fans');
+  const mainCx = (-W / 2 + (aqua ? trayX : boardFront)) / 2;
+  const zRow = (n) => { const a = []; for (let i = 0; i < n; i++) a.push(Math.min(-D / 2 + 0.085 + i * 0.125, D / 2 - (aqua ? 0.075 : 0.105))); return a; };
+  const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const slotPos = (slot, k) => {
+    if (slot === 'side') { const ys = [-0.11, 0.012, 0.134].map(y => y * (H / 0.415)); return { p: V3(trayX + 0.0145, ys[k], sfz), r: [0, -Math.PI / 2, 0], rev: true, cl: 'side' }; }
+    if (slot === 'low' || slot === 'top') {
+      const top = slot === 'top' || layout === 'haut', z = zRow(C.slots[slot] || 3)[k];
+      return top ? { p: V3(mainCx, H / 2 - wallT - 0.0135, z), r: [Math.PI / 2, 0, 0], rev: false, cl: 'top' } : { p: V3(mainCx, -H / 2 + wallT + 0.0135, z), r: [-Math.PI / 2, 0, 0], rev: true, cl: 'bottom' };
+    }
+    if (slot === 'rear') return { p: V3(mainCx - 0.016, boardTop - 0.065, -D / 2 + 0.0165), r: [0, 0, 0], rev: false, cl: 'rear' };
+    if (slot === 'front') return { p: V3(0, -H / 2 + wallT + 0.075 + k * 0.125, D / 2 - 0.0175), r: [0, 0, 0], rev: false, cl: 'front' };
+    return null;
   };
-  let k = 0;
-  // côté (3), dans le support à droite, face vers la vitre gauche
-  [-0.11, 0.012, 0.134].map(y => y * (H / 0.415)).forEach(y => addCaseFan(new THREE.Vector3(trayX + 0.0145, y, sfz), [0, -Math.PI / 2, 0], 'side', k++, true));
-  // bas ou haut (3)
-  if (layout === 'bas') fanZ.forEach(z => addCaseFan(new THREE.Vector3(mainCx, -H / 2 + wallT + 0.0135, z), [-Math.PI / 2, 0, 0], 'bottom', k++, true));
-  else fanZ.forEach(z => addCaseFan(new THREE.Vector3(mainCx, H / 2 - wallT - 0.0135, z), [Math.PI / 2, 0, 0], 'top', k++, false));
-  // arrière (1)
-  addCaseFan(new THREE.Vector3(mainCx - 0.016, boardTop - 0.065, -D / 2 + 0.0165), [0, 0, 0], 'rear', k++, false);
+  ctx.added = 0; ctx.caseFans = 0; let kf = 0;
+  (b.plan || []).forEach(f => {
+    const s = slotPos(f.slot, f.k); if (!s) return;
+    const fan = makeFan(ctx, { part: 'fans', style: f.style, reverse: s.rev, speed: 1 }); fan.position.copy(s.p); fan.rotation.set(s.r[0], s.r[1], s.r[2]); root.add(fan);
+    ctx.fans.push({ g: fan, zone: f.style === 'plain' ? null : 'fans', idx: kf++, cluster: s.cl }); reg(fan, 'fans'); ctx.caseFans++; if (f.added) ctx.added++;
+  });
 
   /* ===== Câbles : faisceaux de fils gainés (ou fils lumineux ARGB en aperçu) ===== */
   const toWorld = (v) => board.localToWorld(v.clone());
@@ -362,7 +436,7 @@ function buildPC(ctx, b) {
   // 24 broches (12 fils de front, dans l'axe vertical du connecteur)
   route([new THREE.Vector3(0.242, -0.085, 0.013), new THREE.Vector3(0.246, -0.085, 0.022), new THREE.Vector3(0.251, -0.085, 0.012), new THREE.Vector3(0.251, -0.085, -0.002), new THREE.Vector3(0.251, -0.085, -0.016)], WY, 12, 0.0021, '24');
   // 2 × PCIe 8 broches : sortent vers la vitre puis se couchent sur la plaque arrière jusqu'au passe-câble
-  pc.forEach((px, i) => { const gx = x0 + px, gy = yb + 0.004 + i * 0.0001; route([new THREE.Vector3(gx, yb - 0.0085, Hc + 0.01), new THREE.Vector3(gx, yb - 0.004, Hc + 0.022), new THREE.Vector3(gx, gy, Hc + 0.008), new THREE.Vector3(gx + (0.251 - gx) * 0.5, gy, Hc * 0.55), new THREE.Vector3(0.251, gy, 0.03), new THREE.Vector3(0.251, gy, -0.016)], WZ, 4, 0.0022, 'pcie'); });
+  pc.forEach((px, i) => { const gx = x0 + px, gy = yb + 0.004 + i * 0.0001, big = G.pins === '16'; route([new THREE.Vector3(gx, yb - 0.0085, Hc + 0.01), new THREE.Vector3(gx, yb - 0.004, Hc + 0.022), new THREE.Vector3(gx, gy, Hc + 0.008), new THREE.Vector3(gx + (0.251 - gx) * 0.5, gy, Hc * 0.55), new THREE.Vector3(0.251, gy, 0.03), new THREE.Vector3(0.251, gy, -0.016)], WZ, big ? 6 : 4, big ? 0.0017 : 0.0022, 'pcie'); });
   // EPS 8 broches (haut gauche)
   box(0.009, 0.019, 0.012, M.connector, 0.03, -0.012, 0.006, board);
   route([new THREE.Vector3(0.03, -0.012, 0.012), new THREE.Vector3(0.03, -0.002, 0.02), new THREE.Vector3(0.03, 0.016, 0.012), new THREE.Vector3(0.03, 0.024, -0.014)], WZ, 4, 0.002, 'eps');
@@ -450,6 +524,20 @@ const CSS = `
 .p3-parts button small{font:600 10px/1 ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .p3-parts button span{color:var(--fg);font-size:12.5px;max-width:220px;overflow:hidden;text-overflow:ellipsis}
 .p3-note{color:var(--mute);font-size:12px}
+.p3-test{display:grid;gap:10px;padding:12px;border:1px solid rgba(143,211,255,.35);border-radius:16px;background:rgba(143,211,255,.04)}.p3-test[hidden]{display:none}
+.p3-sel{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.p3-sel label{display:grid;gap:6px;color:var(--mute);font:600 11px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase}
+.p3-sel select{appearance:none;-webkit-appearance:none;background:#101217 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239aa0ab' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:10px 32px 10px 12px;font:500 14px/1.3 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;text-transform:none;letter-spacing:0;width:100%}
+.p3-checks{display:grid;gap:7px}
+.p3-ck{display:flex;gap:9px;font-size:13.5px;line-height:1.4;align-items:flex-start}
+.p3-ck i{font-style:normal;font-weight:800;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:11px;margin-top:1px}
+.p3-ck.s-ok i{background:rgba(110,231,168,.15);color:var(--ok)}.p3-ck.s-bad i{background:rgba(255,138,122,.18);color:var(--warn)}.p3-ck.s-bad span{color:#ffc0b8}
+.p3-ck.s-warn i{background:rgba(255,184,119,.16);color:var(--a3)}.p3-ck.s-warn span{color:#ffd6b0}.p3-ck.s-unk i{background:rgba(154,160,171,.14);color:var(--mute)}.p3-ck.s-unk span{color:var(--mute)}
+.p3-sum{padding:12px 14px;border-radius:14px;background:#101217;border:1px solid var(--line);display:grid;gap:4px}
+.p3-sumrow{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}.p3-sumrow b{font-size:22px;font-variant-numeric:tabular-nums}
+.p3-badge{position:absolute;right:12px;bottom:12px;display:grid;gap:6px;justify-items:end;pointer-events:none;max-width:60%}
+.p3-badge span{background:rgba(12,13,16,.86);border:1px solid var(--line);border-radius:99px;padding:7px 11px;font:700 10.5px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--fg);text-align:right}
+.p3-badge span.m{border-color:rgba(255,184,119,.55);color:var(--a3)}.p3-badge span.t{border-color:rgba(143,211,255,.55);color:var(--a1)}
 .p3.full{position:fixed;inset:0;z-index:60;margin:0;border-radius:0;display:flex;flex-direction:column;overflow:auto}
 .p3.full .p3-stage{height:auto;flex:1;min-height:55vh}
 @media(max-width:640px){.p3-stage{height:64vh;min-height:320px}.p3 button{padding:8px 10px;font-size:12.5px}.p3-row>label{min-width:100%}.p3-head span{font-size:12px}.p3-ctl{padding:12px 14px 16px}}
@@ -457,13 +545,19 @@ const CSS = `
 
 export function create() {
   if (!document.getElementById('p3-css')) { const s = document.createElement('style'); s.id = 'p3-css'; s.textContent = CSS; document.head.appendChild(s); }
-  const st = loadSt();
+  const st = loadSt(); st.test = Object.assign({ on: false, case: null, gpu: null, cooler: null, psu: null }, st.test || {}); if (!st.fanMode) st.fanMode = 'completer';
   const el = document.createElement('div'); el.className = 'p3';
   el.innerHTML = `<div class="p3-head"><b>Ton PC en 3D</b><span>Maquette à l'échelle des fiches · glisse pour tourner, pince ou molette pour zoomer, touche une pièce</span></div>
   <div class="p3-stage"><div class="p3-msg">Préparation de la scène 3D…</div>
    <div class="p3-hud"><div data-g="view" class="p3-views"></div><div class="p3-icons"><button data-a="rotate" title="Rotation automatique" aria-label="Rotation automatique">⟳</button><button data-a="full" title="Plein écran" aria-label="Plein écran">⤢</button></div></div>
-   <div class="p3-tip"></div></div>
+   <div class="p3-tip"></div><div class="p3-badge"></div></div>
   <div class="p3-ctl">
+   <div class="p3-row"><label>Config</label><div class="p3-row" data-g="mode"><button data-m="panier">Mon panier</button><button data-m="test">Mode test : compose ta config</button></div></div>
+   <div class="p3-test" hidden><div class="p3-sel"><label>Boîtier<select data-s="case"></select></label><label>Carte graphique<select data-s="gpu"></select></label><label>Ventirad<select data-s="cooler"></select></label><label>Alimentation<select data-s="psu"></select></label></div>
+    <div class="p3-row"><button data-a="reset">Repartir de mon panier</button><span class="p3-note">Toutes les pièces relevées sur le site. Le panier et le bot ne changent pas.</span></div></div>
+   <div class="p3-row"><label>Ventilateurs</label><div class="p3-row" data-g="fanmode"></div></div>
+   <div class="p3-checks"></div>
+   <div class="p3-sum"></div>
    <div class="p3-row"><label>Zone</label><div class="p3-row" data-g="zone"></div></div>
    <div class="p3-row"><label>Couleur</label><div class="p3-row" data-g="col"></div><input type="color" data-a="pick" aria-label="Couleur personnalisée"></div>
    <div class="p3-row"><label>Effet</label><div class="p3-row" data-g="fx"></div></div>
@@ -502,9 +596,34 @@ export function create() {
 
   const ctx = { st, mats: makeMats(), parts: {}, fans: [], rings: [], clusters: {} };
   ctx.mats.pcb = new THREE.MeshStandardMaterial({ map: pcbTexture(), roughness: 0.55, metalness: 0.2 });
-  let pc = null, lights = [], build = null, active = false, visible = true, raf = 0, last = performance.now(), t0 = performance.now(), focusBox = null;
+  let base = null, pc = null, lights = [], build = null, active = false, visible = true, raf = 0, last = performance.now(), t0 = performance.now(), focusBox = null;
 
   const disposeObj = (o) => o.traverse(n => { if (n.geometry) n.geometry.dispose(); if (n.material && !Object.values(ctx.mats).includes(n.material)) { (Array.isArray(n.material) ? n.material : [n.material]).forEach(m => { if (!Object.values(ctx.mats).includes(m)) { if (m.map) m.map.dispose(); m.dispose(); } }); } });
+  /* --- composition : panier ou mode test --- */
+  const normName = (s) => (s || '').toLowerCase().replace(/\s*\(.*$/, '').replace(/\s+/g, ' ').trim();
+  const dedupe = (arr) => { const seen = {}; return (arr || []).filter(o => { const k = normName(o.nom); if (!k) return false; if (seen[k]) { if (seen[k].prix == null && o.prix != null) Object.assign(seen[k], o); return false; } seen[k] = o; return true; }); };
+  const cat = (k) => dedupe(base && base.catalog && base.catalog[k]);
+  function caseOpts() { const offers = (base && base.catalog && base.catalog.offers) || []; return CASE_DB.map(c => { const o = offers.find(x => c.re.test(x.nom || '') && x.prix != null); return { id: c.id, c, nom: c.nom, prix: o ? o.prix : c.prix, port: o && o.port != null ? o.port : (c.port || null), site: (o && o.site) || c.site }; }); }
+  function gpuReco(o) { if (o.psu != null) return o; const n = (o.nom || '').toLowerCase(); const g = cat('gpus').filter(x => x.carte && x.psu).map(x => [x, x.carte.toLowerCase().replace(/\s*(16 go|\(occasion\))/g, '').trim()]).filter(([, c]) => n.includes(c)).sort((a, b) => b[1].length - a[1].length)[0]; return g ? Object.assign({}, o, { psu: g[0].psu }) : o; }
+  function compose() {
+    const P = base.parts, T = st.test, CO = caseOpts();
+    const pc0 = caseFor(P.boitier && P.boitier.nom), panCase = Object.assign({}, CO.find(o => o.c === pc0), P.boitier && P.boitier.prix != null ? { prix: P.boitier.prix, port: null, site: P.boitier.site } : {});
+    let caseO = panCase, gpuO = P.gpu || {}, coolO = P.ventirad || {}, psuO = P.alim || {};
+    if (T.on) {
+      caseO = CO.find(o => o.id === T.case) || panCase;
+      gpuO = cat('gpus').find(o => o.nom === T.gpu) || gpuO; coolO = cat('coolers').find(o => o.nom === T.cooler) || coolO; psuO = cat('psus').find(o => o.nom === T.psu) || psuO;
+    }
+    gpuO = gpuReco(gpuO);
+    const caseP = caseO.c, plan = fanPlan(caseP, st.fanMode);
+    return { caseO, gpuO, coolO, psuO, caseP, plan, gpuP: gpuSpec(gpuO), coolerP: coolerSpec(coolO.nom), psuP: psuSpec(psuO.nom),
+      parts: { boitier: { nom: caseP.nom, prix: caseO.prix != null ? caseO.prix + (caseO.port || 0) : null, site: caseO.site }, gpu: gpuO, ventirad: coolO, alim: psuO, cm: P.cm, ram: P.ram, ventilateurs: P.ventilateurs },
+      key: JSON.stringify([caseP.id, gpuO.nom, coolO.nom, psuO.nom, st.fanMode, st.layout, st.cables]) };
+  }
+  function update(force) {
+    if (!base) return; const nb = compose();
+    if (force || !build || build.key !== nb.key || !pc) { build = nb; rebuild(); } else { build = nb; renderPartsUI(); }
+    renderTestUI(); renderChecks(); syncUI();
+  }
   function rebuild() {
     if (!build) return;
     if (pc) { scene.remove(pc); disposeObj(pc); } lights.forEach(l => scene.remove(l)); lights = [];
@@ -516,7 +635,7 @@ export function create() {
     controls.target.set(0, H / 2 + 0.01, 0);
     shadow.scale.set(build.caseP.W * 2.4, build.caseP.D * 2.4, 1); shadow.position.set(0, 0.0015, 0);
     glow.scale.set(build.caseP.W * 4.2, build.caseP.D * 4.2, 1); glow.position.set(0, 0.002, 0);
-    renderPartsUI(); syncUI(); if (!ctx.viewSet) { ctx.viewSet = true; setView(st.view || '34', true); }
+    renderPartsUI(); if (!ctx.viewSet) { ctx.viewSet = true; setView(st.view || '34', true); }
     msg.style.display = 'none';
   }
 
@@ -602,13 +721,13 @@ export function create() {
   const PART_LAB = { case: ['boitier', 'Boîtier'], gpu: ['gpu', 'Carte graphique'], ventirad: ['ventirad', 'Ventirad'], cm: ['cm', 'Carte mère'], ram: ['ram', 'Mémoire'], fans: ['ventilateurs', 'Ventilateurs'], alim: ['alim', 'Alimentation'], cables: ['cables', 'Câbles'] };
   let tipTimer = 0;
   function showPart(part, fly) {
-    const lab = PART_LAB[part]; if (!lab || !build) return; const info = build.parts[lab[0]] || {};
+    const lab = PART_LAB[part]; if (!lab || !build) return; const info = part === 'fans' ? fansInfo() : (build.parts[lab[0]] || {});
     let extra = '';
-    if (part === 'fans') extra = `${ctx.fans.filter(f => f.zone === 'fans').length} ventilateurs ARGB · ${ctx.layout === 'bas' ? '3 côté, 3 bas, 1 arrière' : '3 côté, 3 haut, 1 arrière'}`;
+    if (part === 'fans') extra = `${ctx.caseFans} ventilateurs dans le boîtier` + (ctx.added ? ` dont ${ctx.added} miroirs ajoutés : pas fournis avec ce boîtier, à acheter` : ' (fournis avec le boîtier)');
     if (part === 'cables') extra = st.cables ? 'Aperçu de cache-fils ARGB (24 broches et PCIe), pas dans le panier' : '24 broches, 2 × PCIe 8 broches, EPS';
     if (part === 'gpu') extra = `${Math.round(build.gpuP.L * 1000)} mm · ${build.gpuP.fans} ventilateurs`;
     if (part === 'ventirad') extra = `${(build.coolerP.h * 1000).toFixed(1).replace('.', ',')} mm de haut · LED ARGB 5 V`;
-    if (part === 'case') extra = `${Math.round(build.caseP.W * 1000)} × ${Math.round(build.caseP.H * 1000)} × ${Math.round(build.caseP.D * 1000)} mm`;
+    if (part === 'case') { const C = build.caseP; extra = `${Math.round(C.W * 1000)} × ${Math.round(C.H * 1000)} × ${Math.round(C.D * 1000)} mm${C.dimsOk ? '' : ' (approximatif)'} · carte ${C.gpuMax ? C.gpuMax + ' mm' : '?'} · ventirad ${C.coolMax ? C.coolMax + ' mm' : '?'} max`; }
     tip.innerHTML = `<small>${lab[1]}</small><b>${esc(info.nom || lab[1])}</b>${info.prix != null ? `<span>${eur(info.prix)}${info.site ? ' · ' + esc(info.site) : ''}</span>` : (info.site ? `<span>${esc(info.site)}</span>` : '')}${extra ? `<div class="mute small" style="margin-top:4px">${esc(extra)}</div>` : ''}`;
     tip.classList.add('on'); clearTimeout(tipTimer); tipTimer = setTimeout(hideTip, 6000);
     const objs = ctx.parts[part]; if (!objs) return; const bb = new THREE.Box3(); objs.forEach(o => bb.expandByObject(o));
@@ -628,9 +747,59 @@ export function create() {
   grp('fx').innerHTML = EFFECTS.map(f => `<button data-f="${f[0]}">${f[1]}</button>`).join('');
   function renderPartsUI() {
     const order = [['case', 'boitier'], ['gpu', 'gpu'], ['ventirad', 'ventirad'], ['cm', 'cm'], ['ram', 'ram'], ['fans', 'ventilateurs'], ['alim', 'alim']];
-    grp('parts').innerHTML = order.map(([p, k]) => { const i = build.parts[k] || {}; return `<button data-p="${p}"><small>${PART_LAB[p][1]}</small><span>${esc(i.nom || '—')}${i.prix ? ' · ' + eur(i.prix) : ''}</span></button>`; }).join('');
-    const C = build.caseP; grp('layout').innerHTML = C.layouts.map(l => `<button data-l="${l}">3 ventilos en ${l}</button>`).join('');
-    el.querySelector('.p3-note').textContent = `Maquette 3D faite à partir des fiches (dimensions, nombre de ventilateurs, connectique), pas une photo : ${C.nom} ${Math.round(C.W * 1000)} × ${Math.round(C.H * 1000)} × ${Math.round(C.D * 1000)} mm, carte graphique ${Math.round(build.gpuP.L * 1000)} mm, ventirad ${(build.coolerP.h * 1000).toFixed(1).replace('.', ',')} mm. Tes réglages de couleur sont gardés dans ce navigateur.`;
+    grp('parts').innerHTML = order.map(([p, k]) => { const i = p === 'fans' ? fansInfo() : (build.parts[k] || {}); return `<button data-p="${p}"><small>${PART_LAB[p][1]}</small><span>${esc(i.nom || '—')}${i.prix ? ' · ' + eur(i.prix) : ''}</span></button>`; }).join('');
+    const C = build.caseP; grp('layout').innerHTML = C.type === 'aqua' ? C.layouts.map(l => `<button data-l="${l}">${C.slots.low} ventilos en ${l}</button>`).join('') : '';
+    el.querySelector('.p3-ctl>.p3-note').textContent = `Maquette 3D faite à partir des fiches (dimensions, ventilateurs fournis, connectique), pas une photo : ${C.nom} ${Math.round(C.W * 1000)} × ${Math.round(C.H * 1000)} × ${Math.round(C.D * 1000)} mm${C.dimsOk ? '' : ' (dimensions approximatives)'}, carte graphique ${Math.round(build.gpuP.L * 1000)} mm${build.gpuP.exact ? '' : ' (longueur type)'}, ventirad ${(build.coolerP.h * 1000).toFixed(1).replace('.', ',')} mm. Les ventilateurs miroirs ajoutés sont signalés en orange. Tes réglages sont gardés dans ce navigateur.`;
+    const bd = []; if (st.test.on) bd.push('<span class="t">Mode test</span>'); if (ctx.added) bd.push(`<span class="m">${ctx.added} ventilateur${ctx.added > 1 ? 's' : ''} miroir${ctx.added > 1 ? 's' : ''} ajouté${ctx.added > 1 ? 's' : ''} · non fourni${ctx.added > 1 ? 's' : ''}</span>`);
+    el.querySelector('.p3-badge').innerHTML = bd.join('');
+  }
+  const FANMODES = [['fournis', 'Fournis avec le boîtier'], ['completer', 'Compléter en miroirs'], ['tout', 'Tout en miroirs']];
+  grp('fanmode').innerHTML = FANMODES.map(f => `<button data-fm="${f[0]}">${f[1]}</button>`).join('');
+  function pack() { const n = ctx.added; if (!n) return null; const ps = cat('packs').filter(p => p.prix != null).sort((a, b) => a.prix - b.prix); if (!ps.length) return null; const p = ps[0], k = Math.ceil(n / 3); return { k, nom: p.nom.replace(/\s*\(.*$/, ''), site: p.site, cost: Math.round(k * p.prix * 100) / 100 }; }
+  function fansInfo() {
+    if (!ctx.added) return build.parts.ventilateurs && !st.test.on ? build.parts.ventilateurs : { nom: ctx.caseFans ? `${ctx.caseFans} ventilateurs fournis avec le boîtier` : 'Aucun ventilateur', prix: 0 };
+    const pk = pack(); return { nom: `${ctx.added} ventilateurs miroirs ajoutés (non fournis avec le boîtier)`, prix: pk ? pk.cost : null, site: pk ? `${pk.k} × ${pk.nom} · ${pk.site}` : 'prix à trouver' };
+  }
+  const sel = (k) => el.querySelector(`select[data-s=${k}]`);
+  function renderTestUI() {
+    const T = st.test; el.querySelector('.p3-test').hidden = !T.on;
+    el.querySelectorAll('[data-m]').forEach(b => b.classList.toggle('on', (b.dataset.m === 'test') === !!T.on));
+    el.querySelectorAll('[data-fm]').forEach(b => b.classList.toggle('on', b.dataset.fm === st.fanMode));
+    if (!T.on || !build) return;
+    const opt = (v, txt, on) => `<option value="${esc(v)}"${on ? ' selected' : ''}>${esc(txt)}</option>`;
+    const pr = (o) => o.prix != null ? ' · ' + eur(Math.round((o.prix + (o.port || 0)) * 100) / 100) + (o.port ? ' port compris' : '') : ' · prix non lu';
+    sel('case').innerHTML = caseOpts().map(o => opt(o.id, o.nom + pr(o) + (o.c.incl.length ? '' : ' · sans ventilateur'), o.c === build.caseP)).join('');
+    sel('gpu').innerHTML = cat('gpus').map(o => opt(o.nom, (o.carte && !o.nom.toLowerCase().includes(o.carte.toLowerCase().replace(/\s*16 go/, '')) ? o.carte + ' · ' : '') + o.nom + pr(o), o.nom === build.gpuO.nom)).join('');
+    sel('cooler').innerHTML = cat('coolers').map(o => opt(o.nom, o.nom + pr(o), o.nom === build.coolO.nom)).join('');
+    sel('psu').innerHTML = cat('psus').map(o => opt(o.nom, o.nom + (/gard/i.test(o.nom) ? ' · déjà à toi' : pr(o)), o.nom === build.psuO.nom)).join('');
+  }
+  function renderChecks() {
+    const b = build, C = b.caseP, G = b.gpuP, K = b.coolerP, out = [], add = (s, t) => out.push([s, t]);
+    const L = Math.round(G.L * 1000);
+    if (C.gpuMax) add(L <= C.gpuMax ? 'ok' : 'bad', `Carte graphique : ${L} mm pour ${C.gpuMax} mm max${G.exact ? '' : ' (longueur type de ce modèle)'}${L > C.gpuMax ? ' : elle ne rentre pas' : ''}`);
+    else add('unk', `Carte graphique : ${L} mm, longueur max du boîtier pas trouvée`);
+    if (C.gpuThick) { const th = Math.round(G.T * 1000); add(th <= C.gpuThick ? 'ok' : 'bad', `Épaisseur de la carte : ${th} mm pour ${C.gpuThick} mm max`); }
+    const h = (K.h * 1000).toFixed(1).replace('.', ',');
+    if (C.coolMax) add(K.h * 1000 <= C.coolMax ? 'ok' : 'bad', `Ventirad : ${h} mm pour ${C.coolMax} mm max${K.exact ? '' : ' (hauteur supposée)'}`);
+    else add('unk', `Ventirad : ${h} mm, hauteur max du boîtier pas trouvée`);
+    const reco = b.gpuO.psu, w = b.psuP.W;
+    if (reco && w) add(w >= reco ? 'ok' : 'bad', `Alimentation : ${w} W pour ${reco} W conseillés pour cette carte`);
+    else add('unk', 'Alimentation : puissance conseillée pour cette carte inconnue');
+    if (C.psuMax) add('unk', `Longueur d'alimentation : ${C.psuMax} mm max dans ce boîtier, à vérifier sur la tienne`);
+    if (ctx.added) { const pk = pack(); add('warn', `${ctx.added} ventilateur${ctx.added > 1 ? 's' : ''} miroir${ctx.added > 1 ? 's' : ''} ajouté${ctx.added > 1 ? 's' : ''} dans la vue : pas fourni${ctx.added > 1 ? 's' : ''} avec ce boîtier, à acheter en plus` + (pk ? ` (≈ ${eur(pk.cost)} : ${pk.k} × ${pk.nom}, ${pk.site})` : '')); }
+    const plain = b.plan.filter(f => f.style === 'plain').length; if (plain) add('unk', `${plain} ventilateur${plain > 1 ? 's' : ''} fourni${plain > 1 ? 's' : ''} sans RGB (gris dans la vue)`);
+    if (!b.plan.length) add('warn', 'Aucun ventilateur : ce boîtier est livré sans ventilateur');
+    const used = (K.argb ? 1 : 0) + (b.plan.some(f => !f.added && f.style !== 'plain') ? 1 : 0) + (ctx.added ? 1 : 0) + (st.cables ? 2 : 0);
+    add(used <= 3 ? 'ok' : 'warn', `Prises ARGB 5 V de ta carte mère : environ ${used} sur 3 (estimation)`);
+    if (!C.dimsOk) add('unk', 'Dimensions du boîtier approximatives (pas trouvées sur une fiche) : la vue est indicative');
+    el.querySelector('.p3-checks').innerHTML = out.map(([s, t]) => `<div class="p3-ck s-${s}"><i>${{ ok: '✓', bad: '✕', warn: '!', unk: '?' }[s]}</i><span>${esc(t)}</span></div>`).join('');
+    const lines = [['boîtier', b.parts.boitier.prix], ['carte graphique', b.gpuO.prix], ['ventirad', b.coolO.prix], ['alimentation', /gard/i.test(b.psuO.nom || '') ? 0 : b.psuO.prix]];
+    if (ctx.added) { const pk = pack(); lines.push(['ventilateurs miroirs', pk ? pk.cost : null]); }
+    if (base.parts.pate && base.parts.pate.prix != null) lines.push(['pâte', base.parts.pate.prix]);
+    const tot = Math.round(lines.reduce((s, l) => s + (l[1] || 0), 0) * 100) / 100, unk = lines.filter(l => l[1] == null).map(l => l[0]), pan = base.panierPC;
+    el.querySelector('.p3-sum').innerHTML = `<div class="p3-sumrow"><span>${st.test.on ? 'Ta config test' : 'Ton panier'} <span class="mute small">(PC seul, hors écran, clavier, souris)</span></span><b>${eur(tot)}</b></div>` +
+      (unk.length ? `<div class="mute small">Prix non lu, pas compté : ${esc(unk.join(', '))}</div>` : '') +
+      (st.test.on && pan != null ? `<div class="mute small">Panier actuel : ${eur(pan)} · écart ${tot >= pan ? '+' : '−'}${eur(Math.abs(Math.round((tot - pan) * 100) / 100))}</div>` : '');
   }
   function curColor() { return st.zone === 'all' ? st.col.fans : st.col[st.zone]; }
   function syncUI() {
@@ -652,17 +821,21 @@ export function create() {
     else if (d.z) { st.zone = d.z; saveSt(st); syncUI(); }
     else if (d.c) setColor(d.c);
     else if (d.f) { st.effect = d.f; saveSt(st); syncUI(); }
-    else if (d.l) { st.layout = d.l; saveSt(st); rebuild(); }
+    else if (d.l) { st.layout = d.l; saveSt(st); update(true); }
+    else if (d.fm) { st.fanMode = d.fm; saveSt(st); update(true); }
+    else if (d.m) { const on = d.m === 'test'; if (on && !st.test.case && build) Object.assign(st.test, { case: build.caseP.id, gpu: build.gpuO.nom, cooler: build.coolO.nom, psu: build.psuO.nom }); st.test.on = on; saveSt(st); update(true); }
+    else if (d.a === 'reset') { const P = base.parts; Object.assign(st.test, { case: caseFor(P.boitier && P.boitier.nom).id, gpu: P.gpu && P.gpu.nom, cooler: P.ventirad && P.ventirad.nom, psu: P.alim && P.alim.nom }); saveSt(st); update(true); }
     else if (d.p) showPart(d.p, true);
     else if (d.a === 'rotate') { st.rotate = !st.rotate; saveSt(st); syncUI(); }
-    else if (d.a === 'cables') { st.cables = !st.cables; saveSt(st); rebuild(); }
+    else if (d.a === 'cables') { st.cables = !st.cables; saveSt(st); update(true); }
     else if (d.a === 'spin') { st.spin = !st.spin; saveSt(st); syncUI(); }
     else if (d.a === 'quality') { st.quality = st.quality === 'eco' ? 'auto' : 'eco'; saveSt(st); resize(); syncUI(); }
-    else if (d.a === 'look') { st.zone = 'all'; st.effect = 'static'; st.bright = 1; Object.keys(st.col).forEach(z => st.col[z] = '#ff1e1e'); if (build && build.caseP.layouts.includes('bas')) st.layout = 'bas'; saveSt(st); syncColors(); rebuild(); }
+    else if (d.a === 'look') { st.zone = 'all'; st.effect = 'static'; st.bright = 1; Object.keys(st.col).forEach(z => st.col[z] = '#ff1e1e'); if (build && build.caseP.layouts.includes('bas')) st.layout = 'bas'; saveSt(st); syncColors(); update(true); }
     else if (d.a === 'full') { el.classList.toggle('full'); document.body.style.overflow = el.classList.contains('full') ? 'hidden' : ''; syncUI(); setTimeout(resize, 30); }
     kick();
   });
   el.querySelector('[data-a=pick]').addEventListener('input', e => setColor(e.target.value));
+  el.addEventListener('change', e => { const s = e.target.closest('select[data-s]'); if (!s) return; st.test[s.dataset.s] = s.value; saveSt(st); update(true); kick(); });
   el.querySelector('[data-a=bright]').addEventListener('input', e => { st.bright = +e.target.value; saveSt(st); kick(); });
   el.querySelector('[data-a=speed]').addEventListener('input', e => { st.speed = +e.target.value; saveSt(st); kick(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && el.classList.contains('full')) { el.classList.remove('full'); document.body.style.overflow = ''; syncUI(); setTimeout(resize, 30); } });
@@ -683,12 +856,7 @@ export function create() {
 
   return {
     el,
-    setBuild(b) {
-      const key = JSON.stringify([b.parts.boitier && b.parts.boitier.nom, b.parts.gpu && b.parts.gpu.nom, b.parts.ventirad && b.parts.ventirad.nom]);
-      const same = build && build.key === key; build = Object.assign({}, b, { key, caseP: pickCase(b.parts.boitier && b.parts.boitier.nom), gpuP: pickGpu(b.parts.gpu && b.parts.gpu.nom), coolerP: pickCooler(b.parts.ventirad && b.parts.ventirad.nom) });
-      if (!same || !pc) rebuild(); else renderPartsUI(), syncUI();
-      resize();
-    },
+    setBuild(b) { base = b; update(false); resize(); },
     setActive(on) { active = !!on; if (!on && el.classList.contains('full')) { el.classList.remove('full'); document.body.style.overflow = ''; } kick(); },
     dispose() { active = false; renderer.dispose(); }
   };

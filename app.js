@@ -281,15 +281,24 @@ function render(){
 }
 /* ===== Vue 3D (onglet Objectif) : pc3d.js chargé à la demande, la scène est gardée entre deux rendus ===== */
 var P3=null,P3state=0;
-function build3d(){var parts={},pa=agOn()&&AG.panier;
-  if(pa)pa.lignes.forEach(function(l){parts[l.mission]={nom:l.nom,prix:l.prix,site:l.site}});
-  else pal().items.forEach(function(it){var k={"Carte graphique":"gpu","Boîtier":"boitier","Refroidissement CPU":"ventirad","Pâte thermique":"pate"}[it.k];if(k)parts[k]={nom:it.n,prix:it.lo===it.hi?it.lo:null,site:it.s}});
+function build3d(){var parts={},pa=agOn()&&AG.panier,tot=0;
+  if(pa)pa.lignes.forEach(function(l){parts[l.mission]={nom:l.nom,prix:l.prix,site:l.site};if(["ecran","clavier","souris"].indexOf(l.mission)<0&&l.prix!=null)tot+=l.prix});
+  else pal().items.forEach(function(it){var k={"Carte graphique":"gpu","Boîtier":"boitier","Refroidissement CPU":"ventirad","Pâte thermique":"pate"}[it.k];if(k){parts[k]={nom:it.n,prix:it.lo===it.hi?it.lo:null,site:it.s};if(it.lo===it.hi)tot+=it.lo}});
   ["gpu","boitier","ventirad","ventilateurs","alim"].forEach(function(k){var m=agM(k);if(m&&!parts[k])parts[k]={nom:m.meilleur.nom,prix:m.meilleur.prix,site:m.meilleur.site}});
   if(parts.boitier)parts.boitier.nom=parts.boitier.nom.replace(/\s*\(.*$/,"");
-  if(!parts.alim||/gard/i.test(parts.alim.nom||""))parts.alim={nom:"Corsair CX750 (gardée)",prix:null,site:"déjà possédée"};
+  if(!parts.alim||/gard/i.test(parts.alim.nom||""))parts.alim={nom:"Corsair CX750 gardée",prix:0,site:"déjà à toi"};
   parts.cm={nom:"ASUS TUF Gaming B760-PLUS WIFI",prix:null,site:"gardée"};parts.ram={nom:"Corsair Vengeance DDR5-6000 CL36 · 2 × 16 Go",prix:null,site:"gardée"};
   parts.cpu={nom:"Intel Core i5-14600KF",prix:null,site:"gardé"};
-  return {parts:parts}}
+  /* catalogue du mode test : toutes les pièces relevées sur le site */
+  var all=function(k){var m=agOn()&&AG.missions[k];return m?[m.meilleur].concat(m.alternatives||[]).map(function(o){return {nom:o.nom,prix:o.prix,port:o.port,site:o.site}}):[]};
+  var cat={offers:all("boitier"),gpus:all("gpu").filter(function(o){return o.prix!=null}),coolers:all("ventirad"),psus:all("alim"),packs:all("ventilateurs").filter(function(o){return /miroir|infinity|mirror/i.test(o.nom)})};
+  var bc=achCat("boitier");if(bc)bc.opts.forEach(function(o){cat.offers.push({nom:o.n,prix:o.sans.p,site:o.sans.s})});
+  var vc=achCat("ventirad");if(vc)vc.opts.forEach(function(o){cat.coolers.push({nom:o.n,prix:o.sans.p,site:o.sans.s+" (en magasin)"})});
+  if(parts.ventirad&&!cat.coolers.some(function(o){return o.nom===parts.ventirad.nom}))cat.coolers.unshift(parts.ventirad);
+  if(!cat.psus.some(function(o){return /gard/i.test(o.nom)}))cat.psus.unshift({nom:"Corsair CX750 gardée",prix:0,site:"déjà à toi"});
+  C.cartes.filter(function(c){return !c.actuel}).forEach(function(c){var e=T.cartes&&T.cartes[c.n],b=null;if(e)e.offres.forEach(function(o){if(o.meilleur&&(!b||o.meilleur.prix<b.prix))b={nom:o.meilleur.nom.replace(/,\s*Carte graphique.*$/,"").replace(/\s+-\s+\d+\s*Go.*$/,"").trim(),prix:o.meilleur.prix,site:o.site}});
+    cat.gpus.push(b?{carte:c.n,nom:b.nom,prix:b.prix,site:b.site+" (relevé horaire)",psu:c.psu}:{carte:c.n,nom:c.n+" (pas d'offre en stock relevée)",prix:null,site:"",psu:c.psu})});
+  return {parts:parts,catalog:cat,panierPC:Math.round(tot*100)/100}}
 function mount3d(){var slot=$("pc3d-slot");
   if(!slot||S.tab!=="objectif"){if(P3)P3.setActive(false);return}
   if(!P3){if(P3state===2){slot.innerHTML='<div class="note">La vue 3D n\'a pas pu se charger sur ce navigateur.</div>';return}
