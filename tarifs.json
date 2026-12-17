@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:33:25Z",
+ "updated": "2026-12-17T15:52:09Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -46,13 +46,9 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 5,
-     "nb_stock": 3,
-     "meilleur": {
-      "nom": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
-      "prix": 969.99,
-      "url": "https://www.grosbill.com/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-152615"
-     },
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
      "moins_cher_hors_stock": null
     }
    ]
@@ -64,7 +60,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 18,
+     "nb_stock": 16,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -102,13 +98,9 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 16,
-     "nb_stock": 2,
-     "meilleur": {
-      "nom": "Asus TUF Gaming GeForce RTX 5070 12GB GDDR7 OC Edition",
-      "prix": 1179.99,
-      "url": "https://www.grosbill.com/asus-tuf-gaming-geforce-rtx-5070-12gb-gddr7-oc-edition-151460"
-     },
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
      "moins_cher_hors_stock": null
     }
    ]
@@ -318,13 +310,9 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 12,
-     "nb_stock": 1,
-     "meilleur": {
-      "nom": "Asus PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition",
-      "prix": 1649.9,
-      "url": "https://www.grosbill.com/asus-prime-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-150479"
-     },
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
      "moins_cher_hors_stock": null
     }
    ]
@@ -336,11 +324,11 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 14,
+     "nb_stock": 13,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
-      "prix": 2050.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
+      "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
+      "prix": 2080.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Carte-graphique/html/product/100109388"
      },
      "moins_cher_hors_stock": null
     },
@@ -374,14 +362,14 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 16,
-     "nb_stock": 1,
-     "meilleur": {
-      "nom": "Asus Nvidia GeForce RTX 5080 16GB GDDR7 OC Edition",
-      "prix": 2149.99,
-      "url": "https://www.grosbill.com/asus-nvidia-geforce-rtx-5080-16gb-gddr7-oc-edition-149734"
-     },
-     "moins_cher_hors_stock": null
+     "nb": 4,
+     "nb_stock": 0,
+     "meilleur": null,
+     "moins_cher_hors_stock": {
+      "nom": "Gigabyte AORUS GeForce RTX 5080 MASTER 16G",
+      "prix": 250.0,
+      "url": "https://www.grosbill.com/gigabyte-aorus-geforce-rtx-5080-master-16g-150379"
+     }
     }
    ]
   },
@@ -430,13 +418,9 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 3,
-     "nb_stock": 1,
-     "meilleur": {
-      "nom": "Asus Dual Radeon RX 9060 XT 16Go",
-      "prix": 1049.9,
-      "url": "https://www.grosbill.com/asus-dual-radeon-rx-9060-xt-16go-167338"
-     },
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
      "moins_cher_hors_stock": null
     }
    ]
@@ -486,13 +470,9 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 6,
-     "nb_stock": 1,
-     "meilleur": {
-      "nom": "Gigabyte Radeon RX 9070 GAMING OC 16G",
-      "prix": 1099.0,
-      "url": "https://www.grosbill.com/gigabyte-radeon-rx-9070-gaming-oc-16g-150374"
-     },
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
      "moins_cher_hors_stock": null
     }
    ]
@@ -504,7 +484,7 @@
      "lu": true,
      "erreur": null,
      "nb": 31,
-     "nb_stock": 24,
+     "nb_stock": 23,
      "meilleur": {
       "nom": "SAPPHIRE Radeon RX 9070 XT Pulse, Carte graphique",
       "prix": 1145.0,
@@ -542,13 +522,9 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 10,
-     "nb_stock": 5,
-     "meilleur": {
-      "nom": "Gigabyte Radeon 9070 XT GAMING OC Ice 16Go V1 Blanc",
-      "prix": 1299.99,
-      "url": "https://www.grosbill.com/gigabyte-radeon-9070-xt-gaming-oc-ice-16go-v1-blanc-169566"
-     },
+     "nb": 0,
+     "nb_stock": 0,
+     "meilleur": null,
      "moins_cher_hors_stock": null
     }
    ]
@@ -639,8 +615,8 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 32,
-     "nb_stock": 16,
+     "nb": 30,
+     "nb_stock": 14,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5090 ARCTICSTORM AIO, Carte graphique",
       "prix": 8117.0,
@@ -678,7 +654,7 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 12,
+     "nb": 11,
      "nb_stock": 0,
      "meilleur": null,
      "moins_cher_hors_stock": {
