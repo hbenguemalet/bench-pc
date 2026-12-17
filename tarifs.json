@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:27:05Z",
+ "updated": "2026-12-17T08:33:25Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 17,
+     "nb_stock": 18,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -280,11 +280,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 5,
+     "nb_stock": 6,
      "meilleur": {
-      "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
-      "prix": 1530.0,
-      "url": "https://www.alternate.fr/PNY/GeForce-RTX-5070-Ti-OC-Carte-graphique/html/product/100115968"
+      "nom": "INNO3D GeForce RTX 5070 Ti X3 OC WHITE, Carte graphique",
+      "prix": 1430.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5070-Ti-X3-OC-WHITE-Carte-graphique/html/product/100115815"
      },
      "moins_cher_hors_stock": null
     },
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 13,
+     "nb_stock": 14,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
       "prix": 2050.0,
@@ -375,13 +375,13 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
-      "nom": "Asus TUF Gaming GeForce RTX 5080 16GB GDDR7 OC Edition",
-      "prix": 1829.9,
-      "url": "https://www.grosbill.com/asus-tuf-gaming-geforce-rtx-5080-16gb-gddr7-oc-edition-149590"
-     }
+     "nb_stock": 1,
+     "meilleur": {
+      "nom": "Asus Nvidia GeForce RTX 5080 16GB GDDR7 OC Edition",
+      "prix": 2149.99,
+      "url": "https://www.grosbill.com/asus-nvidia-geforce-rtx-5080-16gb-gddr7-oc-edition-149734"
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },
