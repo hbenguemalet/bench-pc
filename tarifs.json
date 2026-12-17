@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:52:09Z",
+ "updated": "2026-12-17T20:38:01Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -272,11 +272,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 6,
+     "nb_stock": 7,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5070 Ti X3 OC WHITE, Carte graphique",
-      "prix": 1430.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5070-Ti-X3-OC-WHITE-Carte-graphique/html/product/100115815"
+      "nom": "INNO3D GeForce RTX 5070 Ti ICHILL X3, Carte graphique",
+      "prix": 1415.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5070-Ti-ICHILL-X3-Carte-graphique/html/product/100115826"
      },
      "moins_cher_hors_stock": null
     },
@@ -324,11 +324,11 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 13,
+     "nb_stock": 14,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
-      "prix": 2080.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Carte-graphique/html/product/100109388"
+      "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
+      "prix": 2050.0,
+      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
      },
      "moins_cher_hors_stock": null
     },
