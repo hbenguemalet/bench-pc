@@ -16,7 +16,7 @@ const HDR = 1.45; // intensité des LED (> 1 : déclenche le bloom)
 
 /* ---------- Réglages gardés ---------- */
 const KEY = 'benchpc:pc3d';
-const DEF = { col: { fans: '#ff1e1e', cooler: '#ff1e1e', cables: '#ff1e1e' }, zone: 'all', effect: 'static', bright: 1, speed: 1,
+const DEF = { col: { fans: '#ff1e1e', cooler: '#ff1e1e', cables: '#ff1e1e', case: '#ff1e1e' }, zone: 'all', effect: 'static', bright: 1, speed: 1,
   layout: null, cables: false, rotate: true, quality: 'auto', spin: true, fanMode: 'completer', test: { on: false, case: null, gpu: null, cooler: null, psu: null } };
 function loadSt() { try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v && typeof v === 'object') return Object.assign({}, DEF, v, { col: Object.assign({}, DEF.col, v.col || {}) }); } catch (e) {} return JSON.parse(JSON.stringify(DEF)); }
 function saveSt(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
@@ -28,7 +28,7 @@ function saveSt(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch
    dimsOk : dimensions lues sur une fiche ; sinon approximatives. */
 const CASE_DB = [
   { id: 'crystal', re: /crystal\s*sea/i, nom: 'M.RED Crystal Sea Air Black', type: 'aqua', W: 0.277, H: 0.415, D: 0.415, dimsOk: true, gpuMax: 400, coolMax: 160, psuMax: 180,
-    slots: { side: 3, low: 3, rear: 1 }, layouts: ['bas', 'haut'], defLayout: 'bas', incl: [['side', 3, 'ring'], ['low', 3, 'ring'], ['rear', 1, 'ring']], brand: 'M.RED', prix: 129.99, site: 'Grosbill / Cybertek (prix donné par toi)', src: 'fiche Grosbill relevée par toi le 16/12' },
+    slots: { side: 3, low: 3, rear: 1 }, layouts: ['bas', 'haut'], defLayout: 'bas', incl: [['side', 3, 'ring'], ['low', 3, 'ring'], ['rear', 1, 'ring']], ext: true, brand: 'M.RED', prix: 129.99, site: 'Grosbill / Cybertek (prix donné par toi)', src: 'fiche Grosbill relevée par toi le 16/12' },
   { id: 'y6', re: /musetex|\by6\b/i, nom: 'MUSETEX Y6 noir', type: 'aqua', W: 0.285, H: 0.43, D: 0.44, dimsOk: false, gpuMax: 410, coolMax: 160, psuMax: 230,
     slots: { side: 3, low: 3, rear: 1 }, layouts: ['haut', 'bas'], defLayout: 'haut', incl: [['side', 3, 'infinity'], ['low', 3, 'infinity'], ['rear', 1, 'infinity']], brand: 'MUSETEX', prix: 97.99, site: 'Amazon.fr (prix donné par toi, indisponible le 16/12)', src: 'fiche Amazon.fr' },
   { id: 'c5', re: /antec|\bc5\b/i, nom: 'Antec C5 ARGB noir', type: 'aqua', W: 0.27, H: 0.43, D: 0.425, dimsOk: false, gpuMax: 410, coolMax: 160, psuMax: null,
@@ -134,6 +134,20 @@ function ringGeo(r, tube, seg = RING_SEG) {
   const g = new THREE.TorusGeometry(r, tube, 6, seg); const pos = g.attributes.position, n = pos.count;
   const u = new Float32Array(n); for (let i = 0; i < n; i++) { const a = Math.atan2(pos.getY(i), pos.getX(i)); u[i] = ((a / TAU) % 1 + 1) % 1; }
   g.userData.u = u; g.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(n * 3), 3)); return g;
+}
+/* Bandeau LED le long d'une ligne brisée ; u = position le long du bandeau (0 → 1) */
+function stripGeo(pts, t) {
+  const segs = []; let tot = 0;
+  for (let i = 0; i < pts.length - 1; i++) { const a = new THREE.Vector3(...pts[i]), b = new THREE.Vector3(...pts[i + 1]), L = a.distanceTo(b); segs.push({ a, b, L, s0: tot }); tot += L; }
+  const list = segs.map(({ a, b, L, s0 }) => {
+    const g = new THREE.BoxGeometry(L, t, t, Math.max(1, Math.round(L / 0.006)), 1, 1), pos = g.attributes.position, n = pos.count, uu = new Float32Array(n);
+    for (let i = 0; i < n; i++) uu[i] = (s0 + pos.getX(i) + L / 2) / tot;
+    g.setAttribute('uu', new THREE.Float32BufferAttribute(uu, 1));
+    const dir = b.clone().sub(a).normalize(); g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(1, 0, 0), dir));
+    const m = a.clone().add(b).multiplyScalar(0.5); g.translate(m.x, m.y, m.z); return g;
+  });
+  const g = mergeGeometries(list); g.userData.u = g.attributes.uu.array; g.deleteAttribute('uu');
+  g.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(g.attributes.position.count * 3), 3)); return g;
 }
 const ledMat = () => new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false });
 
@@ -463,11 +477,23 @@ function buildPC(ctx, b) {
     L.forEach(m => ctx.rings.push({ mesh: m, zone: f.zone, idx: f.idx, gain: m.userData.gain, fan: f }));
     f.g.getWorldPosition(tmp); f.center = tmp.clone();
   });
+  // éclairage extérieur du boîtier (M.RED : bandeaux ARGB sur l'extérieur ; emplacement approximatif)
+  ctx.ext = !!C.ext;
+  if (C.ext) {
+    const e = 0.0035, yb = -H / 2 + wallT * 0.5, yt = H / 2 - wallT * 0.5, xl = -W / 2 - e, zf = D / 2 + e, xr = W / 2 + 0.0005;
+    const lines = [
+      [[xr, yb, zf], [xl, yb, zf], [xl, yb, -D / 2 + 0.01]],   // pied : façade + côté vitré
+      [[xl, yb + 0.01, zf], [xl, yt - 0.01, zf]],                 // montant d'angle entre les deux vitres
+      [[xl, yt, -D / 2 + 0.01], [xl, yt, zf], [xr, yt, zf]],      // haut : côté vitré + façade
+    ];
+    lines.forEach((pts, i) => { const m = new THREE.Mesh(stripGeo(pts, 0.0032), ledMat()); root.add(m); reg(m, 'case'); ctx.rings.push({ mesh: m, zone: 'case', idx: 40 + i, gain: 1 }); });
+  }
   ctx.rings.forEach(r => { const pos = r.mesh.geometry.attributes.position, n = pos.count, y = new Float32Array(n); r.mesh.updateMatrixWorld(true); const v = new THREE.Vector3(); for (let i = 0; i < n; i++) { v.fromBufferAttribute(pos, i).applyMatrix4(r.mesh.matrixWorld); y[i] = v.y; } r.y = y; });
   // grappes de lumière (une lumière ponctuelle par groupe de ventilateurs)
   const clusters = {};
   ctx.fans.forEach(f => { if (!f.zone) return; const c = clusters[f.cluster] || (clusters[f.cluster] = { zone: f.zone, pos: new THREE.Vector3(), n: 0, idx: f.idx }); c.pos.add(f.center); c.n++; });
   Object.values(clusters).forEach(c => c.pos.divideScalar(c.n));
+  if (C.ext) { clusters.extBas = { zone: 'case', pos: new THREE.Vector3(-W / 4, -H / 2 + 0.01, D / 2 + 0.04), n: 1, idx: 40 }; clusters.extHaut = { zone: 'case', pos: new THREE.Vector3(-W / 2 - 0.03, H / 2 - 0.04, D / 2 + 0.02), n: 1, idx: 42 }; }
   ctx.clusters = clusters;
   return root;
 }
@@ -494,9 +520,10 @@ function makeMats() {
 }
 
 /* ---------- Effets RGB ---------- */
-const PRESETS = [['#ff1e1e', 'Rouge'], ['#ff6a00', 'Orange'], ['#ffd21e', 'Jaune'], ['#28ff5a', 'Vert'], ['#00e5ff', 'Cyan'], ['#1e5bff', 'Bleu'], ['#8a2bff', 'Violet'], ['#ff2bd6', 'Rose'], ['#ffffff', 'Blanc']];
+const PRESETS = [['#ff1e1e', 'Rouge'], ['#ff6a00', 'Orange'], ['#ffd21e', 'Jaune'], ['#28ff5a', 'Vert'], ['#00e5ff', 'Cyan'], ['#1e5bff', 'Bleu'], ['#8a2bff', 'Violet'], ['#ff2bd6', 'Rose'], ['#ffffff', 'Blanc'], ['#000000', 'Éteint']];
 const EFFECTS = [['static', 'Fixe'], ['breath', 'Respiration'], ['rainbow', 'Arc-en-ciel'], ['wave', 'Vague'], ['comet', 'Comète']];
-const ZONES = [['all', 'Tout'], ['fans', 'Ventilateurs'], ['cooler', 'Ventirad'], ['cables', 'Câbles ARGB']];
+const ZONES = [['all', 'Les deux'], ['in', 'Intérieur'], ['case', 'Extérieur'], ['fans', 'Ventilos'], ['cooler', 'Ventirad'], ['cables', 'Câbles ARGB']];
+const INSIDE = ['fans', 'cooler', 'cables'];
 
 /* ---------- Interface ---------- */
 const CSS = `
@@ -516,6 +543,8 @@ const CSS = `
 .p3-ctl{padding:14px 18px 18px;display:grid;gap:12px}
 .p3-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.p3-row>label,.p3-lab{color:var(--mute);font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;min-width:84px}
 .p3-sw{width:30px;height:30px;border-radius:50%;padding:0!important;border:2px solid rgba(255,255,255,.12)!important;box-shadow:0 0 14px -2px var(--c);background:var(--c)!important}
+.p3-sw[data-c="#000000"]{background:repeating-linear-gradient(45deg,#222 0 4px,#444 4px 8px)!important;box-shadow:none}
+.p3-row button:disabled{opacity:.35;cursor:not-allowed}
 .p3-sw.on{outline:2px solid var(--fg);outline-offset:2px}
 .p3-row input[type=color]{width:38px;height:32px;border:1px solid var(--line);border-radius:10px;background:#101217;padding:2px;cursor:pointer}
 .p3-row input[type=range]{flex:1;min-width:120px;accent-color:var(--a1)}
@@ -558,7 +587,8 @@ export function create() {
    <div class="p3-row"><label>Ventilateurs</label><div class="p3-row" data-g="fanmode"></div></div>
    <div class="p3-checks"></div>
    <div class="p3-sum"></div>
-   <div class="p3-row"><label>Zone</label><div class="p3-row" data-g="zone"></div></div>
+   <div class="p3-row"><label>Couleur de</label><div class="p3-row" data-g="zone"></div></div>
+   <div class="p3-zn mute small"></div>
    <div class="p3-row"><label>Couleur</label><div class="p3-row" data-g="col"></div><input type="color" data-a="pick" aria-label="Couleur personnalisée"></div>
    <div class="p3-row"><label>Effet</label><div class="p3-row" data-g="fx"></div></div>
    <div class="p3-row"><label>Luminosité</label><input type="range" min="0.1" max="1.6" step="0.05" data-a="bright"></div>
@@ -640,7 +670,7 @@ export function create() {
   }
 
   /* --- couleur des LED --- */
-  const zc = { fans: new THREE.Color(), cooler: new THREE.Color(), cables: new THREE.Color() };
+  const zc = { fans: new THREE.Color(), cooler: new THREE.Color(), cables: new THREE.Color(), case: new THREE.Color() };
   const syncColors = () => { Object.keys(zc).forEach(z => zc[z].set(st.col[z])); };
   const tmpC = new THREE.Color();
   function fx(zone, i, u, y, t, out) {
@@ -801,9 +831,10 @@ export function create() {
       (unk.length ? `<div class="mute small">Prix non lu, pas compté : ${esc(unk.join(', '))}</div>` : '') +
       (st.test.on && pan != null ? `<div class="mute small">Panier actuel : ${eur(pan)} · écart ${tot >= pan ? '+' : '−'}${eur(Math.abs(Math.round((tot - pan) * 100) / 100))}</div>` : '');
   }
-  function curColor() { return st.zone === 'all' ? st.col.fans : st.col[st.zone]; }
+  function curColor() { return st.zone === 'all' || st.zone === 'in' ? st.col.fans : (st.col[st.zone] || st.col.fans); }
   function syncUI() {
-    el.querySelectorAll('[data-z]').forEach(b => b.classList.toggle('on', b.dataset.z === st.zone));
+    el.querySelectorAll('[data-z]').forEach(b => { b.classList.toggle('on', b.dataset.z === st.zone); if (b.dataset.z === 'case') b.disabled = !ctx.ext; });
+    const zn = el.querySelector('.p3-zn'); if (zn) zn.textContent = ctx.ext ? (st.zone === 'case' || st.zone === 'all' ? 'Extérieur : bandeaux ARGB du boîtier M.RED (pied, montant d\'angle, haut). Position dessinée à peu près : envoie-moi une photo si elle diffère.' : '') : ('Ce boîtier n\'a pas d\'éclairage extérieur connu : seul l\'intérieur change.');
     const cc = curColor().toLowerCase(); el.querySelectorAll('[data-c]').forEach(b => b.classList.toggle('on', b.dataset.c.toLowerCase() === cc)); el.querySelector('[data-a=pick]').value = cc;
     el.querySelectorAll('[data-f]').forEach(b => b.classList.toggle('on', b.dataset.f === st.effect));
     el.querySelectorAll('[data-l]').forEach(b => b.classList.toggle('on', b.dataset.l === ctx.layout));
@@ -813,7 +844,7 @@ export function create() {
     const q = el.querySelector('[data-a=quality]'); q.textContent = 'Qualité : ' + (st.quality === 'eco' ? 'éco' : 'haute'); q.classList.toggle('on', st.quality !== 'eco');
     el.querySelector('[data-a=full]').textContent = el.classList.contains('full') ? '✕' : '⤢';
   }
-  function setColor(hex) { if (st.zone === 'all') Object.keys(st.col).forEach(z => st.col[z] = hex); else st.col[st.zone] = hex; syncColors(); saveSt(st); syncUI(); kick(); }
+  function setColor(hex) { if (st.zone === 'all') Object.keys(st.col).forEach(z => st.col[z] = hex); else if (st.zone === 'in') INSIDE.forEach(z => st.col[z] = hex); else st.col[st.zone] = hex; syncColors(); saveSt(st); syncUI(); kick(); }
   el.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b || !el.contains(b)) return; e.stopPropagation();
     const d = b.dataset;
