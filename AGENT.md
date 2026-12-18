@@ -25,7 +25,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 | alim | Corsair CX750 gardée : à remplacer seulement si la carte recommandée demande plus de 750 W |
 
 ## Missions (clés de `agent.json`, dans cet ordre)
-- `gpu` — **Carte graphique** : la meilleure carte pour l'objectif au meilleur prix par image/seconde, livrable en France et compatible CX750. Donner aussi la RX 9070 XT et la RX 9070 neuves les moins chères. Vérifier longueur et épaisseur par rapport au boîtier recommandé. **Chercher aussi en Espagne** (demandé par Hugo le 18/12) : `www.pccomponentes.com` (et `www.pccomponentes.fr`), `www.amazon.es`, `www.coolmod.com`, `www.mediamarkt.es`, `www.neobyte.es`, `www.idealo.es`. Ne retenir une offre espagnole que si elle est livrable en France : donner le prix TTC, les frais de port vers la France (`port`) et le délai ; la comparer au meilleur prix français frais de port compris. Le dire dans `resume` si l'Espagne est moins chère.
+- `gpu` — **Carte graphique** : la meilleure carte pour l'objectif au meilleur prix par image/seconde, livrable en France et compatible CX750. Donner aussi la RX 9070 XT et la RX 9070 neuves les moins chères. Vérifier longueur et épaisseur par rapport au boîtier recommandé. **Chercher aussi en Espagne** (demandé par Hugo le 18/12) : `www.pccomponentes.com` (et `www.pccomponentes.fr`), `www.amazon.es`, `www.coolmod.com`, `www.mediamarkt.es`, `www.neobyte.es`, `www.idealo.es`. Les offres espagnoles vont dans `etranger` avec `"pays": "ES"` (la page les filtre par pays). Ne retenir une offre espagnole que si elle est livrable en France : donner le prix TTC, les frais de port vers la France (`port`) et le délai ; la comparer au meilleur prix français frais de port compris. Le dire dans `resume` si l'Espagne est moins chère.
 - `boitier` — **Boîtier** : moyen tour ATX aquarium au meilleur rapport qualité/prix (refroidissement mesuré, ventilateurs fournis comptés dans le coût réel).
 - `ventilateurs` — **Ventilateurs** : seulement ce qu'il manque au boîtier recommandé (sinon indiquer « rien à acheter » avec prix 0).
 - `ventirad` — **Ventirad (carte Illicado)** : LGA1700, hauteur compatible avec le boîtier recommandé, refroidit un 14600KF d'après des tests, payable avec Illicado.
@@ -47,6 +47,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 ## Règles
 - Chercher large : France (Amazon.fr, LDLC, Materiel.net, Alternate.fr, TopAchat, Grosbill, Cdiscount, Fnac, Boulanger, Darty, Rue du Commerce) et étranger livrant en France (Amazon.de, Alternate.de, Mindfactory, Caseking, Galaxus, Alza, et pour la carte graphique l'Espagne : PcComponentes, Amazon.es, Coolmod, MediaMarkt.es, Neobyte…).
 - Un prix ne compte que s'il a été lu (fiche ou comparateur récent), pour un produit neuf, en stock et livrable en France. **Ne jamais inventer** : sinon `null` ou « inconnu ».
+- **Pays** : chaque offre peut porter `"pays"` (code ISO : FR, ES, DE, IT, BE…) ; sans ce champ, la page devine le pays depuis l'URL. Pour le boîtier, chercher aussi les boîtiers voulus par Hugo à l'étranger (Espagne, Allemagne…) et les mettre dans `etranger`.
 - **Occasion** : les offres d'occasion ou reconditionnées vont dans `occasions` (0 à 3 par mission), jamais dans `meilleur`, `alternatives` ni le panier. Une annonce compte seulement si elle a été lue (ou vue indexée par WebSearch, à dire dans `remarque`), qu'elle date de moins de 7 jours et qu'elle est livrable en France ou remise en main propre (préciser la ville). Indiquer `etat` (« occasion », « reconditionné », « comme neuf »…), `vendeur` (particulier, pro, note si visible), `garantie` (« aucune », « 12 mois Back Market »…). Ne retenir que ce qui coûte au moins 15 % de moins que le meilleur neuf. Le dire dans `resume`, et dans le `conseil` du panier si l'économie est grosse (plus de 100 € sur la carte graphique par exemple), avec les risques (pas de garantie, carte minée, arnaque : paiement sécurisé uniquement).
 - Citer les tests utilisés dans `sources_tests`.
 
@@ -69,6 +70,8 @@ Assembler le meilleur choix de chaque mission (hors `alim` si la CX750 suffit) :
       "resume": "Deux ou trois phrases : le verdict.",
       "meilleur": {"nom": "", "prix": 0, "port": null, "site": "", "url": "https://…", "stock": "", "livraison_france": "", "points_forts": "", "points_faibles": "", "sources_tests": [""]},
       "alternatives": [ {"…": "même format que meilleur, 2 à 4 entrées"} ],
+      "etranger": [ {"…": "même format que meilleur + \"pays\" (ES, DE, IT…) : offres livrables en France trouvées à l'étranger (Espagne pour la carte graphique, boîtiers voulus par Hugo), port vers la France dans \"port\""} ],
+      "etranger_resume": "une phrase : moins cher à l'étranger ou non, port compris",
       "occasions": [ {"nom": "", "prix": 0, "port": null, "site": "Leboncoin", "url": "https://…", "etat": "occasion", "vendeur": "particulier, Lyon", "garantie": "aucune", "remarque": ""} ],
       "compare_au_choix_actuel": "",
       "avertissements": [""],

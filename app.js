@@ -2,7 +2,7 @@
 var D=window.BENCH,C=window.BENCH2,$=function(i){return document.getElementById(i)};
 var eur=function(n){return n.toLocaleString("fr-FR",{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2})+"\u00a0€"};
 var ls={get:function(k,d){try{var v=localStorage.getItem("benchpc:"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem("benchpc:"+k,JSON.stringify(v))}catch(e){}}};
-var S={tab:ls.get("tab","config"),card:ls.get("card","RX 9070"),comp:ls.get("comp","gpu"),gpu:ls.get("gpu",0),res:ls.get("res","1440p"),psec:ls.get("psec","panier"),bsec:ls.get("bsec","cartes"),garde:ls.get("garde","cpu"),resale:ls.get("resale",0)};
+var S={tab:ls.get("tab","config"),card:ls.get("card","RX 9070"),comp:ls.get("comp","gpu"),gpu:ls.get("gpu",0),res:ls.get("res","1440p"),psec:ls.get("psec","panier"),bsec:ls.get("bsec","cartes"),garde:ls.get("garde","cpu"),resale:ls.get("resale",0),pays:ls.get("pays","all")};
 var P={items:{},updated:null},T={cartes:{}},AG=null;
 var PSEG=[["panier","Mon panier"],["agent","Agent IA"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"],["achats","Carte Illicado"]];
 var COMPS=[["gpu","Carte graphique"],["psu","Alimentation"],["case","Boîtier"],["cooler","Refroidissement"],["fans","Ventilateurs"],["paste","Pâte"],["msi","Écran"]];
@@ -34,6 +34,27 @@ function tl(p,t){return p.items.some(function(i){return i.inconnu})?eur(Math.rou
 function rng(t){return t.lo===t.hi?eur(t.lo):eur(Math.round(t.lo))+" – "+eur(Math.round(t.hi))}
 function ago(iso){var m=Math.round((Date.now()-new Date(iso))/60000);if(m<2)return "à l'instant";if(m<60)return "il y a "+m+" min";var h=Math.round(m/60);if(h<48)return "il y a "+h+" h";return "il y a "+Math.round(h/24)+" j"}
 function fmtDate(iso){return new Date(iso).toLocaleString("fr-FR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}
+/* ===== Filtre par pays ===== */
+var PAYS=[["all","Tous pays"],["FR","🇫🇷 France"],["ES","🇪🇸 Espagne"],["DE","🇩🇪 Allemagne"],["EU","🇪🇺 Autres"]];
+var PNOM={FR:"France",ES:"Espagne",DE:"Allemagne",IT:"Italie",BE:"Belgique",NL:"Pays-Bas",AT:"Autriche",CZ:"Tchéquie",PL:"Pologne",PT:"Portugal",CH:"Suisse"};
+var PFLAG={FR:"🇫🇷",ES:"🇪🇸",DE:"🇩🇪",IT:"🇮🇹",BE:"🇧🇪",NL:"🇳🇱",AT:"🇦🇹",CZ:"🇨🇿",PL:"🇵🇱",PT:"🇵🇹",CH:"🇨🇭"};
+function paysOf(o){if(!o)return "FR";if(o.pays)return String(o.pays).toUpperCase();var t=((o.url||o.u||"")+" "+(o.site||o.s||"")).toLowerCase();
+  if(/amazon\.es|pccomponentes|coolmod|mediamarkt\.es|neobyte|idealo\.es|\.es\//.test(t))return "ES";
+  if(/amazon\.de|alternate\.de|mindfactory|caseking|geizhals|alza\.de|notebooksbilliger|computeruniverse|proshop\.de|\.de\//.test(t))return "DE";
+  if(/amazon\.it|\.it\//.test(t))return "IT";if(/amazon\.com\.be|\.be\//.test(t))return "BE";if(/\.nl\//.test(t))return "NL";return "FR"}
+function pcat(c){return c==="FR"||c==="ES"||c==="DE"?c:"EU"}
+function pOk(o){return S.pays==="all"||pcat(paysOf(o))===S.pays}
+function pOkC(c){return S.pays==="all"||pcat(c)===S.pays}
+function paysBar(){return '<div class="pays-bar"><span class="mute small">Pays</span>'+seg(PAYS,S.pays,"pays","small")+'</div>'}
+function pFlag(o){var c=paysOf(o);return c==="FR"?"":' <span class="pill mid" title="'+(PNOM[c]||c)+'">'+(PFLAG[c]||"")+" "+(PNOM[c]||c)+'</span>'}
+function pVide(){return '<div class="mute small" style="margin:6px 0">Aucune offre '+(S.pays==="FR"?"en France":S.pays==="ES"?"en Espagne":S.pays==="DE"?"en Allemagne":"dans un autre pays")+' pour cette pièce.</div>'}
+/* liste filtrée d'une mission : meilleur + alternatives + étranger + occasions */
+function agListe(m){var h="",n=0,b=m.meilleur;
+  if(b&&pOk(b)){h+=agOffre(b,true);n++}else if(b)h+='<div class="mute small" style="margin:6px 0">Meilleur choix ('+(PNOM[paysOf(b)]||paysOf(b))+') masqué par le filtre : '+esc(b.nom)+(b.prix!=null?' à '+eur(b.prix):'')+'.</div>';
+  var al=(m.alternatives||[]).filter(pOk);n+=al.length;h+=al.map(function(x){return agOffre(x,false)}).join("");
+  var et=(m.etranger||[]).filter(pOk);if(et.length){n+=et.length;h+='<div class="mute small" style="margin:10px 0 2px"><b>À l\'étranger</b> (livrable en France, port à ajouter'+(m.etranger_resume?' : '+esc(m.etranger_resume):'')+')</div>'+et.map(function(x){return agOffre(x,false)}).join("")}
+  var oc=(m.occasions||[]).filter(pOk);if(oc.length){n+=oc.length;h+=agOcc({occasions:oc})}
+  if(!n&&S.pays!=="all")h+=pVide();return h}
 function seg(arr,cur,key,cls){return '<div class="seg '+(cls||"")+'">'+arr.map(function(a){return '<button data-k="'+key+'" data-v="'+a[0]+'" class="'+(String(a[0])===String(cur)?"on":"")+'">'+a[1]+'</button>'}).join("")+'</div>'}
 function bars(){requestAnimationFrame(function(){requestAnimationFrame(function(){document.querySelectorAll(".view.on .fill").forEach(function(f){f.style.width=f.dataset.w+"%"})})})}
 function palSeg(){return seg(C.cartes.filter(function(c){return !c.actuel}).map(function(c){return [c.n,c.n]}),S.card,"card")}
@@ -99,13 +120,13 @@ function vCompo(){if(agOn())return vCompoAg();var p=pal(),CP=COMPS.filter(functi
   return h+'<div class="note ok">'+tips[S.comp]+'</div>'+((S.comp==="case"||S.comp==="cooler")?achList(S.comp==="case"?"boitier":"ventirad"):"")}
 function cpActuel(k){var id={gpu:"gpu",psu:"psu",case:"case",cooler:"cool",fans:"case",paste:"cool",msi:"screen",clavier:"kb",souris:"mouse"}[k];return C.ma.filter(function(c){return c.id===id})[0]}
 function vCompoAg(){var ks=AGCOMPS.map(function(c){return c[0]});if(ks.indexOf(S.comp)<0)S.comp="gpu";var k=S.comp,m=agM(CP2AG[k]),a=cpActuel(k);
-  var h='<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre le choix de l\'agent IA ('+ago(AG.updated)+').</p>'+seg(AGCOMPS,k,"comp");
+  var h='<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre le choix de l\'agent IA ('+ago(AG.updated)+').</p>'+seg(AGCOMPS,k,"comp")+paysBar();
   if(!m)return h+'<div class="note">L\'agent n\'a pas encore de résultat pour cette pièce.</div>';var o=m.meilleur;
   h+='<div class="vs"><div class="c"><small>Actuel</small><b>'+(k==="fans"?"Ventilateurs du boîtier actuel":k==="paste"?"Pâte d'origine":a.val)+'</b><span class="mute small">'+(a?a.detail:"")+'</span></div><div class="c t"><small>Choix de l\'agent</small><b>'+esc(o.nom)+'</b><span class="mute small">'+esc(o.site)+' · '+esc(o.stock)+'</span></div></div>';
-  h+='<div class="card" style="margin-top:12px"><b style="font-size:17px">'+esc(m.titre)+'</b>'+(m.erreur?'<div class="mute small" style="margin:4px 0">'+esc(m.erreur)+'</div>':'')+'<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agOffre(o,true)+(m.alternatives||[]).map(function(x){return agOffre(x,false)}).join("")+agOcc(m)+
+  h+='<div class="card" style="margin-top:12px"><b style="font-size:17px">'+esc(m.titre)+'</b>'+(m.erreur?'<div class="mute small" style="margin:4px 0">'+esc(m.erreur)+'</div>':'')+'<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agListe(m)+
     (m.avertissements&&m.avertissements.length?'<div class="mute small" style="margin-top:6px">⚠ '+m.avertissements.map(esc).join("<br>⚠ ")+'</div>':'')+(m.verifie?'<div class="mute small" style="margin-top:6px">Recherche du '+fmtDate(m.verifie)+'</div>':'')+'</div>';
   if(m.compare_au_choix_actuel)h+='<div class="note ok">'+esc(m.compare_au_choix_actuel)+'</div>';
-  if(k==="gpu")h+=deBlock(["RX 9070","RX 9070 XT"]);
+  if(k==="gpu"&&pOkC("DE"))h+=deBlock(["RX 9070","RX 9070 XT"]);
   return h}
 function prAlt(a){var r=P.items[a.id];return r&&r.source==="site"?r.price:a.p}
 
@@ -169,10 +190,11 @@ function vPrix(){if(S.psec==='agent')return vAgent();if(S.psec==='bench')return 
 
 /* ===== Écrans 1440p ===== */
 function vEcrans(){
-  var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec")+'<p class="sub">Écrans 27 pouces 1440p pour ton PC : une carte capable de 4K y tourne très au-dessus de 100 FPS. Prix relevés automatiquement toutes les heures.</p>';
-  var rows=D.ecrans.map(function(e){return {e:e,x:pr(e.lo!==undefined?e:{id:e.id,lo:e.p,hi:e.p})}}).sort(function(a,b){return a.x.lo-b.x.lo});
+  var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec")+paysBar()+'<p class="sub">Écrans 27 pouces 1440p pour ton PC : une carte capable de 4K y tourne très au-dessus de 100 FPS. Prix relevés automatiquement toutes les heures.</p>';
+  var rows=D.ecrans.filter(function(e){return pOk({url:e.u,site:e.s})}).map(function(e){return {e:e,x:pr(e.lo!==undefined?e:{id:e.id,lo:e.p,hi:e.p})}}).sort(function(a,b){return a.x.lo-b.x.lo});
+  if(!rows.length)return h+'<div class="note">Aucun écran relevé '+(S.pays==="ES"?"en Espagne":S.pays==="DE"?"en Allemagne":"dans ce pays")+' pour l\'instant. Les offres de l\'agent IA (onglet Agent IA) peuvent en contenir.</div>';
   return h+'<div class="grid g2">'+rows.map(function(r){var e=r.e,x=r.x;
-    return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+e.n+'</b><span class="pill '+(e.tag==="OLED"?"mid":"good")+'">'+e.tag+'</span></div><div class="mute small" style="margin:4px 0 8px">'+e.spec+'</div><p class="mute small" style="margin:0 0 8px">'+e.d+'</p>'+
+    return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+e.n+pFlag({url:e.u,site:e.s})+'</b><span class="pill '+(e.tag==="OLED"?"mid":"good")+'">'+e.tag+'</span></div><div class="mute small" style="margin:4px 0 8px">'+e.spec+'</div><p class="mute small" style="margin:0 0 8px">'+e.d+'</p>'+
     '<div class="price-line"><span class="big" style="font-size:24px">'+eur(x.lo)+'</span><span class="small mute">'+(x.live?"relevé "+ago(x.checked):e.s)+'</span></div>'+(x.live&&x.stock===false?'<span class="pill bad">Rupture</span> ':'')+'<a class="btn" href="'+e.u+'" target="_blank" rel="noopener">Voir l\'offre →</a></div>'}).join("")+'</div><div class="note" style="margin-top:14px">Caractéristiques (fréquence, dalle) lues sur la fiche du revendeur. Vérifie la fiche avant d\'acheter : les modèles et les prix changent souvent.</div>'}
 
 
@@ -222,12 +244,12 @@ function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){retur
 function safeUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?esc(u):null}
 function agOcc(m){var l=m&&m.occasions||[];return l.length?'<div class="mute small" style="margin:10px 0 2px"><b>Occasion</b> (Leboncoin, eBay, Back Market… : non compté dans le panier, à vérifier avant d\'acheter)</div>'+l.map(function(o){return agOffre(o,false)}).join(""):""}
 function agOffre(o,best){if(!o)return "";var u=safeUrl(o.url),tot=o.prix!=null&&o.port!=null?o.prix+o.port:null;
-  return '<div class="row2"><span><b>'+esc(o.nom)+'</b>'+(best?' <span class="pill good">meilleur choix</span>':'')+(o.etat?' <span class="pill mid">occasion</span>':'')+'<br><span class="mute small">'+esc(o.site)+(o.etat?' · '+esc(o.etat):'')+(o.vendeur?' · '+esc(o.vendeur):'')+(o.garantie?' · garantie : '+esc(o.garantie):'')+(o.stock?' · '+esc(o.stock):'')+(o.livraison_france?' · '+esc(o.livraison_france):'')+'</span>'+
+  return '<div class="row2"><span><b>'+esc(o.nom)+'</b>'+(best?' <span class="pill good">meilleur choix</span>':'')+pFlag(o)+(o.etat?' <span class="pill mid">occasion</span>':'')+'<br><span class="mute small">'+esc(o.site)+(o.etat?' · '+esc(o.etat):'')+(o.vendeur?' · '+esc(o.vendeur):'')+(o.garantie?' · garantie : '+esc(o.garantie):'')+(o.stock?' · '+esc(o.stock):'')+(o.livraison_france?' · '+esc(o.livraison_france):'')+'</span>'+
     (o.points_forts?'<br><span class="small">+ '+esc(o.points_forts)+'</span>':'')+(o.points_faibles?'<br><span class="small mute">− '+esc(o.points_faibles)+'</span>':'')+
     (o.sources_tests&&o.sources_tests.length?'<br><span class="mute small">Tests : '+o.sources_tests.map(esc).join(", ")+'</span>':'')+'</span>'+
     '<span class="r"><b>'+(o.prix!=null?eur(o.prix):"prix non lu")+'</b>'+(o.port!=null?'<br><span class="mute small">'+(o.port?'+ '+eur(o.port)+' de port':'port offert')+'</span>':'<br><span class="mute small">port inconnu</span>')+
     (tot!=null&&o.port?'<br><span class="small">= '+eur(Math.round(tot*100)/100)+'</span>':'')+(u?'<br><a class="lnk small" href="'+u+'" target="_blank" rel="noopener noreferrer">Voir →</a>':'')+'</span></div>'}
-function vAgent(){var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec");
+function vAgent(){var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec")+paysBar();
   if(!AG||!AG.updated)return h+'<div class="note">L\'agent n\'a pas encore tourné. Il cherche une fois par jour sur tout le web : boîtier, ventirad (carte Illicado), RX 9070 XT la moins chère et écran 27" 1440p.</div>';
   h+='<p class="sub">Bench refait seul par l\'agent Claude, '+ago(AG.updated)+' ('+fmtDate(AG.updated)+'). Chaque prix a été lu par l\'agent, mais il peut se tromper : vérifie avant de commander.</p>';
   var pa=AG.panier;if(pa&&pa.lignes&&pa.lignes.length){h+='<div class="card"><b style="font-size:17px">Panier conseillé</b>'+pa.lignes.map(function(l){
@@ -238,7 +260,7 @@ function vAgent(){var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec");
   ord.forEach(function(k){var m=AG.missions&&AG.missions[k];if(!m)return;
     h+='<div class="card" style="margin-top:12px"><b style="font-size:17px">'+esc(m.titre)+'</b>';
     if(m.erreur)h+='<div class="mute small" style="margin:4px 0">'+esc(m.erreur)+(m.meilleur?' (résultat précédent affiché)':'')+'</div>';
-    if(m.meilleur){h+='<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agOffre(m.meilleur,true)+(m.alternatives||[]).map(function(o){return agOffre(o,false)}).join("")+agOcc(m);
+    if(m.meilleur){h+='<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agListe(m);
       if(m.compare_au_choix_actuel)h+='<div class="mute small" style="margin-top:8px"><b>Par rapport au choix actuel :</b> '+esc(m.compare_au_choix_actuel)+'</div>';
       if(m.avertissements&&m.avertissements.length)h+='<div class="mute small" style="margin-top:6px">⚠ '+m.avertissements.map(esc).join("<br>⚠ ")+'</div>';
       if(m.verifie)h+='<div class="mute small" style="margin-top:6px">Recherche du '+fmtDate(m.verifie)+'</div>'}
@@ -247,7 +269,7 @@ function vAgent(){var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec");
 
 /* ===== Bench tarifaire ===== */
 function vTarifs(){
-  var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec");
+  var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec")+paysBar();
   if(!T.updated)return h+'<div class="note">Le relevé tarifaire n\'est pas encore disponible.</div>';
   var rows=C.cartes.filter(function(c){return !c.actuel}).map(function(c){var e=T.cartes[c.n],offs=e?e.offres:[];
     var ok=offs.filter(function(o){return o.meilleur}).sort(function(x,y){return x.meilleur.prix-y.meilleur.prix});
@@ -255,6 +277,7 @@ function vTarifs(){
   var data=rows.filter(function(r){return r.best}).sort(function(x,y){return x.best.meilleur.prix-y.best.meilleur.prix});
   var none=rows.filter(function(r){return !r.best});
   var max=Math.max.apply(null,data.map(function(r){return r.best.meilleur.prix}));
+  var hFR=h;h="";
   h+='<p class="sub">Meilleur prix en stock chez Alternate, LDLC, Materiel.net et Grosbill. Relevé '+ago(T.updated)+' ('+fmtDate(T.updated)+').</p>';
   h+='<div class="card"><div class="mute small" style="margin-bottom:6px">Du moins cher au plus cher, en stock</div>'+data.map(function(r){
     return '<div class="br" style="grid-template-columns:118px 1fr 78px"><span class="nm">'+r.c.n.replace(" (occasion)","")+'</span><div class="track"><div class="fill" data-w="'+(r.best.meilleur.prix/max*100)+'" style="background:linear-gradient(90deg,#8fd3ff88,#8fd3ff)"></div></div><span class="v">'+eur(Math.round(r.best.meilleur.prix))+'</span></div>'}).join("")+'</div>';
@@ -263,11 +286,14 @@ function vTarifs(){
       r.offs.map(function(o){var m=o.meilleur,tag=o.ancien?' <span class="pill mid">ancien</span>':'';
         return '<div class="row2"><span><b>'+o.site+'</b>'+tag+(m?'<br><span class="mute small">'+m.nom.replace(/, Carte graphique.*/,"").slice(0,48)+'</span>':'')+'</span><span class="r">'+(m?'<b>'+eur(m.prix)+'</b>'+(m.prix===min?'<br><span class="delta dn small">le moins cher</span>':'<br><span class="delta up small">+'+eur(Math.round(m.prix-min))+'</span>')+'<br><a class="lnk small" href="'+m.url+'" target="_blank" rel="noopener">Voir →</a>':(o.lu?(o.nb?'<span class="mute">Rupture</span>':'<span class="mute">Introuvable</span>'):'<span class="mute">Non lu</span>'))+'</span></div>'}).join("")+'</div>'}).join("")+'</div>';
   if(none.length)h+='<div class="note" style="margin-top:14px"><b>Aucune offre en stock trouvée</b><br>'+none.map(function(r){return r.c.n}).join(" · ")+'<br><span class="mute small">Pas d\'offre neuve chez ces 4 revendeurs. Les cartes de la série 40 ne sont souvent plus produites, et la 3090 se trouve surtout d\'occasion.</span></div>';
-  h+='<h2 style="margin-top:26px;font-size:20px">En Allemagne (indicatif)</h2><p class="mute small" style="margin:0 0 10px">Prix lus dans des résultats de recherche le '+D.de.releve+' : ils ne sont pas relevés toutes les heures. TVA allemande comprise ; frais de port et TVA française éventuelle en plus.</p><div class="grid g2">'+["RX 9070","RX 9070 XT"].map(function(cn){
+  h=hFR+(pOkC("FR")?h:"");var esG=agOn()&&AG.missions&&AG.missions.gpu?(AG.missions.gpu.etranger||[]).filter(function(o){return paysOf(o)==="ES"}):[];
+  if(pOkC("ES"))h+='<h2 style="margin-top:26px;font-size:20px">🇪🇸 En Espagne</h2>'+(esG.length?'<p class="mute small" style="margin:0 0 10px">Offres lues par l\'agent IA'+(AG.missions.gpu.etranger_verifie?' le '+fmtDate(AG.missions.gpu.etranger_verifie):'')+', livrables en France. Pas relevées toutes les heures.</p><div class="card">'+esG.map(function(o){return agOffre(o,false)}).join("")+'</div>':'<div class="note">Pas encore d\'offre espagnole lue par l\'agent IA.</div>');
+  if(pOkC("DE"))h+='<h2 style="margin-top:26px;font-size:20px">En Allemagne (indicatif)</h2><p class="mute small" style="margin:0 0 10px">Prix lus dans des résultats de recherche le '+D.de.releve+' : ils ne sont pas relevés toutes les heures. TVA allemande comprise ; frais de port et TVA française éventuelle en plus.</p><div class="grid g2">'+["RX 9070","RX 9070 XT"].map(function(cn){
     var fr=(T.cartes&&T.cartes[cn]?T.cartes[cn].offres:[]).filter(function(o){return o.meilleur}).map(function(o){return o.meilleur.prix}).sort(function(a,b){return a-b})[0];
     var rows=D.de.cartes.filter(function(x){return x.carte===cn}).sort(function(a,b){return a.p-b.p});
     return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+cn+'</b>'+(fr?'<span class="pill mid">France dès '+eur(Math.round(fr))+'</span>':'')+'</div>'+rows.map(function(x){var df=fr?Math.round(x.p-fr):null;
       return '<div class="row2"><span><b>'+x.n+'</b><br><span class="mute small">'+x.s+' · '+x.d+'</span></span><span class="r"><b>'+eur(x.p)+'</b>'+(df!==null?'<br><span class="delta '+(df<0?"dn":"up")+' small">'+(df<0?"":"+")+eur(df)+' vs France</span>':'')+'<br><a class="lnk small" href="'+x.u+'" target="_blank" rel="noopener">Voir →</a></span></div>'}).join("")+'</div>'}).join("")+'</div>';
+  if(S.pays==="EU")h+='<div class="note">Pas encore d\'offre relevée dans un autre pays pour les cartes graphiques.</div>';
   h+='<div class="note ok" style="margin-top:14px">Seules les offres <b>en stock</b> comptent. Prix TTC tels qu\'affichés sur les pages de recherche (deux premières pages). Topachat et Galaxus ne sont pas lus ici. Vérifie le prix final sur la fiche avant d\'acheter.</div>';
   return h}
 function live(){return Object.keys(P.items).some(function(k){return P.items[k].source==="site"})}
