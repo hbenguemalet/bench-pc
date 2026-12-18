@@ -160,10 +160,106 @@
     "Anti-robot : Grosbill (403), Amazon.fr (202, page vide) ; TopAchat redirige (301) sans contenu. Aucun prix Amazon/Illicado confirmé : null.",
     "WebSearch cite sur Dealabs une Sapphire Pure RX 9070 XT à 899,99 € + 6,99 € chez Grosbill et une XFX RX 9070 XT à 899 € sur Amazon.fr, sans date lisible : non confirmés (Grosbill montre 0 offre 9070 XT dans le relevé horaire), non retenus. À surveiller.",
     "Indices de perf (RTX 5070 = 100, RX 9070 ≈ 107, RX 9070 XT ≈ 116, RTX 5070 Ti ≈ 121) estimés à partir de tests (TechSpot, Gamers Nexus), non mesurés ce jour. Vidéos YouTube : titres seuls lus, aucun chiffre repris.",
-    "Prix très élevés (pénurie de mémoire, ~630-800 € pour une 9070 XT en 2026 d'après Cowcotland) : attendre une baisse peut valoir le coup."
+    "Prix très élevés (pénurie de mémoire, ~630-800 € pour une 9070 XT en 2026 d'après Cowcotland) : attendre une baisse peut valoir le coup.",
+    "www.pccomponentes.com et www.pccomponentes.fr : HTTP 403 (anti-robot), non lus.",
+    "www.mediamarkt.es, www.neobyte.es, www.idealo.es, www.globerada.com, www.geeknetic.es : refusés par le réseau ; WebSearch ne renvoie que des prix anciens (mai-août 2026), non retenus.",
+    "www.amazon.de refusé par le réseau (redirection depuis Amazon.es).",
+    "Amazon.es se lit avec une localisation « États-Unis » : les prix affichés sont très probablement hors TVA et les frais/délais affichés valent pour les États-Unis. Le changement d'adresse vers la France a échoué (pas de jeton) : prix TTC France et port non lus (prix = null, estimation ×1,20 donnée à part).",
+    "Coolmod : prix TTC lus (JSON-LD de la fiche), mais livraison en France et frais de port non confirmés (visibles seulement au panier).",
+    "Coolmod Powercolor Hellhound Spectral RX 9070 XT White : 1 199,95 € TTC lu (non retenu, plus cher que la France)."
    ],
    "verifie": "2026-12-18T05:44:40+00:00",
-   "erreur": null
+   "erreur": null,
+   "etranger": [
+    {
+     "nom": "Gigabyte Radeon RX 9070 Gaming 16G (GV-R9070GAMING-16GD)",
+     "prix": null,
+     "prix_affiche_hors_tva": 743.79,
+     "prix_estime_ttc_fr": 892.55,
+     "port": null,
+     "site": "Amazon.es",
+     "url": "https://www.amazon.es/dp/B0F72FJF8F",
+     "stock": "En stock (vendu et expédié par Amazon.es)",
+     "livraison_france": "Non vérifiée (vue États-Unis : livraison le 28/12 contre 27,78 €) ; Amazon.es livre normalement la France",
+     "points_forts": "Si l'estimation se confirme, ~145 € de moins que la RX 9070 la moins chère en France (ASUS Prime 1 039 €) ; 3 ventilateurs, ~288 mm, OK pour le M.RED (400 mm) et la CX750",
+     "points_faibles": "Prix affiché par Amazon.es pour une adresse de livraison « Estados Unidos » (localisation par défaut du serveur ; le changement d'adresse vers la France n'a pas abouti) : très probablement hors TVA. Prix TTC France non lu ; estimation = prix affiché × 1,20 (TVA française appliquée par Amazon à la livraison en France), à confirmer au panier.",
+     "sources_tests": [],
+     "pays": "ES"
+    },
+    {
+     "nom": "Gigabyte Radeon RX 9070 XT Gaming OC 16G",
+     "prix": null,
+     "prix_affiche_hors_tva": 990.82,
+     "prix_estime_ttc_fr": 1188.98,
+     "port": null,
+     "site": "Amazon.es",
+     "url": "https://www.amazon.es/dp/B0DT7B79K9",
+     "stock": "En stock (vendu par Amazon.es)",
+     "livraison_france": "Non vérifiée (vue États-Unis : 29/12)",
+     "points_forts": "288 mm, OK boîtier M.RED et CX750",
+     "points_faibles": "Prix affiché par Amazon.es pour une adresse de livraison « Estados Unidos » (localisation par défaut du serveur ; le changement d'adresse vers la France n'a pas abouti) : très probablement hors TVA. Prix TTC France non lu ; estimation = prix affiché × 1,20 (TVA française appliquée par Amazon à la livraison en France), à confirmer au panier. Estimation ≈ 1 189 € : plus cher que la Sapphire Pulse à 1 145 € chez Alternate.fr.",
+     "sources_tests": [],
+     "pays": "ES"
+    },
+    {
+     "nom": "ASUS Dual GeForce RTX 5070 OC 12G",
+     "prix": null,
+     "prix_affiche_hors_tva": 796.69,
+     "prix_estime_ttc_fr": 956.03,
+     "port": null,
+     "site": "Amazon.es",
+     "url": "https://www.amazon.es/dp/B0F8KJKC9Y",
+     "stock": "Pas en stock immédiat : livraison annoncée fin janvier - début février",
+     "livraison_france": "Non vérifiée",
+     "points_forts": "249 mm, compact",
+     "points_faibles": "Prix affiché par Amazon.es pour une adresse de livraison « Estados Unidos » (localisation par défaut du serveur ; le changement d'adresse vers la France n'a pas abouti) : très probablement hors TVA. Prix TTC France non lu ; estimation = prix affiché × 1,20 (TVA française appliquée par Amazon à la livraison en France), à confirmer au panier. Estimation ≈ 956 € : pas mieux que la RTX 5070 Dual à 944 € en France, et délai long.",
+     "sources_tests": [],
+     "pays": "ES"
+    },
+    {
+     "nom": "Gigabyte GeForce RTX 5070 Ti Gaming OC 16G",
+     "prix": null,
+     "prix_affiche_hors_tva": 1335.28,
+     "prix_estime_ttc_fr": 1602.34,
+     "port": null,
+     "site": "Amazon.es",
+     "url": "https://www.amazon.es/dp/B0DTGPC5KR",
+     "stock": "En stock (vendu par Amazon.es)",
+     "livraison_france": "Non vérifiée (vue États-Unis : 29/12)",
+     "points_forts": "Environ 304 mm, OK boîtier ; CX750 suffit",
+     "points_faibles": "Prix affiché par Amazon.es pour une adresse de livraison « Estados Unidos » (localisation par défaut du serveur ; le changement d'adresse vers la France n'a pas abouti) : très probablement hors TVA. Prix TTC France non lu ; estimation = prix affiché × 1,20 (TVA française appliquée par Amazon à la livraison en France), à confirmer au panier. Estimation ≈ 1 602 € : bien plus cher que l'Inno3D X3 à 1 430 € en France.",
+     "sources_tests": [],
+     "pays": "ES"
+    },
+    {
+     "nom": "MSI GeForce RTX 5070 Ventus 2X OC 12G",
+     "prix": 999.96,
+     "port": null,
+     "site": "Coolmod",
+     "url": "https://www.coolmod.com/msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4/",
+     "stock": "En stock (schema.org InStock)",
+     "livraison_france": "Non confirmée : la page logistique de Coolmod ne cite pas la France, coût visible seulement au panier",
+     "points_forts": "Prix TTC espagnol lu sur la fiche ; 236 mm",
+     "points_faibles": "56 € de plus que la RTX 5070 Dual en France (944 €), avant frais de port",
+     "sources_tests": [],
+     "pays": "ES"
+    },
+    {
+     "nom": "MSI GeForce RTX 5070 Ti Ventus 3X OC 16G",
+     "prix": 1599.95,
+     "port": null,
+     "site": "Coolmod",
+     "url": "https://www.coolmod.com/msi-geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-dlss4/",
+     "stock": "En stock (schema.org InStock)",
+     "livraison_france": "Non confirmée",
+     "points_forts": "Prix TTC lu ; ~303 mm, OK boîtier",
+     "points_faibles": "170 € de plus que l'Inno3D X3 à 1 430 € en France",
+     "sources_tests": [],
+     "pays": "ES"
+    }
+   ],
+   "etranger_resume": "Seule piste espagnole intéressante : la Gigabyte RX 9070 Gaming 16G sur Amazon.es (743,79 € affiché hors TVA, soit environ 893 € TTC estimé avec la TVA française), qui serait ~145 € moins chère que la RX 9070 française la moins chère (1 039 €), à confirmer au panier avec une adresse française (port non lu). Pour la RX 9070 XT, la RTX 5070 et la RTX 5070 Ti, l'Espagne n'est pas moins chère : Amazon.es ≈ 1 189 / 956 / 1 602 € estimés et Coolmod 999,96 € (5070) / 1 199,95 € (9070 XT Hellhound) / 1 599,95 € (5070 Ti), contre 1 145 / 944 / 1 430 € en France.",
+   "etranger_verifie": "2026-12-18T09:48:28+00:00"
   },
   "boitier": {
    "titre": "Boîtier",
@@ -225,10 +321,142 @@
     "Amazon.fr est lisible le 18/12 (pas de captcha) : le Y6 B0GDFFSFTF est « Actuellement indisponible ».",
     "Sites refusés par le réseau (connect_rejected) : labonneconfig.fr, idealo.fr, ledenicheur.fr, dealabs.com, rueducommerce.fr, techpowerup.com. comparateur-gamer.fr était bloqué la veille et n'a pas été retesté.",
     "darkFlash DS900W et BitFenix AL118 ne sont pas revérifiés.",
-    "Vidéos YouTube : seuls le titre et la chaîne ont été lus, aucun chiffre n'est repris. Aucune ne teste l'Air Black précisément."
+    "Vidéos YouTube : seuls le titre et la chaîne ont été lus, aucun chiffre n'est repris. Aucune ne teste l'Air Black précisément.",
+    "M.RED Crystal Sea Air Black : introuvable hors de France (WebSearch : uniquement Grosbill, Cybertek, Rue du Commerce).",
+    "Refusés par le réseau (connect_rejected) : www.amazon.de, www.amazon.it, www.amazon.com.be, galaxus.de, www.idealo.de/.es/.it, www.trovaprezzi.it, preisvergleich.heise.de, www.geeknetic.es, www.globerada.com, www.tradeinn.com.",
+    "Anti-robot (403) : www.pccomponentes.com, www.pccomponentes.fr, geizhals.de, www.mindfactory.de, www.caseking.de, www.galaxus.fr, www.alza.de.",
+    "www.coolmod.com : redirection 307 vers une page JavaScript, rien lu.",
+    "Amazon.es : fiches produit en captcha (non contourné) ; seuls les prix de la page de recherche sont lus, sans couleur ni vendeur ni destination de livraison.",
+    "www.alternate.de : lisible, mais ni Antec C5 ARGB ni MUSETEX Y6 dans les résultats.",
+    "Les prix allemands et espagnols venant de WebSearch sont des extraits indexés non datés : à vérifier avant achat.",
+    "Aucun port vers la France n'a pu être lu : tous les « port » valent null."
    ],
    "verifie": "2026-12-18T05:45:01+00:00",
-   "erreur": null
+   "erreur": null,
+   "etranger": [
+    {
+     "nom": "Antec C5 ARGB noir (7 ventilateurs ARGB fournis)",
+     "prix": 116.95,
+     "port": null,
+     "site": "LDLC Espagne (ldlc.com/es-es)",
+     "url": "https://www.ldlc.com/es-es/ficha/PB00609799.html",
+     "stock": "en stock (fiche lue le 18/12)",
+     "livraison_france": "inconnu : le site espagnol de LDLC livre a priori l'Espagne ; livraison vers une adresse française non vérifiée",
+     "points_forts": "8 € de moins que LDLC.fr (124,95 €, relu le même jour). 7 ventilateurs ARGB fournis, USB-C.",
+     "points_faibles": "Port et livraison en France non lus. Même prix sur LDLC Italie.",
+     "sources_tests": [
+      "Fiche LDLC es-es lue (JSON produit, prix 116,95 EUR, InStock)"
+     ],
+     "pays": "ES"
+    },
+    {
+     "nom": "Antec C5 ARGB nero (7 ventilateurs ARGB fournis)",
+     "prix": 116.95,
+     "port": null,
+     "site": "LDLC Italie (ldlc.com/it-it)",
+     "url": "https://www.ldlc.com/it-it/scheda/PB00609799.html",
+     "stock": "en stock (fiche lue le 18/12)",
+     "livraison_france": "inconnu : livraison vers la France non vérifiée",
+     "points_forts": "Même prix qu'en Espagne, 8 € sous LDLC.fr.",
+     "points_faibles": "Port et livraison en France non lus.",
+     "sources_tests": [
+      "Fiche LDLC it-it lue (prix 116,95 EUR, InStock)"
+     ],
+     "pays": "IT"
+    },
+    {
+     "nom": "Antec C5 ARGB noir",
+     "prix": 103.07,
+     "port": null,
+     "site": "Comparateur Heise/Geizhals (meilleure offre allemande, marchand non lu)",
+     "url": "https://preisvergleich.heise.de/antec-c5-argb-black-0-761345-10033-5-a3198905.html",
+     "stock": "indiqué « disponible, 1-2 jours » dans l'extrait indexé (non daté)",
+     "livraison_france": "inconnu",
+     "points_forts": "Le moins cher vu : environ 22 € sous LDLC.fr.",
+     "points_faibles": "Prix vu seulement via WebSearch (preisvergleich.heise.de refusé par le réseau), non daté, marchand inconnu, port vers la France inconnu.",
+     "sources_tests": [
+      "WebSearch, extrait indexé Heise Preisvergleich"
+     ],
+     "pays": "DE"
+    },
+    {
+     "nom": "Antec C5 ARGB noir",
+     "prix": 104.9,
+     "port": null,
+     "site": "Caseking.de",
+     "url": "https://www.caseking.de/antec-c5-pc-gehaeuse-midi-tower-atx-rgb-tempered-glass-schwarz/GEAN-139.html",
+     "stock": "inconnu",
+     "livraison_france": "inconnu (extrait indexé : 5,99 € de port, probablement vers l'Allemagne)",
+     "points_forts": "7 ventilateurs ARGB, carte jusqu'à 410 mm.",
+     "points_faibles": "Fiche refusée (403) ; prix vu via WebSearch, instantané ancien non daté.",
+     "sources_tests": [
+      "WebSearch, extrait indexé Caseking"
+     ],
+     "pays": "DE"
+    },
+    {
+     "nom": "Antec C5 ARGB noir",
+     "prix": 111.9,
+     "port": null,
+     "site": "Neobyte (via comparateur Geeknetic)",
+     "url": "https://www.geeknetic.es/comparador-precios/caja-atx-antec-c5-argb-negro-vidrio-templado/comprar/",
+     "stock": "inconnu",
+     "livraison_france": "inconnu (extrait : 5,90 € de port, destination non précisée)",
+     "points_forts": "13 € sous LDLC.fr.",
+     "points_faibles": "Vu seulement via WebSearch (geeknetic.es refusé par le réseau), non daté.",
+     "sources_tests": [
+      "WebSearch, extrait indexé Geeknetic"
+     ],
+     "pays": "ES"
+    },
+    {
+     "nom": "MUSETEX Y6 noir, 7 ventilateurs ARGB Infinity Mirror",
+     "prix": 114.99,
+     "port": null,
+     "site": "Comparateur Heise/Geizhals (meilleure offre allemande, marchand non lu)",
+     "url": "https://geizhals.de/musetex-y6-a3857517.html",
+     "stock": "inconnu",
+     "livraison_france": "inconnu",
+     "points_forts": "Le Y6 noir est référencé en Allemagne alors qu'il est indisponible sur Amazon.fr.",
+     "points_faibles": "17 € plus cher que le prix Amazon.fr (97,99 €, indisponible). Vu via WebSearch seulement (geizhals.de 403), non daté ; autre extrait : à partir de 124,99 €, une offre à 128,99 €.",
+     "sources_tests": [
+      "WebSearch, extraits indexés Heise Preisvergleich et Geizhals"
+     ],
+     "pays": "DE"
+    },
+    {
+     "nom": "MUSETEX Y6, 7 ventilateurs ARGB Infinity Mirror (B0G8YG55VP, couleur non lue)",
+     "prix": 167.38,
+     "port": null,
+     "site": "Amazon.es",
+     "url": "https://www.amazon.es/dp/B0G8YG55VP",
+     "stock": "« Añadir a la cesta », livraison 29/12 au 05/01 (page de recherche lue le 18/12)",
+     "livraison_france": "inconnu : « livraison gratuite » affichée, adresse de destination non lue",
+     "points_forts": "Disponible, contrairement à Amazon.fr.",
+     "points_faibles": "69 € plus cher que le prix Amazon.fr. Fiche produit en captcha : couleur et vendeur non lus.",
+     "sources_tests": [
+      "Page de recherche Amazon.es lue"
+     ],
+     "pays": "ES"
+    },
+    {
+     "nom": "MUSETEX Y6, 7 ventilateurs ARGB Infinity Mirror (B0G8Z1CM77, couleur non lue)",
+     "prix": 166.94,
+     "port": null,
+     "site": "Amazon.es",
+     "url": "https://www.amazon.es/dp/B0G8Z1CM77",
+     "stock": "« Añadir a la cesta », livraison 29/12 au 05/01 (page de recherche lue le 18/12)",
+     "livraison_france": "inconnu : « livraison gratuite » affichée, adresse de destination non lue",
+     "points_forts": "Disponible.",
+     "points_faibles": "69 € plus cher que le prix Amazon.fr. Fiche produit en captcha : couleur et vendeur non lus.",
+     "sources_tests": [
+      "Page de recherche Amazon.es lue"
+     ],
+     "pays": "ES"
+    }
+   ],
+   "etranger_resume": "Le M.RED Crystal Sea Air Black n'existe qu'en France (marque de Cybertek, vendu seulement par Grosbill, Cybertek et Rue du Commerce) : aucune offre à l'étranger. Le MUSETEX Y6 noir est plus cher à l'étranger (dès 114,99 € en Allemagne d'après un extrait non daté, 167 € sur Amazon.es) que les 97,99 € d'Amazon.fr, mais il y est disponible. Seul l'Antec C5 ARGB est moins cher hors de France : 116,95 € en stock sur LDLC Espagne/Italie (lu), voire environ 103 à 112 € en Allemagne et en Espagne (extraits non datés), contre 124,95 € sur LDLC.fr ; port vers la France non lu partout, donc gain de 8 à 20 € au mieux, à confirmer.",
+   "etranger_verifie": "2026-12-18T09:46:44+00:00"
   },
   "ventilateurs": {
    "titre": "Ventilateurs",
