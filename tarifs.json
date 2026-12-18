@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:38:01Z",
+ "updated": "2026-12-18T00:44:25Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 12,
+     "nb": 11,
      "nb_stock": 7,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -272,11 +272,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 7,
+     "nb_stock": 6,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5070 Ti ICHILL X3, Carte graphique",
-      "prix": 1415.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5070-Ti-ICHILL-X3-Carte-graphique/html/product/100115826"
+      "nom": "INNO3D GeForce RTX 5070 Ti X3 OC, Carte graphique",
+      "prix": 1430.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5070-Ti-X3-OC-Carte-graphique/html/product/100115823"
      },
      "moins_cher_hors_stock": null
     },
