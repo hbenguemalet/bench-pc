@@ -2,7 +2,7 @@
 var D=window.BENCH,C=window.BENCH2,$=function(i){return document.getElementById(i)};
 var eur=function(n){return n.toLocaleString("fr-FR",{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2})+"\u00a0€"};
 var ls={get:function(k,d){try{var v=localStorage.getItem("benchpc:"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem("benchpc:"+k,JSON.stringify(v))}catch(e){}}};
-var S={tab:ls.get("tab","config"),card:ls.get("card","RX 9070"),comp:ls.get("comp","gpu"),gpu:ls.get("gpu",0),res:ls.get("res","1440p"),psec:ls.get("psec","panier"),bsec:ls.get("bsec","cartes"),garde:ls.get("garde","cpu"),resale:ls.get("resale",0),pays:ls.get("pays","all")};
+var S={tab:ls.get("tab","config"),card:ls.get("card","RX 9070"),comp:ls.get("comp","gpu"),gpu:ls.get("gpu",0),res:ls.get("res","1440p"),psec:ls.get("psec","panier"),bsec:ls.get("bsec","cartes"),garde:ls.get("garde","cpu"),resale:ls.get("resale",0),pays:ls.get("pays","all"),rkm:ls.get("rkm","r"),rkr:ls.get("rkr",1),rkt:ls.get("rkt","perf"),rkb:ls.get("rkb","all")};
 var P={items:{},updated:null},T={cartes:{}},AG=null;
 var PSEG=[["panier","Mon panier"],["agent","Agent IA"],["bench","Bench tarifaire"],["ecrans","Écrans 1440p"],["achats","Carte Illicado"]];
 var COMPS=[["gpu","Carte graphique"],["psu","Alimentation"],["case","Boîtier"],["cooler","Refroidissement"],["fans","Ventilateurs"],["paste","Pâte"],["msi","Écran"]];
@@ -134,16 +134,28 @@ function prAlt(a){var r=P.items[a.id];return r&&r.source==="site"?r.price:a.p}
 function vBench(){var h='<h2>Benchmarks</h2><p class="sub">Cartes proposées et pièces que je garde. Sources du '+C.bench_date+'.</p>'+seg([["cartes","Cartes graphiques"],["gardes","Pièces que je garde"],["achats","Ventirads, boîtiers, claviers, souris"]],S.bsec,"bsec");
   if(S.bsec==="gardes")return h+vGardes();
   if(S.bsec==="achats")return h+["ventirad","boitier","clavier","souris"].map(function(i){return '<h2 style="margin-top:20px;font-size:20px">'+achCat(i).n+'</h2>'+(agM(i)?'<div class="card">'+agPick(i)+'</div>':'')+achList(i)}).join("");
-  var withPerf=C.cartes.filter(function(c){return c.perf!=null}).sort(function(a,b){return b.perf-a.perf}),max=withPerf[0].perf;
-  var col=function(c){return c.actuel?"#6b7080":"#8fd3ff"};
-  h+='<div class="card"><div class="mute small" style="margin-bottom:6px">Performance relative en jeu 4K · RTX 5070 Ti = 100</div>'+withPerf.map(function(c){
-    return '<div><div class="br"><span class="nm">'+c.n+'</span><div class="track"><div class="fill" data-w="'+(c.perf/max*100)+'" style="background:'+col(c)+'"></div></div><span class="v">'+c.perf+'</span></div><div class="mute small" style="margin:-6px 0 0 114px">'+c.src+' · fiabilité : '+c.fiab+'</div></div>'}).join("")+'</div>'+
-  '<div class="note">Ces écarts viennent de tests différents (jeux, réglages, dates). Ils donnent l\'ordre de grandeur, pas des FPS garantis. Le chiffre de la GTX 1070 est le moins fiable.</div>'+
+  h+=vRank()+
   '<h2 style="margin-top:26px;font-size:20px">Toutes les cartes</h2><p class="sub">Fiche technique. Aucun prix inventé : ceux des paliers sont plus haut, les autres sont à relever.</p><div class="grid g2">'+C.cartes.map(function(c){
     var low=c.vram<16;return '<div class="card"><div class="top" style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b style="font-size:17px">'+c.n+'</b>'+(c.actuel?'<span class="pill change">Actuelle</span>':low?'<span class="pill bad">Moins de 16 Go</span>':'<span class="pill good">16 Go ou +</span>')+'</div>'+
     '<div class="row2"><span class="mute">Mémoire</span><span class="r">'+c.vram+' Go '+c.type+'</span></div><div class="row2"><span class="mute">Bus</span><span class="r">'+c.bus+' bits</span></div><div class="row2"><span class="mute">Consommation</span><span class="r">'+c.w+' W</span></div><div class="row2"><span class="mute">Alim conseillée</span><span class="r">'+c.psu+' W</span></div><div class="row2"><span class="mute">Perf. relative</span><span class="r">'+(c.perf!=null?c.perf:"non sourcée")+'</span></div></div>'}).join("")+'</div>'+
   '<h2 style="margin-top:26px;font-size:20px">En Allemagne</h2>'+deBlock(["RX 9070","RX 9070 XT"],"RX 9070 et 9070 XT")+
   '<h2 style="margin-top:26px;font-size:20px">Sources</h2><div class="card">'+C.sources.map(function(x){return '<div class="row2"><a class="lnk" href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a></div>'}).join("")+'</div>';return h}
+/* ===== Classement de toutes les cartes (Tom's Hardware) ===== */
+function rkChoix(n){var m=agM("gpu"),nom=m&&m.meilleur?m.meilleur.nom:"";var i=nom.indexOf(n);return i>=0&&!/^\s*(XT|Ti|Super|GRE)\b/i.test(nom.slice(i+n.length))}
+function vRank(){var G=window.GPURANK;if(!G)return '<div class="note">Classement indisponible.</div>';
+  var rt=S.rkm==="rt",ri=+S.rkr||0,RES=["1080p","1440p","4K"];
+  var rows=G.cartes.filter(function(c){return (S.rkb==="all"||c.m===S.rkb)&&(!rt||c.rt)}).map(function(c){var f=(rt?c.rt:c.r)[ri],pc=(rt?c.rtp:c.rp)[ri],b=tbest(c.n)||null,spec=C.cartes.filter(function(x){return x.n===c.n})[0];
+    return {c:c,f:f,pc:pc,b:b,epf:b?b.prix/f:null,psu:spec?spec.psu:null}});
+  rows.sort(function(a,b){if(S.rkt==="prix"){if(a.epf==null&&b.epf==null)return b.f-a.f;if(a.epf==null)return 1;if(b.epf==null)return -1;return a.epf-b.epf}return b.f-a.f});
+  var max=Math.max.apply(null,rows.map(function(r){return r.f})),i9=G.cartes.filter(function(c){return c.n==="RX 9070 XT"})[0];
+  var h='<h2 style="margin-top:6px;font-size:20px">Classement de toutes les cartes</h2><p class="sub">'+G.cartes.length+' cartes testées sur la même machine ('+G.cpu+'), FPS moyens en réglages Ultra. '+esc(G.source)+', mise à jour du '+G.maj.split("-").reverse().join("/")+'.</p>'+
+    seg([["r","Sans ray tracing"],["rt","Ray tracing"]],S.rkm,"rkm","small")+seg([[0,"1080p"],[1,"1440p"],[2,"4K"]],ri,"rkr","small")+seg([["perf","Classer par FPS"],["prix","Classer par € / image"]],S.rkt,"rkt","small")+seg([["all","Toutes"],["NVIDIA","NVIDIA"],["AMD","AMD"],["Intel","Intel"]],S.rkb,"rkb","small");
+  h+='<div class="card rk">'+rows.map(function(r,k){var c=r.c,me=rkChoix(c.n),col=me?"linear-gradient(90deg,#6ee7a888,#6ee7a8)":c.m==="AMD"?"linear-gradient(90deg,#ff8a7a66,#ff8a7a)":c.m==="Intel"?"linear-gradient(90deg,#8fd3ff66,#8fd3ff)":"linear-gradient(90deg,#9be36c66,#9be36c)";
+    return '<div class="rk-row'+(me?' me':'')+'"><span class="rk-n">'+(k+1)+'</span><div class="rk-b"><div class="rk-t"><b>'+c.n+'</b>'+(me?' <span class="pill good">ton choix</span>':'')+(r.psu&&r.psu>750?' <span class="pill bad">alim '+r.psu+' W</span>':'')+'<span class="rk-f">'+r.f.toLocaleString("fr-FR")+' i/s</span></div>'+
+      '<div class="track"><div class="fill" data-w="'+(r.f/max*100)+'" style="background:'+col+'"></div></div>'+
+      '<div class="mute small">'+c.m+' · '+r.pc.toLocaleString("fr-FR")+' % de la RTX 5090'+(r.b?' · dès <b>'+eur(Math.round(r.b.prix))+'</b> ('+r.b.site+')'+' · '+eur(Math.round(r.epf*100)/100)+' / image':'')+'</div></div></div>'}).join("")+'</div>';
+  h+='<div class="note">'+esc(G.note)+' Les prix « dès » sont ceux du relevé horaire (France, en stock) quand la carte y est suivie ; sinon le classement par € / image la met en fin de liste. Ta GTX 1070 n\'est pas dans ce test : d\'après HowManyFPS, la RTX 5070 Ti va environ 4,9 fois plus vite qu\'elle, ce qui la placerait vers '+(i9?Math.round(G.cartes.filter(function(c){return c.n==="RTX 5070 Ti"})[0].r[2]/4.92):"")+' i/s en 4K (estimation, autre source). <a class="lnk" href="'+G.url+'" target="_blank" rel="noopener">Voir le tableau d\'origine →</a></div>';
+  return h}
 function vGardes(){var sel=C.gardes.filter(function(g){return g.id===S.garde})[0]||C.gardes[0];
   var order=C.gardes.slice().sort(function(a,b){return a.prio-b.prio});
   var h='<div class="note ok"><b>Ordre conseillé pour améliorer</b><br>'+order.map(function(g,i){return (i+1)+". "+g.nom}).join(" · ")+' <span class="mute">(après la carte graphique et l\'alimentation)</span></div>'+
