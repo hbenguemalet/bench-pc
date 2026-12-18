@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:44:25Z",
+ "updated": "2026-12-18T06:43:28Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -272,7 +272,7 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 6,
+     "nb_stock": 5,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5070 Ti X3 OC, Carte graphique",
       "prix": 1430.0,
