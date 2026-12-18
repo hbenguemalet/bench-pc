@@ -102,7 +102,7 @@ function vCompoAg(){var ks=AGCOMPS.map(function(c){return c[0]});if(ks.indexOf(S
   var h='<h2>Pièce par pièce</h2><p class="sub">Ce que j\'ai contre le choix de l\'agent IA ('+ago(AG.updated)+').</p>'+seg(AGCOMPS,k,"comp");
   if(!m)return h+'<div class="note">L\'agent n\'a pas encore de résultat pour cette pièce.</div>';var o=m.meilleur;
   h+='<div class="vs"><div class="c"><small>Actuel</small><b>'+(k==="fans"?"Ventilateurs du boîtier actuel":k==="paste"?"Pâte d'origine":a.val)+'</b><span class="mute small">'+(a?a.detail:"")+'</span></div><div class="c t"><small>Choix de l\'agent</small><b>'+esc(o.nom)+'</b><span class="mute small">'+esc(o.site)+' · '+esc(o.stock)+'</span></div></div>';
-  h+='<div class="card" style="margin-top:12px"><b style="font-size:17px">'+esc(m.titre)+'</b>'+(m.erreur?'<div class="mute small" style="margin:4px 0">'+esc(m.erreur)+'</div>':'')+'<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agOffre(o,true)+(m.alternatives||[]).map(function(x){return agOffre(x,false)}).join("")+
+  h+='<div class="card" style="margin-top:12px"><b style="font-size:17px">'+esc(m.titre)+'</b>'+(m.erreur?'<div class="mute small" style="margin:4px 0">'+esc(m.erreur)+'</div>':'')+'<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agOffre(o,true)+(m.alternatives||[]).map(function(x){return agOffre(x,false)}).join("")+agOcc(m)+
     (m.avertissements&&m.avertissements.length?'<div class="mute small" style="margin-top:6px">⚠ '+m.avertissements.map(esc).join("<br>⚠ ")+'</div>':'')+(m.verifie?'<div class="mute small" style="margin-top:6px">Recherche du '+fmtDate(m.verifie)+'</div>':'')+'</div>';
   if(m.compare_au_choix_actuel)h+='<div class="note ok">'+esc(m.compare_au_choix_actuel)+'</div>';
   if(k==="gpu")h+=deBlock(["RX 9070","RX 9070 XT"]);
@@ -220,8 +220,9 @@ function vAchats(){
 /* ===== Agent IA : recherche web quotidienne (agent.json). Textes issus du web : toujours échappés. ===== */
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function safeUrl(u){return typeof u==="string"&&/^https?:\/\//i.test(u)?esc(u):null}
+function agOcc(m){var l=m&&m.occasions||[];return l.length?'<div class="mute small" style="margin:10px 0 2px"><b>Occasion</b> (Leboncoin, eBay, Back Market… : non compté dans le panier, à vérifier avant d\'acheter)</div>'+l.map(function(o){return agOffre(o,false)}).join(""):""}
 function agOffre(o,best){if(!o)return "";var u=safeUrl(o.url),tot=o.prix!=null&&o.port!=null?o.prix+o.port:null;
-  return '<div class="row2"><span><b>'+esc(o.nom)+'</b>'+(best?' <span class="pill good">meilleur choix</span>':'')+'<br><span class="mute small">'+esc(o.site)+' · '+esc(o.stock)+' · '+esc(o.livraison_france)+'</span>'+
+  return '<div class="row2"><span><b>'+esc(o.nom)+'</b>'+(best?' <span class="pill good">meilleur choix</span>':'')+(o.etat?' <span class="pill mid">occasion</span>':'')+'<br><span class="mute small">'+esc(o.site)+(o.etat?' · '+esc(o.etat):'')+(o.vendeur?' · '+esc(o.vendeur):'')+(o.garantie?' · garantie : '+esc(o.garantie):'')+(o.stock?' · '+esc(o.stock):'')+(o.livraison_france?' · '+esc(o.livraison_france):'')+'</span>'+
     (o.points_forts?'<br><span class="small">+ '+esc(o.points_forts)+'</span>':'')+(o.points_faibles?'<br><span class="small mute">− '+esc(o.points_faibles)+'</span>':'')+
     (o.sources_tests&&o.sources_tests.length?'<br><span class="mute small">Tests : '+o.sources_tests.map(esc).join(", ")+'</span>':'')+'</span>'+
     '<span class="r"><b>'+(o.prix!=null?eur(o.prix):"prix non lu")+'</b>'+(o.port!=null?'<br><span class="mute small">'+(o.port?'+ '+eur(o.port)+' de port':'port offert')+'</span>':'<br><span class="mute small">port inconnu</span>')+
@@ -237,7 +238,7 @@ function vAgent(){var h='<h2>Prix</h2>'+seg(PSEG,S.psec,"psec");
   ord.forEach(function(k){var m=AG.missions&&AG.missions[k];if(!m)return;
     h+='<div class="card" style="margin-top:12px"><b style="font-size:17px">'+esc(m.titre)+'</b>';
     if(m.erreur)h+='<div class="mute small" style="margin:4px 0">'+esc(m.erreur)+(m.meilleur?' (résultat précédent affiché)':'')+'</div>';
-    if(m.meilleur){h+='<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agOffre(m.meilleur,true)+(m.alternatives||[]).map(function(o){return agOffre(o,false)}).join("");
+    if(m.meilleur){h+='<p class="small" style="margin:6px 0 8px">'+esc(m.resume)+'</p>'+agOffre(m.meilleur,true)+(m.alternatives||[]).map(function(o){return agOffre(o,false)}).join("")+agOcc(m);
       if(m.compare_au_choix_actuel)h+='<div class="mute small" style="margin-top:8px"><b>Par rapport au choix actuel :</b> '+esc(m.compare_au_choix_actuel)+'</div>';
       if(m.avertissements&&m.avertissements.length)h+='<div class="mute small" style="margin-top:6px">⚠ '+m.avertissements.map(esc).join("<br>⚠ ")+'</div>';
       if(m.verifie)h+='<div class="mute small" style="margin-top:6px">Recherche du '+fmtDate(m.verifie)+'</div>'}
