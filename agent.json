@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:46:51+00:00",
+ "updated": "2026-12-18T05:46:46+00:00",
  "source": "session Claude Code (sans clé API)",
  "ordre": [
   "gpu",
@@ -39,7 +39,7 @@
     "mission": "ventirad",
     "nom": "DeepCool AG400 Digital Plus",
     "prix": null,
-    "site": "Darty (en magasin, ~35 € non revérifié)",
+    "site": "Darty en magasin ou Fnac (~35 €, prix non lu sur fiche)",
     "illicado": true
    },
    {
@@ -51,9 +51,9 @@
    },
    {
     "mission": "ecran",
-    "nom": "MSI MAG 274QF X24 27\" 1440p 240 Hz (l'Acer Nitro à 129,95 € est en rupture)",
-    "prix": 174.95,
-    "site": "LDLC",
+    "nom": "Acer Nitro VG272UW2bmiipx 27\" 1440p 240 Hz (de retour en stock, stock faible)",
+    "prix": 129.95,
+    "site": "TopAchat",
     "illicado": false
    },
    {
@@ -71,31 +71,30 @@
     "illicado": false
    }
   ],
-  "total": 1565.74,
+  "total": 1520.74,
   "illicado_utilise": 0.0,
-  "reste_a_payer": 1565.74,
-  "conseil": "L'Acer Nitro à 129,95 € est en rupture partout aujourd'hui : prends le MSI à 174,95 € chez LDLC si tu as besoin de l'écran maintenant, sinon surveille le réassort de l'Acer. Aucun achat de la liste n'est confirmé payable avec la carte Illicado de 137 € : elle peut payer l'AG400 chez Darty en magasin (~35 €, prix et stock à vérifier sur place, LDLC ne le vend plus) et la souris G203 chez Cdiscount (21,72 € chez un vendeur tiers, à confirmer) ; attends pour la RX 9070 XT, dont le prix a presque doublé en un an."
+  "reste_a_payer": 1520.74,
+  "conseil": "Prends l'Acer Nitro à 129,95 € chez TopAchat maintenant : il est revenu en stock mais en quantité faible, et le MSI est en réassort à plus de 15 jours. La carte Illicado reste à utiliser pour l'AG400 Digital Plus (Darty en magasin ou Fnac, ~35 €, prix à vérifier) ; attends pour la RX 9070 XT, toujours à 1 145 €."
  },
  "missions": {
   "gpu": {
    "titre": "Carte graphique",
-   "resume": "Recommandation maintenue : Sapphire Radeon RX 9070 XT Pulse 16 Go à 1 145 € chez Alternate.fr (fiche relue ce jour : prix 1145.0, « En stock », longueur 320 mm, donc identique à hier). C'est la carte la plus rapide acceptée par la CX750, environ 7 à 9 % devant la RX 9070 pour 106 € de plus, avec 16 Go. Au ratio pur € par image/seconde estimé, la RTX 5070 (944 €) est légèrement devant (~9,4 contre ~9,9 € par point), mais elle n'a que 12 Go et ~15 % de perf en moins. La Pulse (320 mm) passe dans le boîtier (400 mm max). Aucune offre Amazon.fr/Illicado confirmable.",
+   "resume": "Recommandation maintenue : Sapphire Radeon RX 9070 XT Pulse 16 Go à 1 145 € chez Alternate.fr (fiche relue ce matin : 1145.0, InStock, 320 × 120 × 61,6 mm, 3 slots), la plus rapide acceptée par la CX750 avec 16 Go. Elle passe largement dans le M.RED Crystal Sea Air (400 mm max). La RTX 5070 reste un peu devant au ratio pur € par image/seconde estimé (~9,4 contre ~9,9 € par point) mais n'a que 12 Go et ~15 % de perf en moins.",
    "meilleur": {
     "nom": "Sapphire Radeon RX 9070 XT Pulse 16 Go",
     "prix": 1145,
     "port": 9.9,
     "site": "Alternate.fr",
     "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9070-XT-Pulse-Carte-graphique/html/product/100108015",
-    "stock": "en stock (fiche lue le 17/12 : availability InStock, « En stock », prix 1145.0 ; relevé horaire du 17/12 01:27 UTC : 24 offres RX 9070 XT en stock chez Alternate)",
+    "stock": "en stock (fiche lue le 18/12 vers 05:44 UTC : availability InStock, « En stock », prix 1145.0 ; relevé horaire du 18/12 00:44 UTC : 23 offres RX 9070 XT en stock chez Alternate)",
     "livraison_france": "oui (site français, port à partir de 9,90 €)",
-    "points_forts": "La plus rapide compatible CX750 (alim recommandée 750 W). 16 Go, FSR 4. Longueur 320 mm lue sur la fiche : largement sous la limite de 400 mm du boîtier. Moins chère des RX 9070 XT relevées.",
-    "points_faibles": "Prix très élevé (~1,8 fois celui de mai 2026). Pas de RGB. Environ 300 W. Épaisseur 3 slots (61,6 mm annoncés, non relue ce jour). Pas payable avec Illicado (Alternate n'est pas dans la liste).",
+    "points_forts": "La plus rapide compatible CX750 (alim 750 W recommandée). 16 Go, FSR 4. Dimensions lues sur la fiche : 320 mm de long, 120,25 mm de large, 61,6 mm d'épaisseur (3 slots) : 80 mm de marge dans le boîtier (400 mm). Moins chère des RX 9070 XT relevées (LDLC 1 449,95 €, Materiel.net 1 599,95 €).",
+    "points_faibles": "Prix très élevé (pénurie de mémoire). Pas de RGB. Environ 300 W. 3 slots. Pas payable avec Illicado (Alternate n'est pas une enseigne Illicado).",
     "sources_tests": [
-     "YouTube, Gamers Nexus, AMD Radeon RX 9070 XT GPU Review & Benchmarks vs. 5070 Ti, 5070, 7900 XT (Sapphire Pulse) (il y a 1 an) https://www.youtube.com/watch?v=yP0axVHdP-U (titre seul lu)",
-     "YouTube, Hardware Unboxed, Radeon RX 9070 XT vs. GeForce RTX 5070, 52 Game Benchmark @ 1440p & 4K (2026 Update) (il y a 3 mois) https://www.youtube.com/watch?v=L3d9Jcy9xF4 (titre seul lu)",
-     "YouTube, Daniel Owen, RTX 5070 vs RX 9070 in 2026- The Ultimate Comparison (il y a 6 mois) https://www.youtube.com/watch?v=EptX8Wxog0k (titre seul lu)",
-     "https://www.techpowerup.com/review/sapphire-radeon-rx-9070-xt-pulse (repris de la veille, non relu)",
-     "https://gamersnexus.net/index%2Ephp/gpus/amd-radeon-rx-9070-xt-gpu-review-benchmarks-vs-5070-ti-5070-7900-xt-sapphire-pulse (repris de la veille)"
+     "TechSpot, GeForce RTX 5070 Ti vs Radeon RX 9070 XT (55 jeux, RX 9070 XT ~5 % derrière la 5070 Ti en 1440p et 4K, chiffres lus via WebSearch) https://www.techspot.com/review/3130-geforce-rtx-5070-ti-vs-radeon-rx-9070-xt/",
+     "YouTube, Gamers Nexus, AMD Radeon RX 9070 XT GPU Review & Benchmarks vs. 5070 Ti, 5070, 7900 XT (Sapphire Pulse) https://www.youtube.com/watch?v=yP0axVHdP-U (titre seul lu, repris de la veille)",
+     "YouTube, Hardware Unboxed, Radeon RX 9070 XT vs. GeForce RTX 5070, 52 Game Benchmark @ 1440p & 4K (2026 Update) https://www.youtube.com/watch?v=L3d9Jcy9xF4 (titre seul lu, repris de la veille)",
+     "https://gamersnexus.net/index%2Ephp/gpus/amd-radeon-rx-9070-xt-gpu-review-benchmarks-vs-5070-ti-5070-7900-xt-sapphire-pulse"
     ]
    },
    "alternatives": [
@@ -105,13 +104,13 @@
      "port": 9.9,
      "site": "Alternate.fr",
      "url": "https://www.alternate.fr/ASUS/PRIME-Radeon-RX-9070-OC-Carte-graphique/html/product/100108588",
-     "stock": "en stock (relevé horaire 17/12 01:27 UTC : 3 offres en stock chez Alternate ; fiche non relue)",
+     "stock": "en stock (fiche lue le 18/12 : InStock, « En stock », 1039.0)",
      "livraison_france": "oui (port à partir de 9,90 €)",
-     "points_forts": "Le choix actuel. 16 Go, compacte (~312 mm d'après la veille précédente). 106 € moins chère que la XT. Autres offres RX 9070 : Grosbill 1 099 € (Gigabyte Gaming OC), LDLC 1 199,95 € (ASRock Challenger).",
-     "points_faibles": "7 à 9 % de perf en moins que la XT pour ~10 % d'économie.",
+     "points_forts": "Le choix actuel. 16 Go, plus sobre (~220 W). Fiche : 312 × 130 × 50 mm, 2,5 slots, passe dans le boîtier. 106 € de moins que la XT. Autre offre en stock : LDLC 1 199,95 € (ASRock Challenger) ; Materiel.net hors stock.",
+     "points_faibles": "7 à 9 % de perf en moins que la XT (estimation) pour ~9 % d'économie.",
      "sources_tests": [
-      "YouTube, Daniel Owen, RTX 5070 vs RX 9070 in 2026- The Ultimate Comparison (il y a 6 mois) https://www.youtube.com/watch?v=EptX8Wxog0k (titre seul lu)",
-      "https://gamersnexus.net/index%2Ephp/gpus/incredibly-efficient-amd-rx-9070-gpu-review-benchmarks-vs-9070-xt-rtx-5070"
+      "https://gamersnexus.net/index%2Ephp/gpus/incredibly-efficient-amd-rx-9070-gpu-review-benchmarks-vs-9070-xt-rtx-5070",
+      "YouTube, Daniel Owen, RTX 5070 vs RX 9070 in 2026- The Ultimate Comparison https://www.youtube.com/watch?v=EptX8Wxog0k (titre seul lu, repris de la veille)"
      ]
     },
     {
@@ -120,9 +119,9 @@
      "port": 9.9,
      "site": "Alternate.fr",
      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9070-XT-Pulse-Carte-graphique/html/product/100108015",
-     "stock": "en stock (fiche lue le 17/12)",
+     "stock": "en stock (fiche lue le 18/12)",
      "livraison_france": "oui",
-     "points_forts": "Autres RX 9070 XT relevées : Grosbill 1 299,99 € (Gigabyte Gaming OC Ice), LDLC 1 449,95 € (AORUS Elite), Materiel.net 1 599,95 € (ASRock Challenger).",
+     "points_forts": "Autres RX 9070 XT en stock (relevé horaire) : LDLC 1 449,95 € (AORUS Elite), Materiel.net 1 599,95 € (ASRock Challenger).",
      "points_faibles": "Voir recommandation.",
      "sources_tests": []
     },
@@ -132,39 +131,52 @@
      "port": 9.9,
      "site": "Alternate.fr",
      "url": "https://www.alternate.fr/ASUS/DUAL-GeForce-RTX-5070-OC-Carte-graphique/html/product/100132495",
-     "stock": "en stock (relevé horaire 17/12 01:27 UTC : 17 offres RTX 5070 en stock chez Alternate ; fiche non relue)",
+     "stock": "en stock (fiche lue le 18/12 : InStock, 944.0)",
      "livraison_france": "oui (port à partir de 9,90 €)",
-     "points_forts": "Meilleur prix par image/seconde estimé (~9,4 € par point contre ~9,9 € pour la 9070 XT). DLSS 4. Courte (~249 mm).",
-     "points_faibles": "12 Go seulement, ~15 % plus lente que la 9070 XT. Connecteur 16 broches (adaptateur à vérifier).",
+     "points_forts": "Meilleur prix par image/seconde estimé (~9,4 € par point). DLSS 4. Courte : 249 × 126 × 50,6 mm, 2,5 slots (fiche). RGB AURA Sync.",
+     "points_faibles": "12 Go seulement, ~15 % plus lente que la 9070 XT. Connecteur 16 broches 12VHPWR (adaptateur fourni à vérifier avec la CX750).",
      "sources_tests": [
-      "https://www.techspot.com/review/2970-nvidia-geforce-rtx-5070/",
-      "YouTube, Hardware Unboxed, Radeon RX 9070 XT vs. GeForce RTX 5070, 52 Game Benchmark @ 1440p & 4K (2026 Update) https://www.youtube.com/watch?v=L3d9Jcy9xF4 (titre seul lu)"
+      "https://www.techspot.com/review/2970-nvidia-geforce-rtx-5070/"
+     ]
+    },
+    {
+     "nom": "INNO3D GeForce RTX 5070 Ti X3 OC 16 Go",
+     "prix": 1430,
+     "port": 9.9,
+     "site": "Alternate.fr",
+     "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5070-Ti-X3-OC-Carte-graphique/html/product/100115823",
+     "stock": "en stock d'après le relevé horaire du 18/12 00:44 UTC (6 offres en stock chez Alternate) ; fiche non relue",
+     "livraison_france": "oui",
+     "points_forts": "~5 % plus rapide que la 9070 XT (TechSpot), meilleure en ray tracing, plus sobre ; limite haute de la CX750.",
+     "points_faibles": "285 € de plus que la XT Pulse pour ~5 % : ~11,8 € par point estimé. Longueur non vérifiée.",
+     "sources_tests": [
+      "https://www.techspot.com/review/3130-geforce-rtx-5070-ti-vs-radeon-rx-9070-xt/"
      ]
     }
    ],
-   "compare_au_choix_actuel": "Le choix actuel est la RX 9070 (1 039 €, ASUS Prime, Alternate). L'écart avec la RX 9070 XT Pulse est de 106 € (+10 %) pour 7 à 9 % d'images/seconde en plus : la règle « XT si l'écart est faible » s'applique, donc la XT Pulse à 1 145 €. La CX750 suffit dans les deux cas. La RTX 5070 Ti est à écarter : dès 1 530 € chez Alternate (PNY, 5 en stock), soit près de 400 € de plus que la XT.",
+   "compare_au_choix_actuel": "Le choix actuel est la RX 9070 (1 039 €, ASUS Prime, Alternate). L'écart avec la RX 9070 XT Pulse reste de 106 € (+10 %) pour 7 à 9 % d'images/seconde en plus : la règle « XT si l'écart est faible » s'applique, donc la XT Pulse à 1 145 €. Prix identiques à hier sur les trois fiches Alternate relues. Nouveau : la RTX 5070 Ti la moins chère passe de 1 530 € à 1 430 € (Inno3D X3 OC, Alternate), toujours trop chère face à la XT. La CX750 suffit dans tous les cas.",
    "avertissements": [
-    "Amazon.fr : page de recherche renvoyant code 202 et corps vide (anti-robot) ; aucune offre Amazon vendue et expédiée par Amazon trouvée, prix Amazon : null. La référence Alternate n'est pas battue. Alternate n'accepte pas Illicado.",
-    "Bloqués par le réseau (connect_rejected) : idealo.fr, ledenicheur.fr, gpuprix.com, dealabs.com. Non consultés ou non testés : labonneconfig.fr, comparateur-gamer.fr, techpowerup.com ; seul tarifs.json (relevé du 17/12 01:27 UTC) a servi de comparaison.",
-    "Fiche Alternate de la Pulse relue par curl (prix, stock, 320 mm). Les fiches RX 9070 ASUS Prime et RTX 5070 n'ont pas été relues : prix du relevé horaire. LDLC, Materiel.net et Grosbill : prix du relevé horaire seulement.",
-    "Vidéos YouTube : seuls titres, chaînes et dates lus, aucun chiffre repris. Indices de perf (RTX 5070 = 100, RX 9070 ≈ 107, RX 9070 XT ≈ 115-117) estimés à partir de tests précédents, non mesurés ce jour. Épaisseur 61,6 mm et dimensions des alternatives non revérifiées.",
-    "Prix très élevés (pénurie de mémoire) : ~630 € en mai 2026 pour la même carte ; attendre une baisse peut valoir le coup."
+    "Bloqués par le réseau (connect_rejected) : labonneconfig.fr, gpuprix.com, idealo.fr, ledenicheur.fr, comparateur-gamer.fr, dealabs.com, techpowerup.com. Seuls tarifs.json (relevé du 18/12 00:44 UTC) et WebSearch ont servi de comparateur.",
+    "Anti-robot : Grosbill (403), Amazon.fr (202, page vide) ; TopAchat redirige (301) sans contenu. Aucun prix Amazon/Illicado confirmé : null.",
+    "WebSearch cite sur Dealabs une Sapphire Pure RX 9070 XT à 899,99 € + 6,99 € chez Grosbill et une XFX RX 9070 XT à 899 € sur Amazon.fr, sans date lisible : non confirmés (Grosbill montre 0 offre 9070 XT dans le relevé horaire), non retenus. À surveiller.",
+    "Indices de perf (RTX 5070 = 100, RX 9070 ≈ 107, RX 9070 XT ≈ 116, RTX 5070 Ti ≈ 121) estimés à partir de tests (TechSpot, Gamers Nexus), non mesurés ce jour. Vidéos YouTube : titres seuls lus, aucun chiffre repris.",
+    "Prix très élevés (pénurie de mémoire, ~630-800 € pour une 9070 XT en 2026 d'après Cowcotland) : attendre une baisse peut valoir le coup."
    ],
-   "verifie": "2026-12-17T05:55:00+00:00",
+   "verifie": "2026-12-18T05:44:40+00:00",
    "erreur": null
   },
   "boitier": {
    "titre": "Boîtier",
-   "resume": "Rien ne bat le Crystal Sea Air Black d'Hugo : aucun aquarium noir avec 7 ventilateurs ARGB fournis n'est moins cher et lisible en stock. Son prix de 129,99 € reste celui donné par Hugo, car Grosbill et Cybertek refusent la lecture automatique et aucun comparateur lisible ne le référence. Le Y6 à 97,99 € est le second choix : Amazon.fr renvoie un captcha, donc ni prix ni stock relus. L'Antec C5 ARGB à 124,95 € est relu le 17/12 sur LDLC, en stock, avec 7 ventilateurs ARGB fournis. C'est le repli immédiat.",
+   "resume": "L'Air Black reste le choix d'Hugo : carte graphique jusqu'à 400 mm, ventirad jusqu'à 160 mm, 7 ventilateurs ARGB fournis. Son prix de 129,99 € vient toujours d'Hugo, car Grosbill refuse encore la lecture (403). Le Y6 est relu le 18/12 sur Amazon.fr : toujours « Actuellement indisponible », sans date de retour. L'Antec C5 ARGB (410 mm / 160 mm, 7 ARGB fournis) est relu à 124,95 € en stock chez LDLC : c'est le seul repli achetable tout de suite.",
    "meilleur": {
     "nom": "M.RED Crystal Sea Air Black (aquarium) — choix principal d'Hugo",
     "prix": 129.99,
     "port": null,
     "site": "Grosbill / Cybertek (prix donné par Hugo)",
     "url": "https://www.grosbill.com/m-red-crystal-sea-air-black-169614",
-    "stock": "inconnu (fiche non lisible par le robot, stock non relevé)",
+    "stock": "inconnu : la fiche Grosbill renvoie 403 le 18/12 (non contourné), et Cybertek bloque aussi. Introuvable chez LDLC et TopAchat (recherche lue : aucun produit).",
     "livraison_france": "inconnu",
-    "points_forts": "Fiche Grosbill relevée par Hugo le 16/12 : moyen tour ATX / Micro-ATX / Mini-ITX, carte graphique jusqu'à 400 mm, ventirad jusqu'à 160 mm, alimentation jusqu'à 180 mm, 7 ventilateurs ARGB 120 mm fournis (contrôleur NOVA by M.RED), façade et côté en verre trempé, radiateurs 360 mm en haut et en bas, USB 3.0 + 2.0. Respecte les contraintes (carte ≥ 320 mm, ventirad ≥ 153 mm). Choisi par Hugo pour le look.",
+    "points_forts": "Fiche Grosbill relevée par Hugo le 16/12 : moyen tour ATX / Micro-ATX / Mini-ITX. Longueur de carte graphique max 400 mm, hauteur de ventirad max 160 mm, alimentation jusqu'à 180 mm. 7 ventilateurs ARGB 120 mm fournis (contrôleur NOVA by M.RED). Façade et côté en verre trempé, radiateurs 360 mm en haut et en bas, USB 3.0 + 2.0. L'AG400 Digital Plus (152,7 mm) passe. Choisi par Hugo pour le look.",
     "points_faibles": "Plus cher que l'Antec C5 (5 €) et que le Y6 (32 €). Pas d'USB-C. Alimentation limitée à 180 mm (à vérifier pour la CX750). Pas une enseigne Illicado. Prix et stock non relus. Aucun test indépendant trouvé pour cette référence « Air ».",
     "sources_tests": [
      "Fiche technique Grosbill M.RED Crystal Sea Air Black (relevée par Hugo le 16/12)",
@@ -179,9 +191,9 @@
      "port": null,
      "site": "Amazon.fr",
      "url": "https://www.amazon.fr/dp/B0GDFFSFTF",
-     "stock": "inconnu le 17/12 : la fiche Amazon.fr renvoie un captcha (non contourné). Le 16/12 elle était « Actuellement indisponible ». Prix 97,99 € = prix donné par Hugo, non relu.",
-     "livraison_france": "inconnu (offre non lisible)",
-     "points_forts": "L'effet anneaux lumineux voulu par Hugo, 7 ventilateurs ARGB PWM fournis, vue panoramique en verre trempé, USB-C, carte graphique jusqu'à 410 mm, ventirad jusqu'à 160 mm (l'AG400 de 152,7 mm passe), alim 230 mm. Environ 32 € de moins que l'Air Black.",
+     "stock": "indisponible : fiche Amazon.fr relue le 18/12, « Actuellement indisponible. Nous ne savons pas quand cet article sera de nouveau approvisionné ni s'il le sera. » Aucun prix affiché pour ce produit. 97,99 € = prix donné par Hugo, non relu.",
+     "livraison_france": "non achetable actuellement",
+     "points_forts": "L'effet anneaux lumineux voulu par Hugo, 7 ventilateurs ARGB PWM fournis, vue panoramique à 270° en verre trempé, USB-C. Longueur de carte graphique max 410 mm, hauteur de ventirad max 160 mm (l'AG400 de 152,7 mm passe), alimentation jusqu'à 230 mm. Environ 32 € de moins que l'Air Black, s'il revient.",
      "points_faibles": "Disponibilité et vendeur non vérifiables. Carte Illicado valable seulement si vendu et expédié par Amazon.fr. Pas de test de refroidissement trouvé (les vidéos listées sont des avis et montages).",
      "sources_tests": [
       "YouTube, JEUX MOBILE, Avis Misetex Y6 Atx : La Tour PC qui va révolutionner votre setup ? (2026), https://www.youtube.com/watch?v=Fyio0mMRKc0 (seuls titre et chaîne lus)",
@@ -195,32 +207,32 @@
      "port": null,
      "site": "LDLC",
      "url": "https://www.ldlc.com/fiche/PB00609799.html",
-     "stock": "en stock : schema.org InStock et prix 124,95 € relus sur la fiche LDLC le 17/12",
+     "stock": "en stock : prix 124,95 € et schema.org InStock relus sur la fiche LDLC le 18/12",
      "livraison_france": "oui (site français)",
-     "points_forts": "7 ventilateurs ARGB 120 mm fournis (coût réel = prix affiché, selon la fiche relevée le 16/12). Carte graphique jusqu'à 410 mm, ventirad 160 mm. Double vitre panoramique, USB-C. Disponible tout de suite : meilleur repli.",
+     "points_forts": "7 ventilateurs ARGB 120 mm fournis : le coût réel est le prix affiché. Longueur de carte graphique max 410 mm, hauteur de ventirad max 160 mm. Double vitre panoramique, USB-C. Disponible tout de suite, 5 € de moins que l'Air Black.",
      "points_faibles": "27 € de plus que le Y6 (prix non relu). Pas vendu par une enseigne Illicado. Aucune mesure de refroidissement trouvée.",
      "sources_tests": [
-      "Fiche technique LDLC PB00609799 (relue le 17/12)",
+      "Fiche technique LDLC PB00609799 (relue le 18/12)",
       "YouTube, JEUX MOBILE, Avis BOITIER PC Antec C5 : un boîtier sous-estimé qui mérite votre attention !, https://www.youtube.com/watch?v=f60BtLGVJQc (seuls titre et chaîne lus)",
       "YouTube, Tech Raptor, CONSTELLATION SERIES - ANTEC C5 ARGB Black, https://www.youtube.com/watch?v=K2d_nVSQwAo (seuls titre et chaîne lus)"
      ]
     }
    ],
-   "compare_au_choix_actuel": "Le choix principal d'Hugo est l'Air Black à 129,99 € (non relu). Le Y6 à 97,99 € serait 32 € moins cher, mais sa disponibilité n'a pas pu être relue le 17/12. L'Antec C5 à 124,95 € (LDLC, en stock relu) est 5 € moins cher, avec 7 ventilateurs ARGB aussi. La darkFlash DS900W (89,95 €) et la BitFenix AL118 (79,95 €) n'ont pas été revérifiées, donc rien n'autorise à remplacer l'Air Black ; il reste le meilleur choix.",
+   "compare_au_choix_actuel": "Rien ne change depuis hier. L'Air Black à 129,99 € reste le choix principal, mais son prix et son stock ne sont toujours pas relus. Le Y6 est toujours indisponible sur Amazon.fr (relu le 18/12) : il reste en second choix, à guetter. L'Antec C5 à 124,95 €, en stock chez LDLC, est le seul aquarium avec ventilateurs ARGB fournis, moins cher et vérifié, mais Hugo préfère le look de l'Air Black.",
    "avertissements": [
-    "Amazon.fr (fiche Y6 B0GDFFSFTF) : captcha, non contourné. Prix 97,99 € et stock du Y6 non relus.",
-    "Grosbill et Cybertek : refus anti-robot (403) la veille, prix de l'Air Black (129,99 €) donné par Hugo. WebSearch n'indexe pas de prix pour la référence « Air Black » (seulement d'autres Crystal Sea : Noir MR-013 à 119,51 € Cdiscount selon un comparateur daté du 02/07/2026, trop ancien pour compter).",
-    "Antec C5 ARGB : prix et stock relus sur LDLC le 17/12 (124,95 €, InStock).",
-    "darkFlash DS900W (89,95 €), BitFenix AL118 (79,95 €) : non revérifiés cette fois (fiches LDLC non relues), prix de la veille non confirmés.",
-    "Sites bloqués par le réseau (connect_rejected) la veille : idealo.fr, ledenicheur.fr, comparateur-gamer.fr. Non consultés faute de temps : labonneconfig.fr, dealabs.com, Alternate, TopAchat, Materiel.net.",
-    "Vidéos YouTube : seuls titre, chaîne et durée lus, aucun chiffre repris ; aucune ne teste l'Air Black précisément."
+    "Grosbill (fiche Air Black) : 403 anti-robot le 18/12. Cybertek : 403 anti-robot (non testé de nouveau, consigne). Non contournés. Prix de 129,99 € donné par Hugo, stock inconnu.",
+    "WebSearch n'indexe aucun prix pour « Crystal Sea Air Black ». Seuls d'autres modèles Crystal Sea sont indexés, avec des relevés anciens qui ne comptent pas : Noir MR-013 à 119,51 € chez Cdiscount au 02/07/2026, VMax MR-050 à 139,99 € chez Cybertek au 13/11/2026.",
+    "Amazon.fr est lisible le 18/12 (pas de captcha) : le Y6 B0GDFFSFTF est « Actuellement indisponible ».",
+    "Sites refusés par le réseau (connect_rejected) : labonneconfig.fr, idealo.fr, ledenicheur.fr, dealabs.com, rueducommerce.fr, techpowerup.com. comparateur-gamer.fr était bloqué la veille et n'a pas été retesté.",
+    "darkFlash DS900W et BitFenix AL118 ne sont pas revérifiés.",
+    "Vidéos YouTube : seuls le titre et la chaîne ont été lus, aucun chiffre n'est repris. Aucune ne teste l'Air Black précisément."
    ],
-   "verifie": "2026-12-17T05:50:00+00:00",
+   "verifie": "2026-12-18T05:45:01+00:00",
    "erreur": null
   },
   "ventilateurs": {
    "titre": "Ventilateurs",
-   "resume": "Rien à acheter : le M.RED Crystal Sea Air Black est livré avec 7 ventilateurs ARGB 120 mm et son contrôleur NOVA (fiche Grosbill lue par Hugo le 16/12). Le MUSETEX Y6 en second choix en annonce aussi 7, en effet miroir. En secours, il existe des kits de 3 ventilateurs ARGB Infinity Mirror. Les prix ci-dessous viennent de WebSearch, sauf le Thermaltake que j'ai relu sur la fiche LDLC.",
+   "resume": "Rien à acheter : le M.RED Crystal Sea Air Black est livré avec 7 ventilateurs ARGB 120 mm et son contrôleur NOVA by M.RED (fiche Grosbill lue par Hugo le 16/12). Si Hugo changeait pour un boîtier sans ventilateurs, le kit le moins cher relu aujourd'hui est le Thermalright TL-M12QR X3 à 21,95 € (Materiel.net) ; pour un vrai effet Infinity, le Thermaltake CT120 EX Infinity x3 à 69,95 € (LDLC et Materiel.net).",
    "meilleur": {
     "nom": "Rien à acheter (7 ventilateurs ARGB 120 mm fournis avec le boîtier)",
     "prix": 0,
@@ -229,85 +241,85 @@
     "url": "https://www.grosbill.com/m-red-crystal-sea-air-black-169614",
     "stock": "sans objet",
     "livraison_france": "sans objet",
-    "points_forts": "7 ventilateurs ARGB déjà inclus, contrôleur NOVA by M.RED, aucun achat à faire",
-    "points_faibles": "fiche Grosbill non relue aujourd'hui (anti-robot) : on se fie à la lecture d'Hugo du 16/12",
+    "points_forts": "7 ventilateurs ARGB déjà inclus avec contrôleur NOVA by M.RED : aucun achat",
+    "points_faibles": "fiche Grosbill non relue par l'agent (anti-robot) : on se fie à la lecture d'Hugo du 16/12",
     "sources_tests": [
      "Fiche Grosbill du M.RED Crystal Sea Air (lue par Hugo le 16/12)"
     ]
    },
    "alternatives": [
     {
-     "nom": "Thermalright TL-M12QRW X3 (3 × 120 mm ARGB, effet miroir, chaînable sans câble)",
+     "nom": "Thermalright TL-M12QR X3 noir (3 × 120 mm ARGB 5 V 3 broches)",
      "prix": 21.95,
      "port": null,
-     "site": "prix vu via WebSearch, boutique non précisée",
-     "url": null,
-     "stock": "inconnu",
-     "livraison_france": "inconnu",
-     "points_forts": "le moins cher des kits de 3 à effet miroir vus",
-     "points_faibles": "prix et stock non vérifiés sur une fiche ; boutique non confirmée",
+     "site": "Materiel.net",
+     "url": "https://www.materiel.net/produit/202509080103.html",
+     "stock": "en stock (fiche lue)",
+     "livraison_france": "oui (site français)",
+     "points_forts": "kit de 3 ARGB le moins cher relu sur fiche ; ressort dans la recherche « ventilateur miroir » de Materiel.net",
+     "points_faibles": "effet miroir non confirmé mot pour mot sur la fiche (seul l'éclairage ARGB 5 V l'est) ; pas une enseigne Illicado",
      "sources_tests": [
-      "WebSearch (résumé de prix)"
-     ]
-    },
-    {
-     "nom": "Xigmatek Starz Pro (3 × 120 mm Infinity, contrôleur et télécommande)",
-     "prix": 27.23,
-     "port": null,
-     "site": "LDLC (version fr-be, prix indexé)",
-     "url": "https://www.ldlc.pro/fr-be/fiche/PB00592993.html",
-     "stock": "inconnu",
-     "livraison_france": "à vérifier (fiche belge)",
-     "points_forts": "contrôleur et télécommande fournis",
-     "points_faibles": "prix de la fiche belge ; 35,95 € annoncé en outlet sur la version .com ; LDLC n'est pas une enseigne Illicado",
-     "sources_tests": [
-      "WebSearch"
+      "Fiche Materiel.net lue en direct"
      ]
     },
     {
      "nom": "Thermaltake CT120 EX INFINITY ARGB Sync x3 noir",
      "prix": 69.95,
      "port": null,
-     "site": "LDLC.com",
+     "site": "LDLC.com (même prix sur Materiel.net)",
      "url": "https://www.ldlc.com/fiche/PB00742047.html",
-     "stock": "non lu",
+     "stock": "en stock (fiche lue)",
      "livraison_france": "oui (site français)",
-     "points_forts": "prix lu sur la fiche, marque connue, noir, effet Infinity",
-     "points_faibles": "cher pour ce que c'est ; 58,29 € vu sur LDLC.pro (pro) ; pas une enseigne Illicado",
+     "points_forts": "vrai effet Infinity miroir, marque connue, noir ; prix identique relu sur deux sites",
+     "points_faibles": "trois fois plus cher que le Thermalright ; pas une enseigne Illicado",
      "sources_tests": [
-      "Fiche LDLC lue en direct"
+      "Fiche LDLC lue en direct",
+      "Recherche Materiel.net « infinity argb » lue en direct"
+     ]
+    },
+    {
+     "nom": "Lian Li Uni Fan SL-Infinity Wireless 120, pack de 3 noir",
+     "prix": 109.95,
+     "port": null,
+     "site": "Materiel.net (liste de recherche)",
+     "url": "https://www.materiel.net/recherche/infinity+argb/",
+     "stock": "en stock (liste lue)",
+     "livraison_france": "oui (site français)",
+     "points_forts": "haut de gamme Infinity, sans fil, chaînables",
+     "points_faibles": "très cher ; écosystème Lian Li L-Connect ; prix lu sur la liste, pas la fiche",
+     "sources_tests": [
+      "Liste Materiel.net lue en direct"
      ]
     }
    ],
-   "compare_au_choix_actuel": "Identique au choix actuel : 0 €, les 7 ventilateurs du boîtier suffisent. Les kits ne servent que si un ventilateur est défectueux ou si Hugo veut tout passer en effet miroir.",
+   "compare_au_choix_actuel": "Identique au choix actuel : 0 €. Changement depuis hier : le Thermalright à 21,95 € est maintenant relu sur une fiche Materiel.net en stock (hier : prix WebSearch sans boutique) ; le Xigmatek Starz Pro (fiche belge) est retiré au profit du Lian Li lu aujourd'hui.",
    "avertissements": [
-    "Grosbill refuse les requêtes automatiques (403, anti-robot) : fiche du boîtier non relue, laissée de côté.",
-    "Aucun de ces vendeurs (LDLC, Materiel.net, Grosbill) n'est une enseigne Illicado : ces achats ne passeraient pas par la carte cadeau.",
-    "Prix des deux kits les moins chers lus via WebSearch seulement, boutique ou stock non confirmés."
+    "Grosbill refuse les robots (403) : fiche du boîtier non relue.",
+    "Refusés par le réseau (connect_rejected) : labonneconfig.fr, www.comparateur-gamer.fr, www.ledenicheur.fr, www.idealo.fr, www.dealabs.com, www.deepcool.com, www.rueducommerce.fr.",
+    "LDLC et Materiel.net ne sont pas des enseignes Illicado."
    ],
-   "verifie": "2026-12-17T05:56:00+00:00",
+   "verifie": "2026-12-18T05:45:46+00:00",
    "erreur": null
   },
   "ventirad": {
    "titre": "Ventirad (carte Illicado)",
-   "resume": "Le DeepCool AG400 Digital Plus (152,7 mm, 1 ARGB + USB 2.0 interne pour l'afficheur) reste le choix d'Hugo, mais son prix actuel n'a pas pu être lu : LDLC l'indique « n'est plus en vente » (dernier prix 42,95 €), Darty est bloqué à la lecture (34,99 € en stock indexé le 01/07/2026, ancien) et aucune offre Amazon.fr, Boulanger, Cdiscount ou Fnac n'a été trouvée. Il passe dans le boîtier (160 mm max) mais reste à confirmer en magasin Darty avant d'y compter. Plan B solide : le Thermalright Peerless Assassin 120 SE ARGB (155 mm), lu à 49,95 € en stock chez Materiel.net, plus performant mais hors Illicado.",
+   "resume": "Le DeepCool AG400 Digital Plus (152,7 mm, 2 ventilateurs ARGB, afficheur de température) reste le meilleur choix payable avec Illicado : il est maintenant référencé chez Darty et à la Fnac à environ 34,99 € d'après l'index WebSearch (fiches bloquées à la lecture directe, prix non relu sur fiche), et Cdiscount l'affiche à 89,99 € (à éviter). Il passe dans le boîtier (160 mm max) et suffit pour un 14600KF en jeu, mais il sera juste en charge lourde à 181 W. Hors Illicado, le Thermalright Peerless Assassin 120 SE ARGB (155 mm) reste lu à 49,95 € en stock chez Materiel.net et LDLC, et refroidit nettement mieux.",
    "meilleur": {
     "nom": "DeepCool AG400 Digital Plus (R-AG400-BKADMP-G-1)",
     "prix": null,
     "port": null,
-    "site": "Darty (en magasin)",
+    "site": "Darty (en magasin) ou Fnac (en ligne), enseignes Illicado",
     "url": "https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/deepcool_ag400_digital_plus.html",
-    "stock": "inconnu : fiche Darty bloquée à curl ; comparateur-gamer.fr indexait 34,99 € en stock chez Darty le 01/07/2026 (ancien, non relu) ; LDLC : « n'est plus en vente » (dernier prix 42,95 €)",
-    "livraison_france": "retrait en magasin Darty (carte Illicado acceptée en magasin) ; non confirmé aujourd'hui",
-    "points_forts": "Hauteur 152,7 mm (boîtier : 160 mm max). 2 ventilateurs 120 mm, 1 connecteur ARGB 5 V 3 broches (la carte mère ASUS TUF B760-PLUS WIFI a 3 prises Addressable Gen2) + USB 2.0 interne pour l'afficheur de température. LGA1700 compatible, TDP annoncé 220 W. Prix de lancement conseillé 44,99 €. Pâte thermique : fournie d'après le fabricant, non relue sur une fiche.",
-    "points_faibles": "Simple tour : performances moyennes, juste pour les 181 W du 14600KF en charge lourde. Aucun test chiffré avec un i5-14600K lu. Prix et stock du jour non lus. Retiré de la vente chez LDLC, peut-être en fin de vie. Il faut un port USB 2.0 interne libre pour l'afficheur.",
+    "stock": "inconnu : fiches Darty et Fnac refusées (403) à curl ; l'index WebSearch montre ~34,99 € chez Darty et Fnac (non relu sur fiche) ; Cdiscount ~89,99 € (index, non relu) ; LDLC : « n'est plus en vente »",
+    "livraison_france": "retrait en magasin Darty (Illicado accepté en magasin) ou commande Fnac en ligne (Illicado accepté) ; non confirmé aujourd'hui",
+    "points_forts": "152,7 mm (marge de 7,3 mm dans le boîtier de 160 mm). 2 ventilateurs 120 mm ARGB (5 V 3 broches), 4 caloducs, afficheur de température et d'utilisation CPU (port USB 2.0 interne). LGA1700, TDP annoncé 220 W, ≤ 31,6 dBA. Payable intégralement avec la carte Illicado à ~35 €. Pâte thermique pré-appliquée/fournie d'après le fabricant (non relue sur fiche).",
+    "points_faibles": "Simple tour à 4 caloducs : performances moyennes, juste pour 181 W en charge lourde (en jeu le 14600KF consomme bien moins). Aucun test chiffré du modèle Digital Plus avec un Intel lu. Prix du jour non lu sur fiche. Nécessite un USB 2.0 interne libre pour l'écran.",
     "sources_tests": [
-     "Fiche LDLC AG400 DIGITAL PLUS (lue le 17/12/2026 : « n'est plus en vente », 42,95 €)",
-     "Comparateur-gamer.fr, snapshot indexé du 01/07/2026 (via WebSearch, Darty 34,99 €)",
-     "Cowcotland, présentation du DeepCool AG400 Digital (prix conseillé 44,99 € pour le Plus)",
-     "YouTube, Two Video, Deepcool AG400 Digital Unboxing & installation | Budget CPU Cooler (il y a 1 an) https://www.youtube.com/watch?v=V-qh5XGjEcU (titre seul lu)",
-     "YouTube, Odin Hardware, AG400 Deepcool Intel 1700 1851 Full Setup Tutorial https://www.youtube.com/watch?v=Nj_lbaiIGeg (titre seul lu)",
-     "YouTube, IDV Gaming, DeepCool AK400 ZERO DARK PLUS - Unboxing + Tests / Core i5-10400 and i5-14600K (il y a 1 an) https://www.youtube.com/watch?v=VQln9JKzBHg (autre modèle, la même famille AK400 : indicatif seulement, titre seul lu)"
+     "Tom's Hardware, DeepCool AG400 Air Cooler Review : Budget Price, Medium Performance (AG400 non Digital, testé avec i9-13900K, via WebSearch) https://www.tomshardware.com/reviews/deepcool-ag400",
+     "Vortez, Deepcool AG400 Review (i9-12900K, chiffres dans des graphiques non lus) https://www.vortez.net/deepcool_ag400_review/",
+     "Fiche fabricant DeepCool AG400 DIGITAL PLUS (TDP 220 W, LGA1700) https://deepcool.com/products/Cooling/cpuaircoolers/AG400-DIGITAL-PLUS-Temperature-Display-Cooler-1851-1700-AM5/2023/17687.shtml",
+     "Index WebSearch du 18/12/2026 : fiches Darty, Fnac (a22165596, ~34,99 €) et Cdiscount (89,99 €)",
+     "YouTube, Two Video, Deepcool AG400 Digital Unboxing & installation | Budget CPU Cooler https://www.youtube.com/watch?v=V-qh5XGjEcU (titre seul lu)"
     ]
    },
    "alternatives": [
@@ -315,78 +327,79 @@
      "nom": "Thermalright Peerless Assassin 120 SE ARGB noir",
      "prix": 49.95,
      "port": null,
-     "site": "Materiel.net (fiche lue le 17/12/2026) ; LDLC même prix 49,95 €",
+     "site": "Materiel.net (fiche lue le 18/12/2026) ; LDLC même prix, en stock",
      "url": "https://www.materiel.net/produit/202310260034.html",
-     "stock": "En stock (schema.org InStock sur la fiche)",
-     "livraison_france": "oui, à domicile ou en relais, offerte dès 100 € ; retrait magasin",
-     "points_forts": "Double tour 155 mm (passe dans le boîtier 160 mm, marge de 5 mm), ventilateurs ARGB (câble ARGB 3 broches 5 V, pas d'USB), LGA1700. Refroidit nettement mieux qu'un AG400 pour 181 W. Pâte thermique fournie d'après le fabricant (non relue). Grosbill l'indexerait à 34,99 € (page bloquée par anti-robot, non relu).",
-     "points_faibles": "Materiel.net et LDLC ne sont pas des enseignes Illicado : à payer de sa poche. Pas d'afficheur. 155 mm : peu de marge.",
+     "stock": "En stock (schema.org InStock sur Materiel.net et LDLC)",
+     "livraison_france": "oui (Materiel.net/LDLC), livraison offerte dès 100 €",
+     "points_forts": "Double tour 6 caloducs, 155 mm (passe dans 160 mm), 2 ventilateurs ARGB 5 V 3 broches, LGA1700. Le seul ventirad à air de son panel à tenir 200 W chez Tom's Hardware : bonne marge pour les 181 W du 14600KF. Existe aussi sur Amazon.fr (B0B53FMMZ6, page anti-robot, prix non lu).",
+     "points_faibles": "Materiel.net/LDLC hors Illicado. Version Amazon.fr (Illicado) non lue. Pas d'afficheur. Marge de 5 mm seulement.",
      "sources_tests": [
-      "Fiches Materiel.net et LDLC (PB00581738) lues le 17/12/2026",
-      "PCGamesN, Thermalright Peerless Assassin 120 SE ARGB review (via WebSearch, non relu en détail)",
-      "YouTube, Bartosz Szwedkowicz, Thermalright has EMBARRASSED EVERYONE - PEERLESS ASSASSIN 120 SE REVIEW https://www.youtube.com/watch?v=PKoG3hZY2KM (titre seul lu)",
-      "YouTube, Tech Notice, We Tested 14 AIR-Coolers on 24-Core 13900k https://www.youtube.com/watch?v=7o74u1u642I (titre seul lu)",
-      "YouTube, BC Zone, Les meilleurs ventirads pour Intel Core i7 14700K ! (TOP 3) https://www.youtube.com/watch?v=oO2VTORU-Sk (titre seul lu)"
+      "Fiches Materiel.net 202310260034 et LDLC PB00581738 lues le 18/12/2026 (49,95 €)",
+      "Tom's Hardware, Thermalright Peerless Assassin 120 SE Review (test 200 W) https://www.tomshardware.com/reviews/thermalright-peerless-assassin-120-se",
+      "PC Gamer, Thermalright Peerless Assassin 120 SE review (i7-14700K limité à 120 W, ~72 °C max, via WebSearch) https://www.pcgamer.com/hardware/cooling/thermalright-peerless-assassin-120-se-review",
+      "PCGamesN, Peerless Assassin 120 SE ARGB review https://www.pcgamesn.com/thermalright/peerless-assassin-120-se-argb-review",
+      "YouTube, Bartosz Szwedkowicz, Thermalright has EMBARRASSED EVERYONE - PEERLESS ASSASSIN 120 SE REVIEW https://www.youtube.com/watch?v=PKoG3hZY2KM (titre seul lu)"
      ]
     },
     {
-     "nom": "Thermalright Peerless Assassin 120 SE noir (sans RGB)",
-     "prix": 44.95,
+     "nom": "Arctic Freezer 36 A-RGB noir",
+     "prix": 32.19,
      "port": null,
-     "site": "LDLC (prix affiché sur la fiche de la version ARGB, mention de la variante non RGB ; fiche propre non relue)",
-     "url": "https://www.ldlc.com/fiche/PB00581740.html",
-     "stock": "inconnu",
+     "site": "Alternate.fr (fiche lue le 18/12/2026) ; LDLC 44,95 € en stock",
+     "url": "https://www.alternate.fr/Arctic/Freezer-36-A-RGB-Refroidisseur-CPU/html/product/100059495",
+     "stock": "Disponible (InStock), livraison annoncée entre le 23 et le 30 décembre",
+     "livraison_france": "oui (frais de port non lus)",
+     "points_forts": "Le moins cher lu : 2 ventilateurs A-RGB push-pull, 4 caloducs, fixation LGA1700 directe. Proche d'un PA120 SE en refroidissement d'après PC Gamer.",
+     "points_faibles": "159 mm d'après la fiche Alternate : 1 mm de marge sous les 160 mm du boîtier, risqué. Hors Illicado.",
+     "sources_tests": [
+      "Fiche Alternate.fr 100059495 lue le 18/12/2026 (32,19 €, 159 mm)",
+      "Fiche LDLC PB00606900 lue le 18/12/2026 (44,95 €)",
+      "PC Gamer, comparatif dans le test du PA120 SE (Freezer 36 légèrement derrière, via WebSearch)"
+     ]
+    },
+    {
+     "nom": "DeepCool AG400 Digital Plus chez Cdiscount",
+     "prix": null,
+     "port": null,
+     "site": "Cdiscount (Illicado en ligne)",
+     "url": "https://www.cdiscount.com/informatique/ventilation-refroidissement/deepcool-ag400-digital-plus-argb-noir-ventir/f-10789-dee1712796595885.html",
+     "stock": "inconnu (fiche 403) ; index WebSearch : 89,99 €",
      "livraison_france": "oui",
-     "points_forts": "Même refroidisseur 155 mm, 5 € moins cher, sans besoin du connecteur ARGB.",
-     "points_faibles": "Pas de RGB, hors Illicado. Prix lu en passant sur la fiche ARGB, à confirmer.",
+     "points_forts": "Payable avec Illicado en ligne si Darty/Fnac sont en rupture.",
+     "points_faibles": "Prix indexé 89,99 € : plus du double de Darty/Fnac, à éviter.",
      "sources_tests": [
-      "Fiche LDLC PB00581738 (lue le 17/12/2026)"
-     ]
-    },
-    {
-     "nom": "DeepCool AG400 Digital (sans Plus, 1 ventilateur, afficheur)",
-     "prix": 39.95,
-     "port": null,
-     "site": "LDLC (fiche lue le 17/12/2026 : « n'est plus en vente »)",
-     "url": "https://www.ldlc.com/fiche/PB00594580.html",
-     "stock": "indisponible chez LDLC (OutOfStock)",
-     "livraison_france": "non disponible chez LDLC",
-     "points_forts": "Même gamme, afficheur de température, même hauteur environ ; version à 1 ventilateur moins chère.",
-     "points_faibles": "Plus en vente chez LDLC, un seul ventilateur donc moins de refroidissement que le Plus. Hors Illicado sauf si trouvé chez Darty.",
-     "sources_tests": [
-      "Fiche LDLC PB00594580 (lue le 17/12/2026)",
-      "Cowcotland, DeepCool AG400 Digital : un radiateur fin et un petit écran de monitoring"
+      "Index WebSearch du 18/12/2026"
      ]
     }
    ],
-   "compare_au_choix_actuel": "Le choix d'Hugo (AG400 Digital Plus, ~35 € chez Darty en magasin) reste le meilleur à confirmer : seul le prix indexé du 01/07/2026 (34,99 €) existe, et LDLC l'a retiré de la vente (42,95 €), donc un appel ou un passage chez Darty est nécessaire. Si indisponible, le PA120 SE ARGB à 49,95 € (Materiel.net, en stock) refroidit mieux mais coûte 49,95 € de sa poche (hors Illicado) ; le total 137 € de la carte peut alors aller sur d'autres pièces.",
+   "compare_au_choix_actuel": "Choix d'Hugo confirmé : l'AG400 Digital Plus à ~35 € reste l'option Illicado la moins chère, et il est maintenant aussi référencé à la Fnac (~34,99 €, achetable en ligne avec Illicado), en plus de Darty en magasin. À vérifier sur la fiche avant d'acheter car aucun prix n'a pu être lu directement. Si le budget hors carte le permet, le PA120 SE ARGB (49,95 €, Materiel.net/LDLC) refroidit mieux le 14600KF.",
    "avertissements": [
-    "Refusés par le réseau (connect_rejected, 403) : www.ledenicheur.fr, www.comparateur-gamer.fr. Idealo et Boulanger non retentés.",
-    "Anti-robot « Just a moment » : Grosbill. Darty (fiche) bloquée à curl. Amazon.fr : pas de prix lisible (page minimale).",
-    "Non tentés : labonneconfig.fr, dealabs.com, illicado.com (liste d'enseignes non relue).",
-    "Prix Darty (34,99 €, 01/07/2026) : ancien, issu de l'index WebSearch.",
-    "Pâte thermique fournie : d'après les fabricants, non vérifiée sur fiche. Vidéos : seuls titres et descriptions ont été lus, aucun chiffre repris.",
-    "Aucun test chiffré avec un i5-14600K lu pour l'AG400 Digital Plus.",
-    "Compatibilité boîtier : AG400 152,7 mm et PA120 SE 155 mm ≤ 160 mm (fiche Grosbill lue par Hugo le 16/12)."
+    "Refusés par le réseau (connect_rejected 403) : labonneconfig.fr, www.comparateur-gamer.fr, www.ledenicheur.fr, www.idealo.fr, www.dealabs.com, www.boulanger.com, www.illicado.com, tech4gamers.com. gpuprix.com non tenté (cartes graphiques).",
+    "Anti-robot / 403 : Darty, Fnac, Cdiscount (fiches), Grosbill (« Just a moment »), Amazon.fr (page « Continuer les achats »). Électro Dépôt : recherche lue, aucun ventirad de marque trouvé.",
+    "Prix Darty/Fnac (~34,99 €) et Cdiscount (89,99 €) : issus de l'index WebSearch, non relus sur fiche, donc prix = null.",
+    "Aucun test chiffré avec un i5-14600K trouvé pour ces ventirads ; vidéos : titres seuls lus.",
+    "Hauteurs vs boîtier 160 mm : AG400 Digital Plus 152,7 mm, PA120 SE 155 mm, Freezer 36 159 mm (limite)."
    ],
-   "verifie": "2026-12-17T05:57:00+00:00",
+   "verifie": "2026-12-18T05:45:51+00:00",
    "erreur": null
   },
   "pate": {
    "titre": "Pâte thermique",
-   "resume": "Pâte fournie avec l'AG400 Digital Plus : non confirmée. Je n'ai trouvé aucune source qui l'affirme pour ce modèle (la version AG400 Digital ARGB l'indique chez Topachat, mais c'est une autre référence), et la fiche Grosbill est bloquée. Je garde l'Arctic MX-4 4 g à 7,90 € (relu en direct sur Materiel.net), sous les 10 €, au cas où.",
+   "resume": "Pâte fournie avec l'AG400 Digital Plus : toujours non confirmée (aucune source ne l'affirme pour ce modèle précis ; la fiche LDLC ne liste pas le contenu, DeepCool et Darty sont bloqués). Par précaution, l'Arctic MX-4 4 g à 7,90 € (Materiel.net, en stock, relue aujourd'hui) reste le meilleur rapport qualité/prix sous 10 €.",
    "meilleur": {
     "nom": "Arctic MX-4, 4 g",
     "prix": 7.9,
     "port": null,
     "site": "Materiel.net",
     "url": "https://www.materiel.net/produit/201812190098.html",
-    "stock": "en stock (fiche lue)",
+    "stock": "en stock (fiche lue, aussi en stock dans 4 magasins)",
     "livraison_france": "oui (site français)",
-    "points_forts": "référence fiable, non conductrice, 4 g = plusieurs applications ; prix relu sur la fiche aujourd'hui",
-    "points_faibles": "un peu moins performante que Kryonaut ou NT-H2 ; pas une enseigne Illicado ; inutile si une pâte est fournie avec l'AG400",
+    "points_forts": "référence des tests (la plupart des pâtes classiques sont à ±3 °C de la MX-4 selon Club386), non conductrice, 4 g = plusieurs applications",
+    "points_faibles": "un peu derrière Kryonaut ou NT-H2 ; pas une enseigne Illicado ; inutile si une pâte est dans la boîte de l'AG400",
     "sources_tests": [
-     "Fiche Materiel.net lue en direct"
+     "Fiche Materiel.net lue en direct",
+     "Club386, « Thermal paste mega test – 20 TIM compounds » https://www.club386.com/best-thermal-paste/",
+     "Tom's Hardware, « Thermal Paste Comparison » https://www.tomshardware.com/reviews/thermal-paste-performance-benchmark,3616-7.html"
     ]
    },
    "alternatives": [
@@ -395,84 +408,90 @@
      "prix": 5.9,
      "port": null,
      "site": "Materiel.net",
+     "url": "https://www.materiel.net/produit/202511200006.html",
+     "stock": "en stock (fiche lue)",
+     "livraison_france": "oui (site français)",
+     "points_forts": "la moins chère ; bien placée dans le test IgorsLab (« la pâte la moins chère est la meilleure »)",
+     "points_faibles": "pâte épaisse, moins facile à étaler ; pas une enseigne Illicado",
+     "sources_tests": [
+      "Fiche Materiel.net lue en direct",
+      "IgorsLab, test NT-H2 / GC-Extreme / DC2 / TF7 https://www.igorslab.de/en/noctua-nt-h2-gelid-gc-extreme-be-quiet-dc2-and-thermalright-tf7-in-the-test-the-cheapest-paste-is-the-best-the-most-expensive-a-flop/1/"
+     ]
+    },
+    {
+     "nom": "Arctic MX-4, 8 g",
+     "prix": 9.9,
+     "port": null,
+     "site": "Materiel.net (liste de recherche)",
      "url": "https://www.materiel.net/recherche/pate+thermique/",
-     "stock": "en stock (listing, veille précédente)",
+     "stock": "en stock (liste lue)",
      "livraison_france": "oui",
-     "points_forts": "la moins chère",
-     "points_faibles": "prix de la veille précédente, non relu aujourd'hui ; très peu d'avis",
-     "sources_tests": []
+     "points_forts": "double quantité pour 2 €",
+     "points_faibles": "8 g inutile pour un seul montage ; prix lu sur la liste",
+     "sources_tests": [
+      "Liste Materiel.net lue en direct"
+     ]
     },
     {
      "nom": "Thermal Grizzly Kryonaut, 1 g",
      "prix": 9.95,
      "port": null,
-     "site": "Materiel.net",
+     "site": "Materiel.net (liste de recherche)",
      "url": "https://www.materiel.net/recherche/pate+thermique/",
-     "stock": "en stock (listing, veille précédente)",
+     "stock": "en stock (liste lue)",
      "livraison_france": "oui",
-     "points_forts": "très performante, nombreux avis",
-     "points_faibles": "1 g seulement ; prix non relu aujourd'hui",
-     "sources_tests": []
+     "points_forts": "parmi les plus performantes",
+     "points_faibles": "1 g seulement (1 à 2 applications) ; prix lu sur la liste",
+     "sources_tests": [
+      "Liste Materiel.net lue en direct"
+     ]
     }
    ],
-   "compare_au_choix_actuel": "Le choix actuel était « à choisir (~10 € ) » : l'Arctic MX-4 à 7,90 € le remplit, sous les 10 €.",
+   "compare_au_choix_actuel": "Le choix « à choisir (~10 €) » est rempli par l'Arctic MX-4 à 7,90 €, inchangée depuis hier. Changement : la TF7 à 5,90 € est maintenant relue sur sa fiche (hier : listing de la veille précédente).",
    "avertissements": [
-    "Grosbill (fiche AG400 Digital Plus) refuse les robots (403) : contenu du coffret non lu.",
-    "WebSearch ne confirme pas la pâte fournie avec l'AG400 Digital Plus ; vérifier le coffret ou la notice avant d'acheter, ou acheter la MX-4 par précaution.",
+    "Darty (fiche AG400 Digital Plus) refuse les robots (403) et www.deepcool.com est refusé par le réseau : contenu du coffret non lu.",
+    "Aucune source WebSearch ne confirme la pâte fournie avec l'AG400 Digital Plus (l'AG400 Digital et l'AG400 G2 l'incluent selon TopAchat et PcComponentes, mais ce sont d'autres références) : regarder la boîte au retrait chez Darty.",
+    "Refusés par le réseau : labonneconfig.fr, www.comparateur-gamer.fr, www.ledenicheur.fr, www.idealo.fr, www.dealabs.com.",
+    "Aucune vidéo YouTube trouvée comparant MX-4 et TF7 ; tests écrits seulement.",
     "Materiel.net n'est pas une enseigne Illicado."
    ],
-   "verifie": "2026-12-17T05:56:00+00:00",
+   "verifie": "2026-12-18T05:45:46+00:00",
    "erreur": null
   },
   "ecran": {
    "titre": "Écran 27\" 1440p",
-   "resume": "Changement par rapport à hier : l'Acer Nitro VG272UW2bmiipx à 129,95 € est désormais en rupture sur les trois fiches relues aujourd'hui (LDLC, TopAchat, Materiel.net, le schema.org indique OutOfStock). Le meilleur écran achetable aujourd'hui est donc le MSI MAG 274QF X24 (Rapid IPS, 1440p, 240 Hz) à 174,95 € chez LDLC, en stock. L'Acer reste le meilleur prix si un réassort arrive : à surveiller. L'AOC Q27G4ZR est toujours à 199,95 € et indisponible. Aucun écran des enseignes Illicado n'a pu être lu.",
+   "resume": "Changement par rapport à hier : l'Acer Nitro VG272UW2bmiipx (IPS, 1440p, 240 Hz) est revenu en stock à 129,95 € chez TopAchat (InStock), et LDLC et Materiel.net en signalent 1 exemplaire. Il redevient le meilleur choix, 45 € de moins que le MSI. À l'inverse, le MSI MAG 274QF X24 (174,95 €) est passé en réapprovisionnement chez LDLC et Materiel.net (+15 jours, 09/02/2027) et en rupture chez TopAchat : le commander maintenant ne le livrerait pas avant février.",
    "meilleur": {
-    "nom": "MSI MAG 274QF X24 (27\", Rapid IPS, 1440p, 240 Hz, 0,5 ms GtG)",
-    "prix": 174.95,
+    "nom": "Acer Nitro VG272UW2bmiipx (IPS, 1440p, 240 Hz en DisplayPort, 1 ms)",
+    "prix": 129.95,
     "port": null,
-    "site": "LDLC",
-    "url": "https://www.ldlc.com/fiche/PB00702869.html",
-    "stock": "en stock (fiche LDLC lue le 17/12/2026 : InStock)",
+    "site": "TopAchat (même prix chez LDLC et Materiel.net)",
+    "url": "https://www.topachat.com/pages/detail2_cat_est_peripheriques_puis_rubrique_est_w_moni_puis_ref_est_in20029684.html",
+    "stock": "en stock chez TopAchat (fiche lue le 18/12/2026 : schema.org InStock, mention « EN STOCK » en livraison, rupture en magasin). LDLC et Materiel.net affichent « 1 seul(e) en stock ! » avec bouton d'ajout au panier, mais leur schema.org indique encore OutOfStock.",
     "livraison_france": "oui",
-    "points_forts": "240 Hz en IPS rapide, dalle annoncée à 0,5 ms, FreeSync Premium. Seul des trois écrans suivis à être à la fois disponible et sous 200 €. Prix LDLC barré 219,95 € (fin de promo non revérifiée). C'est déjà l'ancien choix d'Hugo (169,90 € chez Grosbill, non revérifiable).",
-    "points_faibles": "45 € de plus que l'Acer quand celui-ci est disponible. Prix Grosbill (169,90 €) non lu aujourd'hui (anti-robot). Pas vendu par une enseigne Illicado. Aucun test chiffré lu, seuls les titres de vidéos YouTube ont été vus.",
+    "points_forts": "Revenu en stock : 129,95 € (barré 179,95 €), 45 € de moins que le MSI, 240 Hz IPS 1440p. Le meilleur prix par Hz de la liste.",
+    "points_faibles": "Stock très faible (1 exemplaire signalé chez LDLC et Materiel.net) : peut repartir en rupture vite. 240 Hz seulement en DisplayPort (144 Hz en HDMI). Pas vendu par une enseigne Illicado. Aucun test du modèle exact lu.",
     "sources_tests": [
-     "YouTube, Critical Tech, Le MSI MAG 274QF X24 est le moniteur de rêve des joueurs ! (il y a 1 an, titre seul lu) https://www.youtube.com/watch?v=NoQHyaI_boQ",
-     "YouTube, Shax Finance, Test du MSI MAG 274QFX24 + Guide complet des meilleurs réglages 2026 ! (il y a 3 mois, titre seul lu) https://www.youtube.com/watch?v=YTkSft-AbSc",
-     "YouTube, Game One PH, Votre prochain écran de rêve : MSI MAG 274QF X24 (il y a 7 mois, titre seul lu) https://www.youtube.com/watch?v=BX0ezQdzC1U",
-     "YouTube, Monitors Unboxed, Best 1440p Gaming Monitors of 2025 (guide comparatif, titre seul lu, aucun chiffre repris) https://www.youtube.com/watch?v=4bMeGEvHhf0"
+     "YouTube, Truthify, Test de l'Acer Nitro VG272U 240Hz : le meilleur écran gaming haute fréquence pour la compétition ? (il y a 2 mois, titre seul lu, modèle voisin VG272U, pas forcément identique) https://www.youtube.com/watch?v=84SVTOL22ok",
+     "YouTube, Monitors Unboxed, I Paid $300 For This 1440p 240Hz Monitor - Acer XV272U W2 Review (modèle voisin XV272U W2, titre seul lu) https://www.youtube.com/watch?v=8K7ioTEieps"
     ]
    },
    "alternatives": [
     {
-     "nom": "Acer Nitro VG272UW2bmiipx (IPS, 1440p, 240 Hz en DisplayPort, 1 ms)",
-     "prix": 129.95,
+     "nom": "MSI MAG 274QF X24 (27\", Rapid IPS, 1440p, 240 Hz, 0,5 ms GtG)",
+     "prix": 174.95,
      "port": null,
-     "site": "LDLC (même prix sur TopAchat et Materiel.net)",
-     "url": "https://www.ldlc.com/fiche/PB00716135.html",
-     "stock": "en rupture aujourd'hui chez LDLC, TopAchat et Materiel.net (prix 129,95 € affiché mais OutOfStock)",
-     "livraison_france": "oui, si réassort",
-     "points_forts": "Prix le plus bas : 129,95 € (barré 179,95 €), 45 € de moins que le MSI, 240 Hz IPS. À acheter dès qu'un marchand le remet en stock.",
-     "points_faibles": "Non achetable aujourd'hui. 240 Hz seulement en DisplayPort (144 Hz en HDMI). Pas Illicado. Aucun test du modèle exact lu.",
+     "site": "LDLC (même prix Materiel.net et TopAchat)",
+     "url": "https://www.ldlc.com/fiche/PB00702869.html",
+     "stock": "en réapprovisionnement chez LDLC et Materiel.net (BackOrder, « En stock dans + de 15 jours », date LDLC 09/02/2027 ; 1 magasin Materiel.net en stock) et rupture chez TopAchat (OutOfStock), fiches lues le 18/12/2026",
+     "livraison_france": "oui, mais pas avant plusieurs semaines",
+     "points_forts": "240 Hz en Rapid IPS, 0,5 ms annoncés, FreeSync Premium. 174,95 € (barré 219,95 €) chez LDLC, Materiel.net et TopAchat.",
+     "points_faibles": "Plus disponible rapidement dans le groupe LDLC (livraison annoncée au 09/02/2027). 45 € de plus que l'Acer. Prix Grosbill 169,90 € non relu (403) et Cybertek bloqué (anti-robot). Pas Illicado.",
      "sources_tests": [
-      "YouTube, Truthify, Test de l'Acer Nitro VG272U 240Hz : le meilleur écran gaming haute fréquence pour la compétition ? (il y a 2 mois, titre seul lu, modèle voisin VG272U, pas forcément identique) https://www.youtube.com/watch?v=84SVTOL22ok",
-      "YouTube, Monitors Unboxed, I Paid $300 For This 1440p 240Hz Monitor - Acer XV272U W2 Review (modèle voisin XV272U W2, titre seul lu) https://www.youtube.com/watch?v=8K7ioTEieps"
-     ]
-    },
-    {
-     "nom": "AOC 27\" Q27G4ZR (IPS, 1440p, 240 Hz, 260 Hz en overclock)",
-     "prix": 199.95,
-     "port": null,
-     "site": "LDLC",
-     "url": "https://www.ldlc.com/fiche/PB00691382.html",
-     "stock": "indisponible : « en stock dans + de » 15 jours selon la fiche",
-     "livraison_france": "oui",
-     "points_forts": "240 Hz (260 Hz en overclock), tests vidéo existants.",
-     "points_faibles": "25 € de plus que le MSI et indisponible. Des avis acheteurs signalent un fort IPS glow (vu via WebSearch). À écarter.",
-     "sources_tests": [
-      "YouTube, KitGuruTech, Test de l'AOC Q27G4ZR – Le gaming à 260 Hz pour un petit budget (il y a 4 mois, titre seul lu) https://www.youtube.com/watch?v=K-nHlgkmUzA",
-      "YouTube, TotallydubbedHD, Le moniteur idéal pour les joueurs occasionnels à petit budget ? L'AOC Gaming Q27G4ZR (il y a 1 an, titre seul lu) https://www.youtube.com/watch?v=TeUIZl4Em0U"
+      "YouTube, Critical Tech, Le MSI MAG 274QF X24 est le moniteur de rêve des joueurs ! (il y a 1 an, titre seul lu) https://www.youtube.com/watch?v=NoQHyaI_boQ",
+      "YouTube, Shax Finance, Test du MSI MAG 274QFX24 + Guide complet des meilleurs réglages 2026 ! (il y a 3 mois, titre seul lu) https://www.youtube.com/watch?v=YTkSft-AbSc",
+      "YouTube, Game One PH, Votre prochain écran de rêve : MSI MAG 274QF X24 (il y a 7 mois, titre seul lu) https://www.youtube.com/watch?v=BX0ezQdzC1U",
+      "YouTube, Monitors Unboxed, Best 1440p Gaming Monitors of 2025 (guide comparatif, titre seul lu, aucun chiffre repris) https://www.youtube.com/watch?v=4bMeGEvHhf0"
      ]
     },
     {
@@ -481,40 +500,56 @@
      "port": null,
      "site": "LDLC",
      "url": "https://www.ldlc.com/fiche/PB00624018.html",
-     "stock": "en stock (InStock)",
+     "stock": "en stock (fiche LDLC lue le 18/12/2026 : InStock)",
      "livraison_france": "oui",
      "points_forts": "Garantie 5 ans LDLC, 240 Hz IPS, en stock.",
-     "points_faibles": "55 € de plus que le MSI pour la même fréquence : pas rentable.",
+     "points_faibles": "100 € de plus que l'Acer et 55 € de plus que le MSI pour la même fréquence : seulement si les deux autres manquent.",
      "sources_tests": []
+    },
+    {
+     "nom": "AOC 27\" Q27G4ZR (IPS, 1440p, 240 Hz, 260 Hz en overclock)",
+     "prix": 199.95,
+     "port": null,
+     "site": "LDLC",
+     "url": "https://www.ldlc.com/fiche/PB00691382.html",
+     "stock": "indisponible : BackOrder chez LDLC (fiche lue le 18/12/2026)",
+     "livraison_france": "oui",
+     "points_forts": "240 Hz (260 Hz en overclock), tests vidéo existants.",
+     "points_faibles": "25 € de plus que le MSI et indisponible. Des avis acheteurs signalent un fort IPS glow (vu via WebSearch). À écarter.",
+     "sources_tests": [
+      "YouTube, KitGuruTech, Test de l'AOC Q27G4ZR – Le gaming à 260 Hz pour un petit budget (il y a 4 mois, titre seul lu) https://www.youtube.com/watch?v=K-nHlgkmUzA",
+      "YouTube, TotallydubbedHD, Le moniteur idéal pour les joueurs occasionnels à petit budget ? L'AOC Gaming Q27G4ZR (il y a 1 an, titre seul lu) https://www.youtube.com/watch?v=TeUIZl4Em0U"
+     ]
     }
    ],
-   "compare_au_choix_actuel": "Le MSI MAG 274QF X24 (ancien choix, 169,90 € Grosbill) est confirmé : LDLC le vend 174,95 € en stock, soit 5 € de plus que le prix Grosbill (non revérifié, 403). L'Acer Nitro VG272UW2bmiipx serait 40 à 45 € moins cher à 129,95 € mais il est en rupture partout aujourd'hui : ne pas attendre s'il faut acheter maintenant, sinon surveiller son retour en stock. Aucun OLED à prix justifié n'a été relevé.",
+   "compare_au_choix_actuel": "L'Acer Nitro VG272UW2bmiipx à 129,95 € remplace le MSI MAG 274QF X24 (ancien choix, 169,90 € Grosbill, prix non relu) : 40 à 45 € d'économie pour la même fréquence de 240 Hz en IPS, et il est en stock alors que le MSI ne l'est plus dans le groupe LDLC. Le stock de l'Acer est faible : commander vite. Aucun OLED à prix justifié relevé.",
    "avertissements": [
-    "Sites refusés par le réseau (connect_rejected) : www.idealo.fr, www.ledenicheur.fr, gpuprix.com, www.dealabs.com ; comparateur-gamer.fr et labonneconfig.fr non lisibles (seuls des extraits datés de juillet 2026 vus via WebSearch, non utilisés comme prix).",
-    "Grosbill : prix du MSI non relu aujourd'hui (anti-robot 403 la veille). Les 169,90 € restent le prix indiqué par Hugo.",
-    "Enseignes Illicado : Amazon.fr (réponse 202, page sans prix), Fnac (403), Boulanger (aucune réponse), Cdiscount (page de recherche reçue mais aucun prix exploitable). Aucun prix lu, donc aucun écran payable avec la carte Illicado n'est confirmé.",
-    "WebSearch cite des prix datés ou contradictoires (199,95 € LDLC pour l'Acer, 196,99 € TopAchat, 187,14 € comparateur le 02/07/2026) : seules les fiches marchands lues aujourd'hui font foi.",
-    "Tests YouTube : seuls les titres et les durées ont été lus, aucun chiffre de test n'est repris. Certains tests portent sur des modèles voisins (Acer XV272U, VG272U).",
-    "Date de fin de promo LDLC du MSI (barré 219,95 €) non relevée aujourd'hui ; la promo de l'Acer était indiquée jusqu'au 31/12/2026 hier."
+    "Sites refusés par le réseau (connect_rejected) : www.idealo.fr, www.ledenicheur.fr, gpuprix.com, www.dealabs.com, labonneconfig.fr, www.comparateur-gamer.fr, www.lcd-compare.com, www.pccomponentes.fr, www.techpowerup.com.",
+    "Anti-robot : Grosbill (403) et Cybertek (page « Just a moment »). Le prix Grosbill du MSI (169,90 €) n'est pas relu.",
+    "Boulanger (fiche MSI) : aucune réponse. Aucun prix d'enseigne Illicado lu, aucun écran payable avec la carte n'est confirmé.",
+    "Stock Acer contradictoire chez LDLC et Materiel.net : bloc de stock « 1 seul(e) en stock ! » mais schema.org OutOfStock. TopAchat est cohérent (InStock).",
+    "WebSearch cite des prix datés (Acer 196,99 € TopAchat, MSI 199,99 € TopAchat, comparateur-gamer juillet 2026) : seules les fiches lues aujourd'hui font foi.",
+    "Tests YouTube : titres seuls lus (repris d'hier), aucun chiffre repris ; certains portent sur des modèles voisins (Acer XV272U, VG272U).",
+    "Date de fin de promo de l'Acer non relevée aujourd'hui (Dealabs, non lisible, citait le 31/12/2026 via WebSearch)."
    ],
-   "verifie": "2026-12-17T05:58:00+00:00",
+   "verifie": "2026-12-18T05:46:06+00:00",
    "erreur": null
   },
   "clavier": {
    "titre": "Clavier",
-   "resume": "Le Mars Gaming MK-Master (noir) reste le choix : 77,95 € chez LDLC, relu aujourd'hui (TKL filaire AZERTY, hot-swap, RGB). Aucun test indépendant trouvé. Aucun hot-swap AZERTY n'a pu être vérifié chez une enseigne Illicado (Amazon.fr, Fnac, Boulanger inaccessibles ou sans prix lisible). Piste bien moins chère : le Spirit of Gamer Xpert K450 TKL AZERTY hot-swap RGB à 37,75 € chez LDLC et 37,99 € chez TopAchat (en stock), mais aucun de ces vendeurs n'est Illicado et aucun test n'a été trouvé.",
+   "resume": "Le Mars Gaming MK-Master (noir) reste le choix : 77,95 € chez LDLC, en stock d'après la fiche relue aujourd'hui (TKL filaire AZERTY, hot-swap, RGB). Le Spirit of Gamer Xpert K450 TKL AZERTY hot-swap RGB est de nouveau en stock à 37,75 € chez LDLC et 37,99 € chez TopAchat (relus), soit la moitié du prix. Aucun test indépendant de ces deux claviers, et aucun hot-swap AZERTY vérifié chez une enseigne Illicado.",
    "meilleur": {
     "nom": "Mars Gaming MK-Master (Noir), TKL filaire, switchs HAIMU Red linéaires, hot-swap, RGB, AZERTY",
     "prix": 77.95,
     "port": null,
     "site": "LDLC (pas une enseigne Illicado)",
     "url": "https://www.ldlc.com/fiche/PB00760913.html",
-    "stock": "Prix relu sur la fiche LDLC le 17/12/2026 ; disponibilité non confirmée explicitement",
+    "stock": "En stock (schema InStock sur la fiche LDLC relue le 18/12/2026)",
     "livraison_france": "Oui",
-    "points_forts": "AZERTY, hot-swap sans soudure, format TKL, RGB, prix stable depuis hier.",
+    "points_forts": "AZERTY, hot-swap sans soudure, format TKL, RGB, prix stable depuis deux jours.",
     "points_faibles": "Aucun test indépendant trouvé. Marque d'entrée de gamme, pas de pavé numérique. Vendeur non Illicado, donc la carte de 137 € ne peut pas le payer.",
     "sources_tests": [
-     "Fiche LDLC PB00760913 (caractéristiques et prix, relue le 17/12)"
+     "Fiche LDLC PB00760913 (caractéristiques, prix et stock, relue le 18/12)"
     ]
    },
    "alternatives": [
@@ -522,35 +557,36 @@
      "nom": "Spirit of Gamer Xpert K450 (Noir), TKL, AZERTY, hot-swap, RGB",
      "prix": 37.75,
      "port": null,
-     "site": "LDLC 37,75 € (fiche relue, mention de rupture dans la page) ; TopAchat 37,99 € (page indiquant EN STOCK). Aucun n'est une enseigne Illicado",
+     "site": "LDLC 37,75 € (fiche relue, en stock) ; TopAchat 37,99 € (fiche relue, en stock, livraison garantie avant Noël). Aucun n'est une enseigne Illicado",
      "url": "https://www.ldlc.com/fiche/PB00764954.html",
-     "stock": "TopAchat : en stock d'après la page ; LDLC : ambigu (le mot Rupture apparaît dans la page)",
+     "stock": "En stock chez LDLC et TopAchat (fiches relues le 18/12)",
      "livraison_france": "Oui",
      "points_forts": "Moins de la moitié du prix du MK-Master pour un TKL hot-swap AZERTY RGB.",
      "points_faibles": "Marque d'entrée de gamme, aucun test trouvé, qualité des switchs non vérifiée. Vendeur non Illicado.",
      "sources_tests": [
-      "Fiches LDLC PB00764954 et TopAchat in20033409 (lues le 17/12)"
+      "Fiches LDLC PB00764954 et TopAchat in20033409 (lues le 18/12)",
+      "Clubic, Test SOG Xpert-K500 (modèle voisin, pas le K450) : https://www.clubic.com/test-produit/article-864390-1-cours-test-sog-xpert-k500.html"
      ]
     },
     {
      "nom": "Royal Kludge R75 AZERTY (75 %, filaire, hot-swap, RGB)",
      "prix": null,
      "port": null,
-     "site": "Cdiscount et Amazon.fr, vendeurs tiers (49,99 € et environ 73 € signalés la veille via Dealabs)",
+     "site": "Cdiscount (vendeur tiers, filaire, 45,99 à 49,99 € selon des deals Dealabs probablement expirés) et Amazon.fr (version sans fil, environ 73 €), via WebSearch, non relus",
      "url": "https://www.dealabs.com/bons-plans/royal-kludge-r75-clavier-tkl-hot-swap-qmkviapbt-keycapsk-silver-switchfr-azerty-3406185",
      "stock": "inconnu",
      "livraison_france": "Oui d'après le deal Dealabs",
      "points_forts": "Piste hot-swap AZERTY payable chez des enseignes Illicado, si le vendeur tiers l'accepte.",
      "points_faibles": "Prix actuel non lu, deals non datés, vendeurs tiers. Aucun test trouvé.",
      "sources_tests": [
-      "Dealabs (résultat de recherche de la veille, non relu aujourd'hui)"
+      "Dealabs via WebSearch le 18/12 (deals non datés, probablement expirés)"
      ]
     },
     {
      "nom": "The G-Lab Keyz Titanium HE Magnétique (Noir), switchs magnétiques Hall Effect hot-swap, RGB, AZERTY, pavé numérique",
      "prix": 59.95,
      "port": null,
-     "site": "LDLC (prix de la veille, non relu aujourd'hui)",
+     "site": "LDLC (prix du 16/12, non relu)",
      "url": "https://www.ldlc.com/fiche/PB00745961.html",
      "stock": "En stock (veille)",
      "livraison_france": "Oui",
@@ -564,7 +600,7 @@
      "nom": "Mars Gaming MKMINIPRO (AZERTY, 60 %, hot-swap, RGB)",
      "prix": 39.99,
      "port": null,
-     "site": "TopAchat 39,99 € (indexé par WebSearch, non relu) ; LDLC 32,95 € la veille (non relu)",
+     "site": "TopAchat 39,99 € (indexé par WebSearch, non relu) ; LDLC 32,95 € le 16/12 (non relu)",
      "url": "https://www.ldlc.com/fiche/PB00653103.html",
      "stock": "inconnu",
      "livraison_france": "Oui",
@@ -575,32 +611,36 @@
      ]
     }
    ],
-   "compare_au_choix_actuel": "Le MK-Master est confirmé à 77,95 € (relu aujourd'hui) mais n'est pas chez une enseigne Illicado. Le K450 à environ 38 € est la piste la moins chère pour le même format TKL (également hors Illicado). Aucun hot-swap AZERTY vérifié chez Amazon.fr, Cdiscount, Fnac, Boulanger ou Électro Dépôt : le R75 reste la piste Illicado, à contrôler sur fiche.",
+   "compare_au_choix_actuel": "Rien de changé sur le MK-Master (77,95 €, désormais confirmé en stock). Le K450 repasse en stock chez LDLC : c'est le TKL hot-swap AZERTY RGB le moins cher vérifié (37,75 €), si Hugo accepte une marque sans test. Côté Illicado, seul le Royal Kludge R75 (Cdiscount ou Amazon.fr, vendeurs tiers) reste une piste, prix non vérifié.",
    "avertissements": [
-    "Fnac : 403, page de maintenance (non contourné). Amazon.fr : recherche renvoyée vide (anti-robot). Boulanger : connexion impossible. Dealabs, idealo, ledenicheur, labonneconfig et comparateur-gamer non lus (refusés la veille, non retentés).",
-    "Cdiscount et Électro Dépôt : aucun hot-swap AZERTY lu ; les prix du R75 viennent de la veille via WebSearch, non datés.",
-    "Seuls les prix LDLC du MK-Master et du K450 et la page TopAchat du K450 ont été lus aujourd'hui ; les autres prix reprennent la veille ou l'index de recherche.",
-    "Aucun des prix vérifiés n'est chez une enseigne Illicado."
+    "labonneconfig.fr, www.idealo.fr, www.ledenicheur.fr, www.comparateur-gamer.fr et www.dealabs.com : refusés par le réseau (connect_rejected), non contournés. gpuprix.com non pertinent (cartes graphiques).",
+    "Fnac : 403 (non contourné). Cdiscount : 403 anti-robot sur la recherche. Boulanger : connexion impossible.",
+    "Seuls LDLC (MK-Master, K450) et TopAchat (K450) ont été relus aujourd'hui ; les autres prix viennent des jours précédents ou de l'index WebSearch.",
+    "Aucun test YouTube trouvé pour ces claviers. Aucun des prix vérifiés n'est chez une enseigne Illicado."
    ],
-   "verifie": "2026-12-17T06:10:00+00:00",
+   "verifie": "2026-12-18T05:45:09+00:00",
    "erreur": null
   },
   "souris": {
    "titre": "Souris",
-   "resume": "La Logitech G203 LIGHTSYNC reste le choix : filaire, RGB, capteur 8 000 dpi, 6 boutons. LDLC et Materiel.net l'affichent à 29,95 € (noir), relu aujourd'hui. Chez une enseigne Illicado, la page de recherche Cdiscount liste la version noire à 21,72 € (vendeur tiers LIVORA TECH), prix lu mais fiche produit non ouverte. Amazon.fr, Boulanger et Fnac sont inaccessibles ou sans prix lisible.",
+   "resume": "La Logitech G203 LIGHTSYNC reste le choix : filaire, RGB, capteur 8 000 dpi, 6 boutons. LDLC et Materiel.net l'affichent à 29,95 € (noir), en stock, relu aujourd'hui. Côté Illicado, Cdiscount listait la noire à 21,72 € hier (vendeur tiers) mais bloque la lecture aujourd'hui, et la fiche Amazon.fr notée hier (B07GBZ4Q68) s'avère être une G502 : pas de prix Illicado vérifié.",
    "meilleur": {
     "nom": "Logitech G G203 LIGHTSYNC (Noir), filaire, RGB, 8 000 dpi, 6 boutons",
     "prix": 29.95,
     "port": null,
     "site": "LDLC et Materiel.net (pas des enseignes Illicado)",
     "url": "https://www.ldlc.com/fiche/PB00339222.html",
-    "stock": "Materiel.net : En stock d'après la page ; LDLC : prix relu, stock non confirmé",
+    "stock": "En stock chez LDLC et Materiel.net (schema InStock sur les fiches relues le 18/12)",
     "livraison_france": "Oui",
-    "points_forts": "Prix relu sur deux fiches aujourd'hui (LDLC et Materiel.net, 29,95 €), valeur sûre, RGB LIGHTSYNC, logiciel G HUB.",
+    "points_forts": "Prix relu sur deux fiches aujourd'hui (29,95 €, en stock), valeur sûre selon les tests (PC Gamer 80/100, KitGuru 8,5/10), 85 g, RGB LIGHTSYNC 3 zones, logiciel G HUB.",
     "points_faibles": "Capteur d'entrée de gamme. Prix supérieur aux ~22 € visés. Vendeurs non Illicado.",
     "sources_tests": [
-     "Fiche LDLC PB00339222 (relue le 17/12)",
-     "Fiche Materiel.net 202005130058 (relue le 17/12)"
+     "Fiche LDLC PB00339222 (relue le 18/12)",
+     "Fiche Materiel.net 202005130058 (relue le 18/12)",
+     "RTINGS : https://www.rtings.com/mouse/reviews/logitech/g203-lightsync",
+     "PC Gamer (80/100) : https://www.pcgamer.com/logitech-g203-lightsync-review-performance/",
+     "Tom's Hardware : https://www.tomshardware.com/reviews/logitech-g203-lightsync-mouse-review-basic-cutie",
+     "KitGuru (8,5/10), GamesRadar (via WebSearch, résumés seulement)"
     ]
    },
    "alternatives": [
@@ -608,28 +648,28 @@
      "nom": "Logitech G203 LIGHTSYNC (Noir), Cdiscount, vendeur tiers LIVORA TECH",
      "prix": 21.72,
      "port": null,
-     "site": "Cdiscount (enseigne Illicado), prix lu sur la page de recherche, vendeur marketplace tiers",
+     "site": "Cdiscount (enseigne Illicado), vendeur tiers LIVORA TECH, prix lu le 17/12 sur la page de recherche, non relu (403 le 18/12)",
      "url": "https://www.cdiscount.com/informatique/clavier-souris-webcam/souris-gamer-filaire-logitech-g-g203-noir/f-1070214-log5099206089167.html",
      "stock": "inconnu (fiche non ouverte)",
      "livraison_france": "Oui d'après la liste Cdiscount ; frais de port non vérifiés",
      "points_forts": "Atteint la cible d'environ 22 €, enseigne Illicado, note 4,5/5 (142 avis) sur la liste.",
      "points_faibles": "Vendeur tiers : fiche non relue, livraison et acceptation de la carte Illicado à confirmer avant achat.",
      "sources_tests": [
-      "Page de recherche Cdiscount « logitech g203 », lue le 17/12"
+      "Page de recherche Cdiscount « logitech g203 », lue le 17/12 ; 403 le 18/12"
      ]
     },
     {
-     "nom": "Logitech G203 LIGHTSYNC, Amazon.fr (vendu par Amazon, noir)",
+     "nom": "Logitech G203 LIGHTSYNC, Amazon.fr (fiche à retrouver)",
      "prix": null,
      "port": null,
      "site": "Amazon.fr (enseigne Illicado)",
-     "url": "https://www.amazon.fr/dp/B07GBZ4Q68",
+     "url": null,
      "stock": "inconnu",
      "livraison_france": "Oui",
      "points_forts": "Relevé non daté d'environ 21,26 € la veille (achatmoinscher via WebSearch), payable avec Illicado.",
-     "points_faibles": "Page renvoyée sans prix (anti-robot), ASIN à confirmer.",
+     "points_faibles": "La page B07GBZ4Q68 citée hier est en réalité une Logitech G502 (titre relu le 18/12) : bon ASIN de la G203 inconnu, prix non lu.",
      "sources_tests": [
-      "achatmoinscher.com (via WebSearch, veille)"
+      "Amazon.fr /dp/B07GBZ4Q68 relu le 18/12 (G502, pas G203) ; achatmoinscher via WebSearch le 16/12"
      ]
     },
     {
@@ -650,7 +690,7 @@
      "nom": "Logitech G G502 HERO, filaire, RGB, capteur HERO 25 600 dpi, 11 boutons",
      "prix": 39.95,
      "port": null,
-     "site": "LDLC (prix de la veille, non relu aujourd'hui)",
+     "site": "LDLC (prix du 16/12, non relu)",
      "url": "https://www.ldlc.com/fiche/PB00262343.html",
      "stock": "En stock (veille)",
      "livraison_france": "Oui",
@@ -661,19 +701,19 @@
      ]
     }
    ],
-   "compare_au_choix_actuel": "G203 confirmée à 29,95 € chez LDLC et Materiel.net (relu aujourd'hui), contre ~22 € visé. Cdiscount liste la noire à 21,72 € chez un vendeur tiers, ce qui atteindrait la cible et serait payable avec Illicado : à confirmer sur la fiche (stock, port, acceptation de la carte). Amazon.fr et Boulanger non vérifiables aujourd'hui.",
+   "compare_au_choix_actuel": "G203 confirmée à 29,95 € en stock chez LDLC et Materiel.net, contre ~22 € visé. Logitech France la vend aussi 29,99 € en bleu (WebSearch, non relu). La piste Cdiscount à 21,72 € (Illicado, vendeur tiers) n'a pas pu être relue aujourd'hui.",
    "avertissements": [
-    "Fnac : 403, page de maintenance (non contourné). Amazon.fr : page produit sans prix et recherche vide (anti-robot). Boulanger : connexion impossible.",
-    "Cdiscount : prix lu sur la page de recherche seulement (vendeur tiers LIVORA TECH), pas sur la fiche produit.",
-    "Comparateurs et Dealabs non retentés (refusés la veille). Les prix Amazon.fr et Boulanger viennent de la veille via WebSearch, non datés.",
-    "La G502 HERO vient de la veille."
+    "labonneconfig.fr, www.idealo.fr, www.ledenicheur.fr, www.comparateur-gamer.fr et www.dealabs.com : refusés par le réseau (connect_rejected), non contournés.",
+    "Cdiscount : 403 anti-robot. Fnac : 403. Boulanger : connexion impossible.",
+    "Amazon.fr : l'ASIN B07GBZ4Q68 renvoie une G502, pas la G203 ; le lien de la veille était faux.",
+    "Aucune vidéo YouTube trouvée par WebSearch ; tests écrits lus via résumés de recherche seulement. Les prix Boulanger et G502 viennent des jours précédents."
    ],
-   "verifie": "2026-12-17T06:10:00+00:00",
+   "verifie": "2026-12-18T05:45:09+00:00",
    "erreur": null
   },
   "alim": {
    "titre": "Alimentation",
-   "resume": "Oui, la Corsair CX750 suffit pour la RX 9070 XT Pulse (≈304 W, 2 × 8 broches, deux câbles PCIe séparés) avec le i5-14600KF (jusqu'à 181 W) : environ 545 W au pire pour tout le PC, sous les 750 W. À remplacer seulement si elle est ancienne ou bruyante. Si Hugo veut tout de même une 850 W Gold ATX 3.1, la Cooler Master MWE Gold 850 V3 est la moins chère lue : 89,95 € sur la fiche Materiel.net, relue aujourd'hui (un récapitulatif WebSearch évoque 84,99 € chez Grosbill, non confirmé car la fiche est bloquée).",
+   "resume": "Oui, la Corsair CX750 suffit pour une RX 9070 ou une RX 9070 XT avec le i5-14600KF : Corsair et MSI donnent 750 W comme recommandation pour une config de jeu standard avec la 9070 XT (850 W seulement en overclocking ou avec un processeur haut de gamme). Si Hugo veut une 850 W, la meilleure au meilleur prix relue aujourd'hui est la Seasonic G12 GM-850 semi-modulaire ATX 3.1 à 94,95 € (Materiel.net), 5 € de plus que les non-modulaires à 89,95 €.",
    "meilleur": {
     "nom": "Corsair CX750 gardée",
     "prix": 0,
@@ -682,13 +722,28 @@
     "url": "https://www.corsair.com/eu/en/explorer/diy-builder/power-supply-units/best-psu-for-amd-rx-9070-xt/",
     "stock": "sans objet",
     "livraison_france": "sans objet",
-    "points_forts": "750 W = minimum recommandé par AMD et Corsair pour la RX 9070 XT ; marge d'environ 200 W sur le pic estimé ; format ATX standard, entre dans le boîtier (180 mm max)",
-    "points_faibles": "ATX 2.4, pas de 12V-2x6 natif (inutile ici, la carte est en 2 × 8 broches) ; vérifier l'âge de l'unité",
+    "points_forts": "750 W = recommandation Corsair et MSI pour une RX 9070 XT en jeu ; la RX 9070 demande moins ; entre dans le boîtier (alim jusqu'à 180 mm)",
+    "points_faibles": "ATX 2.x : peu de marge face aux pics très brefs de la 9070 XT (MSI conseille ATX 3.1) ; utiliser deux câbles PCIe séparés ; âge de l'unité inconnu",
     "sources_tests": [
-     "Corsair, « Best PSU for AMD RX 9070 XT » (lu la veille précédente)"
+     "Corsair, « Best PSU for AMD RX 9070 XT » https://www.corsair.com/explorer/diy-builder/power-supply-units/best-psu-for-amd-rx-9070-xt/ (via WebSearch)",
+     "MSI, « Best PSU for AMD RX 9070 XT » https://www.msi.com/blog/best-psu-for-amd-rx-9070-xt (via WebSearch)"
     ]
    },
    "alternatives": [
+    {
+     "nom": "Seasonic G12 GM-850 (2024), 80+ Gold, semi-modulaire, ATX 3.1",
+     "prix": 94.95,
+     "port": null,
+     "site": "Materiel.net",
+     "url": "https://www.materiel.net/produit/202409020062.html",
+     "stock": "en stock (fiche lue)",
+     "livraison_france": "oui (site français)",
+     "points_forts": "meilleure 850 W au meilleur prix : semi-modulaire (câblage propre dans un aquarium) pour 5 € de plus que les non-modulaires ; marque réputée",
+     "points_faibles": "pas une enseigne Illicado ; inutile tant que la CX750 fonctionne",
+     "sources_tests": [
+      "Fiche Materiel.net lue en direct"
+     ]
+    },
     {
      "nom": "Cooler Master MWE Gold 850 V3 ATX 3.1 (non modulaire)",
      "prix": 89.95,
@@ -697,48 +752,34 @@
      "url": "https://www.materiel.net/produit/202511270025.html",
      "stock": "en stock (fiche lue)",
      "livraison_france": "oui (site français)",
-     "points_forts": "850 W 80+ Gold ATX 3.1 la moins chère confirmée sur fiche ; 12V-2x6 natif",
-     "points_faibles": "non modulaire, câblage moins propre dans un aquarium ; pas une enseigne Illicado",
+     "points_forts": "850 W Gold ATX 3.1 la moins chère (ex æquo), 12V-2x6 natif",
+     "points_faibles": "non modulaire ; pas une enseigne Illicado",
      "sources_tests": [
       "Fiche Materiel.net lue en direct"
      ]
     },
     {
-     "nom": "Cooler Master MWE Gold 850 V3 ATX 3.1 chez Grosbill",
-     "prix": 84.99,
+     "nom": "Seasonic G12 GC-850 (2024), 80+ Gold, non modulaire",
+     "prix": 89.95,
      "port": null,
-     "site": "Grosbill (prix vu via WebSearch, non confirmé)",
-     "url": "https://www.grosbill.com/cooler-master-atx-3-1-850w-155227",
-     "stock": "inconnu",
+     "site": "Materiel.net",
+     "url": "https://www.materiel.net/produit/202409020066.html",
+     "stock": "en stock (fiche lue)",
      "livraison_france": "oui (site français)",
-     "points_forts": "5 € de moins si le prix se confirme",
-     "points_faibles": "prix issu d'un récapitulatif de panier, fiche bloquée (403) ; pas une enseigne Illicado",
+     "points_forts": "même prix que la Cooler Master, marque Seasonic",
+     "points_faibles": "non modulaire ; pas une enseigne Illicado",
      "sources_tests": [
-      "WebSearch"
-     ]
-    },
-    {
-     "nom": "Fox Spirit HG 850 80+ Gold",
-     "prix": 112.49,
-     "port": null,
-     "site": "TopAchat (prix WebSearch, avec code BLASTER)",
-     "url": "https://www.topachat.com/",
-     "stock": "en stock (indexé)",
-     "livraison_france": "oui (site français)",
-     "points_forts": "marque française",
-     "points_faibles": "nettement plus chère ; code promo requis ; non relue",
-     "sources_tests": [
-      "WebSearch"
+      "Fiche Materiel.net lue en direct"
      ]
     }
    ],
-   "compare_au_choix_actuel": "Aucun achat nécessaire : la CX750 gardée coûte 0 €, alors qu'une 850 W Gold ATX 3.1 coûte au moins ~90 € sans gain pour cette config.",
+   "compare_au_choix_actuel": "Aucun achat nécessaire : la CX750 gardée coûte 0 €. Changement depuis hier : l'alternative 850 W conseillée passe à la Seasonic G12 GM-850 semi-modulaire (94,95 €) ; la Cooler Master MWE Gold 850 V3 reste à 89,95 € ; le prix Grosbill non confirmé et la Fox Spirit HG 850 (127,95 € aujourd'hui sur Materiel.net) sont retirés.",
    "avertissements": [
-    "Grosbill refuse les robots (403) : le prix de 84,99 € n'est pas confirmé.",
-    "Aucun de ces vendeurs (Materiel.net, Grosbill, TopAchat) n'est une enseigne Illicado.",
-    "L'âge de la CX750 d'Hugo n'est pas connu."
+    "Refusés par le réseau : labonneconfig.fr, www.comparateur-gamer.fr, www.ledenicheur.fr, www.idealo.fr, www.dealabs.com, www.rueducommerce.fr.",
+    "Pages Corsair et MSI lues seulement via le résumé WebSearch aujourd'hui.",
+    "Materiel.net n'est pas une enseigne Illicado ; l'âge de la CX750 d'Hugo n'est pas connu."
    ],
-   "verifie": "2026-12-17T05:56:00+00:00",
+   "verifie": "2026-12-18T05:45:46+00:00",
    "erreur": null
   }
  }
