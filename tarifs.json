@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:43:28Z",
+ "updated": "2026-12-18T13:59:12Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,8 +7,8 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 11,
-     "nb_stock": 7,
+     "nb": 10,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
       "prix": 896.0,
@@ -60,7 +60,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 16,
+     "nb_stock": 15,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -72,12 +72,12 @@
      "site": "LDLC",
      "lu": true,
      "erreur": null,
-     "nb": 14,
-     "nb_stock": 9,
+     "nb": 15,
+     "nb_stock": 11,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 1119.95,
-      "url": "https://www.ldlc.com/fiche/PB00671172.html"
+      "nom": "MSI GeForce RTX 5070 12G VENTUS 2X OC White - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 939.95,
+      "url": "https://www.ldlc.com/fiche/PB00668552.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -85,7 +85,7 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 14,
+     "nb": 15,
      "nb_stock": 2,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 AERO OC 12G",
@@ -272,11 +272,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 5,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5070 Ti X3 OC, Carte graphique",
-      "prix": 1430.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5070-Ti-X3-OC-Carte-graphique/html/product/100115823"
+      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
+      "prix": 1571.0,
+      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
      },
      "moins_cher_hors_stock": null
     },
@@ -324,7 +324,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 14,
+     "nb_stock": 13,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
       "prix": 2050.0,
@@ -380,7 +380,7 @@
      "lu": true,
      "erreur": null,
      "nb": 9,
-     "nb_stock": 8,
+     "nb_stock": 7,
      "meilleur": {
       "nom": "SAPPHIRE Radeon RX 9060 XT PULSE 16 Go OC, Carte graphique",
       "prix": 835.0,
@@ -406,7 +406,7 @@
      "lu": true,
      "erreur": null,
      "nb": 4,
-     "nb_stock": 1,
+     "nb_stock": 2,
      "meilleur": {
       "nom": "Asus Prime Radeon RX 9060 XT 16G GDDR6 OC Edition",
       "prix": 1016.45,
