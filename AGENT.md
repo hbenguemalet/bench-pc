@@ -38,6 +38,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 ## Méthode (rapide)
 1. **Lancer les missions en parallèle** avec des sous-agents (outil Agent, un par mission ou par groupe de 2-3 petites missions). Chaque sous-agent reçoit la configuration, les règles et le format d'une mission, et renvoie l'objet JSON de sa mission. La session principale assemble, contrôle la cohérence (compatibilités entre pièces) et calcule le panier.
 2. **Comparateurs d'abord** : `labonneconfig.fr`, `gpuprix.com`, `www.idealo.fr`, `www.ledenicheur.fr`, `www.comparateur-gamer.fr` (une page = tous les marchands, y compris Cdiscount, Fnac, Boulanger et les sites allemands). Puis `www.dealabs.com` pour les promos actives.
+   **Occasion et reconditionné aussi** (demandé par Hugo le 18/12) : `www.leboncoin.fr`, `www.ebay.fr`, `www.backmarket.fr`, `fr.shopping.rakuten.com`, `www.vinted.fr`, `www.amazon.fr` (Seconde main / Amazon Warehouse), `www.ldlc.com` (reconditionnés). Chercher surtout pour la carte graphique, l'écran, le boîtier et le ventirad. Si un de ces sites est refusé par le réseau ou un anti-robot, le noter dans `avertissements` et chercher les annonces indexées avec WebSearch (sans contourner).
 3. **Tests** : `www.rtings.com`, `www.lesnumeriques.com`, `www.ginjfo.com`, `www.techpowerup.com`, guides TopAchat.
    **YouTube aussi** (benchs en jeu, surtout pour la carte graphique, le ventirad avec un 14600K, le boîtier) : chaînes Hardware Unboxed, Gamers Nexus, Daniel Owen, Gamers Nexus Thermals ; en français Cowcotland, Les Numériques, Mathieu Hardware, Frandroid. Les trouver avec WebSearch (`www.youtube.com` est autorisé, mais ses pages sont lourdes en JavaScript : lire surtout titre, description et chiffres cités par la recherche). Citer chaque vidéo dans `sources_tests` sous la forme « YouTube, chaîne, titre (date) » avec le lien ; ne jamais inventer un chiffre vu en vidéo et dire si seuls le titre et la description ont été lus.
 4. **Vérification** du meilleur choix sur la fiche marchand quand elle se lit : Amazon.fr via `/dp/ASIN`, LDLC, Alternate.fr, TopAchat, Grosbill, Materiel.net. `tarifs.json` contient les prix des cartes graphiques relevés toutes les heures. WebSearch voit aussi les prix indexés des sites bloqués.
@@ -46,6 +47,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 ## Règles
 - Chercher large : France (Amazon.fr, LDLC, Materiel.net, Alternate.fr, TopAchat, Grosbill, Cdiscount, Fnac, Boulanger, Darty, Rue du Commerce) et étranger livrant en France (Amazon.de, Alternate.de, Mindfactory, Caseking, Galaxus, Alza…).
 - Un prix ne compte que s'il a été lu (fiche ou comparateur récent), pour un produit neuf, en stock et livrable en France. **Ne jamais inventer** : sinon `null` ou « inconnu ».
+- **Occasion** : les offres d'occasion ou reconditionnées vont dans `occasions` (0 à 3 par mission), jamais dans `meilleur`, `alternatives` ni le panier. Une annonce compte seulement si elle a été lue (ou vue indexée par WebSearch, à dire dans `remarque`), qu'elle date de moins de 7 jours et qu'elle est livrable en France ou remise en main propre (préciser la ville). Indiquer `etat` (« occasion », « reconditionné », « comme neuf »…), `vendeur` (particulier, pro, note si visible), `garantie` (« aucune », « 12 mois Back Market »…). Ne retenir que ce qui coûte au moins 15 % de moins que le meilleur neuf. Le dire dans `resume`, et dans le `conseil` du panier si l'économie est grosse (plus de 100 € sur la carte graphique par exemple), avec les risques (pas de garantie, carte minée, arnaque : paiement sécurisé uniquement).
 - Citer les tests utilisés dans `sources_tests`.
 
 ## Panier (`panier` dans `agent.json`)
@@ -67,6 +69,7 @@ Assembler le meilleur choix de chaque mission (hors `alim` si la CX750 suffit) :
       "resume": "Deux ou trois phrases : le verdict.",
       "meilleur": {"nom": "", "prix": 0, "port": null, "site": "", "url": "https://…", "stock": "", "livraison_france": "", "points_forts": "", "points_faibles": "", "sources_tests": [""]},
       "alternatives": [ {"…": "même format que meilleur, 2 à 4 entrées"} ],
+      "occasions": [ {"nom": "", "prix": 0, "port": null, "site": "Leboncoin", "url": "https://…", "etat": "occasion", "vendeur": "particulier, Lyon", "garantie": "aucune", "remarque": ""} ],
       "compare_au_choix_actuel": "",
       "avertissements": [""],
       "verifie": "2026-12-15T05:43:00+00:00",
