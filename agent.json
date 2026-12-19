@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:48:20+00:00",
+ "updated": "2026-12-19T07:40:34+00:00",
  "source": "session Claude Code (sans clé API)",
  "ordre": [
   "gpu",
@@ -57,13 +57,6 @@
     "illicado": false
    },
    {
-    "mission": "clavier",
-    "nom": "Mars Gaming MK-Master (TKL, hot-swap, AZERTY)",
-    "prix": 77.95,
-    "site": "LDLC",
-    "illicado": false
-   },
-   {
     "mission": "souris",
     "nom": "Logitech G203 LIGHTSYNC noir",
     "prix": 29.95,
@@ -71,9 +64,9 @@
     "illicado": false
    }
   ],
-  "total": 1580.74,
+  "total": 1502.79,
   "illicado_utilise": 0.0,
-  "reste_a_payer": 1580.74,
+  "reste_a_payer": 1502.79,
   "conseil": "Pour l'écran, regarde l'AOC Q27G42ZE (240 Hz, testé) à 168,98 € chez Électro Dépôt : moins cher que le Fox Spirit et payable en partie avec la carte Illicado (livraison ou retrait à vérifier) ; l'Acer à 129,95 € reste en rupture. Attends pour la RX 9070 XT (1 145 €, inchangée) et garde la carte Illicado pour l'AG400 chez Darty ou l'écran."
  },
  "missions": {
@@ -998,125 +991,24 @@
   },
   "clavier": {
    "titre": "Clavier",
-   "resume": "Le Mars Gaming MK-Master (noir) reste le choix : 77,95 € chez LDLC, en stock (fiche relue le 19/12), TKL filaire AZERTY hot-swap RGB. Le Spirit of Gamer Xpert K450 TKL AZERTY hot-swap RGB reste à 37,75 € en stock chez LDLC (relu), moitié prix mais sans test. Piste Illicado nouvelle mais non vérifiée : The G-Lab Keyz Elite 400 WB (AZERTY, hot-swap, sans fil) à 69,99 € sur Amazon.fr d'après un deal Dealabs vu via WebSearch ; rien de moins cher en AZERTY à l'étranger (offres mydealz.de en QWERTZ, chollometro.com en QWERTY espagnol).",
+   "resume": "Déjà acheté par Hugo le 19/12 : Logitech G512 Carbon avec switchs GX Blue (clicky) à 80 €. Plus de recherche pour le clavier.",
    "meilleur": {
-    "nom": "Mars Gaming MK-Master (Noir), TKL filaire, switchs HAIMU Red linéaires, hot-swap, RGB, AZERTY",
-    "prix": 77.95,
+    "nom": "Logitech G512 Carbon (switchs GX Blue)",
+    "prix": 80,
     "port": null,
-    "site": "LDLC (pas une enseigne Illicado)",
-    "url": "https://www.ldlc.com/fiche/PB00760913.html",
-    "stock": "En stock (schema InStock sur la fiche LDLC relue le 19/12)",
-    "livraison_france": "Oui",
-    "points_forts": "AZERTY, hot-swap sans soudure (4 switchs de rechange et extracteurs fournis d'après les fiches), format TKL, RGB, 6 touches LCD, prix stable depuis quatre jours.",
-    "points_faibles": "Aucun test indépendant trouvé. Marque d'entrée de gamme, pas de pavé numérique. Vendeur non Illicado, donc la carte de 137 € ne peut pas le payer.",
-    "sources_tests": [
-     "Fiche LDLC PB00760913 (caractéristiques, prix et stock, relue le 19/12)",
-     "Fiche TopAchat in20032953 (Mk-Master noir AZERTY, vue via WebSearch, non relue)",
-     "Aucun test indépendant ni vidéo YouTube trouvés par WebSearch (18 et 19/12)"
-    ]
+    "site": "déjà acheté par Hugo",
+    "url": "",
+    "stock": "acheté",
+    "livraison_france": "",
+    "points_forts": "Mécanique, RGB LIGHTSYNC, plaque en aluminium, port USB passe-câble",
+    "points_faibles": "Pas hot-swap ; switchs Blue bruyants",
+    "sources_tests": []
    },
-   "alternatives": [
-    {
-     "nom": "Spirit of Gamer Xpert K450 (Noir), TKL, AZERTY, hot-swap, RGB",
-     "prix": 37.75,
-     "port": null,
-     "site": "LDLC 37,75 € (fiche relue le 19/12, en stock) ; TopAchat 37,99 € le 18/12. Aucun n'est une enseigne Illicado",
-     "url": "https://www.ldlc.com/fiche/PB00764954.html",
-     "stock": "En stock chez LDLC (relu le 19/12)",
-     "livraison_france": "Oui",
-     "points_forts": "Moins de la moitié du prix du MK-Master pour un TKL hot-swap AZERTY RGB.",
-     "points_faibles": "Marque d'entrée de gamme, aucun test trouvé, qualité des switchs non vérifiée. Vendeur non Illicado.",
-     "sources_tests": [
-      "Fiches LDLC PB00764954 (relue le 19/12) et TopAchat in20033409 (18/12)",
-      "Clubic, Test SOG Xpert-K500 (modèle voisin, pas le K450) : https://www.clubic.com/test-produit/article-864390-1-cours-test-sog-xpert-k500.html"
-     ]
-    },
-    {
-     "nom": "The G-Lab Keyz Elite 400 WB, 96 %, sans fil, switchs linéaires hot-swap, RGB, AZERTY",
-     "prix": null,
-     "port": null,
-     "site": "Amazon.fr (enseigne Illicado) : 69,99 € selon un deal Dealabs non daté vu via WebSearch le 19/12, fiche non lue ; LDLC 99,95 € (indexé)",
-     "url": "https://www.dealabs.com/bons-plans/the-g-lab-keys-elite-400-wb-3481802",
-     "stock": "inconnu",
-     "livraison_france": "Oui (Amazon.fr)",
-     "points_forts": "Seule piste hot-swap AZERTY RGB payable avec la carte Illicado repérée aujourd'hui, livraison gratuite d'après le deal.",
-     "points_faibles": "Prix et stock non vérifiés (Dealabs refusé par le réseau, fiche Amazon non identifiée), sans fil donc plus cher, aucun test lu.",
-     "sources_tests": [
-      "Dealabs deal 3481802 via WebSearch (19/12, non daté)"
-     ]
-    },
-    {
-     "nom": "Royal Kludge R75 AZERTY (75 %, filaire, hot-swap, RGB)",
-     "prix": null,
-     "port": null,
-     "site": "Cdiscount (vendeur tiers, filaire, 45,99 à 49,99 € selon des deals Dealabs probablement expirés) et Amazon.fr (version sans fil, environ 73 €), via WebSearch, non relus",
-     "url": "https://www.dealabs.com/bons-plans/royal-kludge-r75-clavier-tkl-hot-swap-qmkviapbt-keycapsk-silver-switchfr-azerty-3406185",
-     "stock": "inconnu",
-     "livraison_france": "Oui d'après le deal Dealabs",
-     "points_forts": "Piste hot-swap AZERTY payable chez des enseignes Illicado, si le vendeur tiers l'accepte.",
-     "points_faibles": "Prix actuel non lu, deals non datés, vendeurs tiers. Aucun test trouvé.",
-     "sources_tests": [
-      "Dealabs via WebSearch le 18/12 (deals non datés, probablement expirés)"
-     ]
-    },
-    {
-     "nom": "The G-Lab Keyz Titanium HE Magnétique (Noir), switchs magnétiques Hall Effect hot-swap, RGB, AZERTY, pavé numérique",
-     "prix": 59.95,
-     "port": null,
-     "site": "LDLC (fiche relue le 19/12)",
-     "url": "https://www.ldlc.com/fiche/PB00745961.html",
-     "stock": "En stock (schema InStock, relu le 19/12)",
-     "livraison_france": "Oui",
-     "points_forts": "Switchs magnétiques à point d'activation réglable, hot-swap, AZERTY, pavé numérique.",
-     "points_faibles": "Switchs magnétiques et non mécaniques classiques. Aucun test lu. Vendeur non Illicado.",
-     "sources_tests": [
-      "Fiche LDLC PB00745961 (relue le 19/12)"
-     ]
-    },
-    {
-     "nom": "Mars Gaming MKMINIPRO Brown Switch (Blanc), 60 %, hot-swap, RGB, AZERTY",
-     "prix": 32.95,
-     "port": null,
-     "site": "LDLC (fiche relue le 19/12) ; TopAchat 39,99 € (indexé, non relu)",
-     "url": "https://www.ldlc.com/fiche/PB00653103.html",
-     "stock": "En stock (schema InStock, relu le 19/12)",
-     "livraison_france": "Oui",
-     "points_forts": "Très bon marché, hot-swap AZERTY RGB.",
-     "points_faibles": "Format 60 % sans flèches ni touches F, coloris blanc, aucun test. Vendeur non Illicado.",
-     "sources_tests": [
-      "Fiche LDLC PB00653103 (relue le 19/12 ; la fiche affiche désormais la version Brown Switch blanche)"
-     ]
-    }
-   ],
-   "compare_au_choix_actuel": "Rien de changé : MK-Master 77,95 € et K450 37,75 €, relus en stock chez LDLC le 19/12 ; G-Lab Keyz Titanium HE 59,95 € et MKMINIPRO 32,95 € (version blanche Brown) en stock. Nouvelle piste Illicado non vérifiée : G-Lab Keyz Elite 400 WB à 69,99 € sur Amazon.fr (deal Dealabs via WebSearch).",
-   "avertissements": [
-    "labonneconfig.fr, gpuprix.com, www.idealo.fr, www.ledenicheur.fr, www.comparateur-gamer.fr et www.dealabs.com : refusés par le réseau (connect_rejected), non contournés ; Dealabs vu seulement via WebSearch.",
-    "Cdiscount : 403 anti-robot (non contourné). Boulanger, Fnac, Électro Dépôt non relus. Fiche Amazon.fr du G-Lab Elite 400 WB non identifiée.",
-    "mydealz.de et chollometro.com lus le 19/12 ; amazon.de non autorisé, geizhals.de, caseking.de, mindfactory.de 403 la veille (non retentés).",
-    "Aucun test indépendant ni vidéo YouTube trouvés pour le MK-Master ou le K450.",
-    "Les claviers vendus en Allemagne ou en Espagne ne sont pas AZERTY : ne pas les acheter sans le vouloir."
-   ],
-   "verifie": "2026-12-19T05:45:38+00:00",
-   "erreur": null,
-   "etranger": [
-    {
-     "nom": "Sharkoon Skiller SGK50 S4 Gen2 (60 %, Gateron Yellow, hot-swap, RGB, QMK/VIA, noir) — disposition QWERTZ allemande, PAS AZERTY",
-     "prix": 34.99,
-     "port": null,
-     "pays": "DE",
-     "site": "Amazon.de (bon plan mydealz.de du 30/11, non expiré à la lecture du 19/12 ; fiche Amazon.de non lue : refusée par le réseau)",
-     "url": "https://www.mydealz.de/deals/sharkoon-skiller-sgk50-s4-gen2-gaming-tastatur-60-gateron-yellow-hot-swap-rgb-qmkvia-de-layout-schwarz-2886318",
-     "stock": "inconnu",
-     "livraison_france": "Amazon.de livre en France, frais non vérifiés",
-     "points_forts": "Hot-swap RGB bon marché, QMK/VIA.",
-     "points_faibles": "QWERTZ allemand (touches à réétiqueter ou keycaps AZERTY à acheter), format 60 % sans flèches ni touches F, prix non relu sur la fiche, port vers la France inconnu.",
-     "sources_tests": [
-      "mydealz.de, recherche « hot-swap tastatur », lue le 19/12"
-     ]
-    }
-   ],
-   "etranger_resume": "Pas moins cher en AZERTY à l'étranger : les offres hot-swap RGB d'Allemagne (mydealz.de : Sharkoon SGK50 S4 34,99 €, Akko 5087S 29,99 €) sont en QWERTZ et celles d'Espagne (chollometro.com) en QWERTY espagnol, donc pas AZERTY ; port vers la France non vérifié.",
-   "occasions": []
+   "alternatives": [],
+   "compare_au_choix_actuel": "Acheté : remplace la recherche d'un clavier hot-swap.",
+   "avertissements": [],
+   "verifie": "2026-12-19T07:40:34+00:00",
+   "erreur": null
   },
   "souris": {
    "titre": "Souris",

@@ -82,7 +82,7 @@ function vConfig(){
   var pa=agOn()&&AG.panier;
   return '<h2>Ce que j\'ai</h2><p class="sub">'+(C.ma.length-chg)+' pièces à garder, '+chg+' à changer.'+(pa?' '+agStamp()+' : panier à '+eur(pa.total||0)+'.':'')+'</p><div class="grid g2">'+C.ma.map(function(c){var m=agM(MA2AG[c.id]),o=m&&m.meilleur;
     var note=o?'<p style="color:var(--fg)"><span class="pill good">Agent IA</span> '+(c.id==="screen"?'Écran principal : ':c.id==="psu"?'':'Remplacé par ')+'<b>'+esc(o.nom)+'</b>'+(o.prix?' · '+eur(o.prix)+' ('+esc(o.site)+')':o.prix==null?' · prix non lu ('+esc(o.site)+')':'')+'</p><p class="mute small">'+esc(m.compare_au_choix_actuel||m.resume)+'</p>':'<p style="color:var(--fg)">'+c.note+'</p>';
-    return '<div class="card cfg"><div class="top"><h3>'+c.nom+'</h3><span class="pill '+c.statut+'">'+(c.statut==="garde"?"Je garde":"À changer")+'</span></div><b>'+c.val+'</b><p>'+c.detail+'</p>'+note+'</div>'}).join("")+'</div>'}
+    return '<div class="card cfg"><div class="top"><h3>'+c.nom+'</h3><span class="pill '+c.statut+'">'+(c.statut==="garde"?"Je garde":c.statut==="achete"?"Acheté":"À changer")+'</span></div><b>'+c.val+'</b><p>'+c.detail+'</p>'+note+'</div>'}).join("")+'</div>'}
 
 /* ===== Objectif ===== */
 function vObjectif(){if(agOn()&&AG.panier)return vObjectifAg()+'<h2 style="margin-top:30px;font-size:20px">Simuler une autre carte</h2><p class="sub">Ancien calcul : paliers du document et relevé horaire des prix.</p>'+vObjectifDoc(true);return vObjectifDoc(false)}

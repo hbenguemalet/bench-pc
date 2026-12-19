@@ -20,7 +20,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 | ventirad | DeepCool AG400 Digital Plus, 152,7 mm, 35 € Darty en magasin (fiche : https://www.darty.com/nav/achat/informatique/composant_informatique/ventilateur_processeur/deepcool_ag400_digital_plus.html) |
 | pate | à choisir (~10 €) |
 | ecran | MSI MAG 274QF X24 (27", 1440p, 240 Hz), 169,90 € Grosbill |
-| clavier | mécanique hot-swap RGB, AZERTY de préférence |
+| clavier | **Acheté par Hugo le 19/12** : Logitech G512 Carbon, switchs GX Blue, 80 €. Ne plus chercher |
 | souris | filaire RGB, valeur sûre (Logitech G203 à ~22 €) |
 | alim | Corsair CX750 gardée : à remplacer seulement si la carte recommandée demande plus de 750 W |
 
@@ -31,7 +31,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 - `ventirad` — **Ventirad (carte Illicado)** : LGA1700, hauteur compatible avec le boîtier recommandé, refroidit un 14600KF d'après des tests, payable avec Illicado.
 - `pate` — **Pâte thermique** : bon rapport qualité/prix (souvent fournie avec le ventirad : le dire).
 - `ecran` — **Écran 27" 1440p** : 165 Hz minimum, 180 à 240 Hz idéal, IPS rapide ou OLED si le prix le justifie.
-- `clavier` — **Clavier** : mécanique hot-swap RGB, AZERTY si possible.
+- `clavier` — **Clavier** : déjà acheté (Logitech G512 Carbon GX Blue, 80 €). Ne plus chercher : recopier la mission précédente telle quelle (sans sous-agent) et ne pas mettre le clavier dans le panier.
 - `souris` — **Souris** : RGB, bon capteur, prix bas.
 - `alim` — **Alimentation** : dire si la CX750 suffit pour la carte recommandée ; sinon la meilleure alim 850 W au meilleur prix.
 
