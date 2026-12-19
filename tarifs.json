@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:11:06Z",
+ "updated": "2026-12-19T14:17:25Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 11,
+     "nb": 10,
      "nb_stock": 6,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -60,7 +60,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 16,
+     "nb_stock": 15,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -616,7 +616,7 @@
      "lu": true,
      "erreur": null,
      "nb": 30,
-     "nb_stock": 14,
+     "nb_stock": 13,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5090 ARCTICSTORM AIO, Carte graphique",
       "prix": 8117.0,
