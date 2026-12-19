@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:17:25Z",
+ "updated": "2026-12-19T18:37:49Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -616,7 +616,7 @@
      "lu": true,
      "erreur": null,
      "nb": 30,
-     "nb_stock": 13,
+     "nb_stock": 14,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5090 ARCTICSTORM AIO, Carte graphique",
       "prix": 8117.0,
