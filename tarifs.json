@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:29:41Z",
+ "updated": "2026-12-20T18:35:16Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -27,7 +27,8 @@
       "prix": 1044.95,
       "url": "https://www.ldlc.com/fiche/PB00761500.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -79,7 +80,8 @@
       "prix": 1119.95,
       "url": "https://www.ldlc.com/fiche/PB00671172.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -123,7 +125,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -163,7 +166,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -203,7 +207,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -243,7 +248,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -272,7 +278,7 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
       "prix": 1571.0,
@@ -291,7 +297,8 @@
       "prix": 1739.95,
       "url": "https://www.ldlc.com/fiche/PB00666549.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -324,7 +331,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 13,
+     "nb_stock": 12,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
       "prix": 2050.0,
@@ -343,7 +350,8 @@
       "prix": 2229.95,
       "url": "https://www.ldlc.com/fiche/PB00753812.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -399,7 +407,8 @@
       "prix": 949.95,
       "url": "https://www.ldlc.com/fiche/PB00686779.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -451,7 +460,8 @@
       "prix": 1199.95,
       "url": "https://www.ldlc.com/fiche/PB00671036.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -503,7 +513,8 @@
       "prix": 1449.95,
       "url": "https://www.ldlc.com/fiche/PB00671204.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -547,7 +558,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -587,7 +599,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -635,7 +648,8 @@
       "prix": 8454.95,
       "url": "https://www.ldlc.com/fiche/PB00764942.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
