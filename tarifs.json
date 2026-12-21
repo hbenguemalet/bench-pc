@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:13:56Z",
+ "updated": "2026-12-21T19:11:55Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -46,10 +46,14 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 0,
+     "nb": 5,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": {
+      "nom": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
+      "prix": 969.99,
+      "url": "https://www.grosbill.com/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-152615"
+     }
     }
    ]
   },
@@ -60,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 15,
+     "nb_stock": 16,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -73,7 +77,7 @@
      "lu": true,
      "erreur": null,
      "nb": 14,
-     "nb_stock": 10,
+     "nb_stock": 9,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 1119.95,
@@ -98,10 +102,14 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 0,
+     "nb": 16,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": {
+      "nom": "Asus T1 GeForce RTX 5070 12GB GDDR7 OC Edition",
+      "prix": 979.99,
+      "url": "https://www.grosbill.com/asus-t1-geforce-rtx-5070-12gb-gddr7-oc-edition-168229"
+     }
     }
    ]
   },
@@ -272,11 +280,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
-      "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
-      "prix": 1530.0,
-      "url": "https://www.alternate.fr/PNY/GeForce-RTX-5070-Ti-OC-Carte-graphique/html/product/100115968"
+      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
+      "prix": 1571.0,
+      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
      },
      "moins_cher_hors_stock": null
     },
@@ -310,10 +318,14 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 0,
+     "nb": 12,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": {
+      "nom": "Asus PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition",
+      "prix": 1649.9,
+      "url": "https://www.grosbill.com/asus-prime-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-150479"
+     }
     }
    ]
   },
@@ -324,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 13,
+     "nb_stock": 12,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
       "prix": 2050.0,
@@ -395,9 +407,9 @@
      "nb": 11,
      "nb_stock": 11,
      "meilleur": {
-      "nom": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB - 16 Go GDDR6 - HDMI/Dual-DisplayPort - PCI Express ",
-      "prix": 949.95,
-      "url": "https://www.ldlc.com/fiche/PB00686779.html"
+      "nom": "ASUS Prime Radeon RX 9060 XT OC Edition 16GB GDDR6 - 16 Go GDDR6 - HDMI/Dual-DisplayPort - PCI Express ",
+      "prix": 1016.45,
+      "url": "https://www.ldlc.com/fiche/PB00753116.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -435,7 +447,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 5,
+     "nb": 4,
      "nb_stock": 3,
      "meilleur": {
       "nom": "ASUS PRIME Radeon RX 9070 OC, Carte graphique",
