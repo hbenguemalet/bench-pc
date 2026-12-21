@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:17:00Z",
+ "updated": "2026-12-21T09:13:56Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -272,11 +272,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
-      "prix": 1571.0,
-      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
+      "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
+      "prix": 1530.0,
+      "url": "https://www.alternate.fr/PNY/GeForce-RTX-5070-Ti-OC-Carte-graphique/html/product/100115968"
      },
      "moins_cher_hors_stock": null
     },
@@ -362,13 +362,13 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 4,
+     "nb": 21,
      "nb_stock": 0,
      "meilleur": null,
      "moins_cher_hors_stock": {
-      "nom": "Gigabyte AORUS GeForce RTX 5080 MASTER 16G",
-      "prix": 250.0,
-      "url": "https://www.grosbill.com/gigabyte-aorus-geforce-rtx-5080-master-16g-150379"
+      "nom": "Asus TUF Gaming GeForce RTX 5080 16GB GDDR7 OC Edition",
+      "prix": 1829.9,
+      "url": "https://www.grosbill.com/asus-tuf-gaming-geforce-rtx-5080-16gb-gddr7-oc-edition-149590"
      }
     }
    ]
@@ -418,10 +418,14 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 0,
+     "nb": 3,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": {
+      "nom": "Gigabyte Radeon 9060 XT GAMING OC Ice 16Go V1 Blanc",
+      "prix": 989.99,
+      "url": "https://www.grosbill.com/gigabyte-radeon-9060-xt-gaming-oc-ice-16go-v1-blanc-169567"
+     }
     }
    ]
   },
@@ -470,9 +474,13 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 0,
-     "nb_stock": 0,
-     "meilleur": null,
+     "nb": 6,
+     "nb_stock": 1,
+     "meilleur": {
+      "nom": "SUNBLASTER - R7-8700F/RX9070/32Go/1To",
+      "prix": 2229.99,
+      "url": "https://www.grosbill.com/sunblaster-165932"
+     },
      "moins_cher_hors_stock": null
     }
    ]
@@ -522,10 +530,14 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 0,
+     "nb": 11,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": {
+      "nom": "Sapphire Pulse Radeon RX 9070 XT GAMING 16GB",
+      "prix": 1249.99,
+      "url": "https://www.grosbill.com/sapphire-pulse-radeon-rx-9070-xt-gaming-16gb-150015"
+     }
     }
    ]
   },
