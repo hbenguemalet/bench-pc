@@ -6,7 +6,7 @@ L'agent n'écrit que `agent.json` : il ne modifie jamais `data.js`, `config.js`,
 
 ## Configuration du PC (on garde)
 - Intel Core i5-14600KF (LGA1700, jusqu'à 181 W), carte mère B760 ATX (BIOS à jour), 2×16 Go DDR5-6000 CL36, SSD Crucial P310 1 To.
-- Alimentation Corsair CX750 (750 W) : suffit jusqu'à une RX 9070 XT ou une RTX 5070 Ti, pas au-delà.
+- Alimentation Corsair CX750 (750 W, achetée neuve en septembre 2026) : suffit jusqu'à une RX 9070 XT ou une RTX 5070 Ti, pas au-delà.
 - Écran secondaire : MSI G2442C (24", 1080p). Carte actuelle : GTX 1070.
 - Objectif : jouer en 1440p très haute fréquence, 4K possible avec upscaling. Hugo aime le RGB et les boîtiers vitrés type aquarium.
 - Carte cadeau **Illicado de 137 €**, utilisable en ligne chez Amazon.fr, Boulanger, Cdiscount, Fnac, Électro Dépôt (Darty en magasin). Vérifier la liste sur www.illicado.com.
