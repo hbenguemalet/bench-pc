@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:31:21Z",
+ "updated": "2026-12-21T02:17:00Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -272,7 +272,7 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
       "prix": 1571.0,
