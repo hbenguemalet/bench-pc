@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:55:56Z",
+ "updated": "2026-12-22T22:07:06Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 11,
+     "nb_stock": 12,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
       "prix": 2080.0,
@@ -349,7 +349,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 18,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 2229.95,
