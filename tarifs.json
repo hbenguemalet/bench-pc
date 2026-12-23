@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:21:20Z",
+ "updated": "2026-12-23T17:56:57Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,8 +7,8 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 10,
-     "nb_stock": 5,
+     "nb": 14,
+     "nb_stock": 4,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
       "prix": 896.0,
@@ -27,8 +27,7 @@
       "prix": 1044.95,
       "url": "https://www.ldlc.com/fiche/PB00761500.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -48,13 +47,13 @@
      "lu": true,
      "erreur": null,
      "nb": 5,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
-      "nom": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
-      "prix": 969.99,
-      "url": "https://www.grosbill.com/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-152615"
-     }
+     "nb_stock": 4,
+     "meilleur": {
+      "nom": "Gigabyte GeForce RTX 5060 Ti WINDFORCE MAX OC 16Go",
+      "prix": 999.9,
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16go-171332"
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },
@@ -65,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 18,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -78,14 +77,13 @@
      "lu": true,
      "erreur": null,
      "nb": 14,
-     "nb_stock": 9,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 1119.95,
       "url": "https://www.ldlc.com/fiche/PB00671172.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -105,13 +103,13 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
-      "nom": "Asus T1 GeForce RTX 5070 12GB GDDR7 OC Edition",
-      "prix": 979.99,
-      "url": "https://www.grosbill.com/asus-t1-geforce-rtx-5070-12gb-gddr7-oc-edition-168229"
-     }
+     "nb_stock": 8,
+     "meilleur": {
+      "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
+      "prix": 1049.99,
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-151718"
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },
@@ -133,8 +131,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -174,8 +171,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -215,8 +211,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -256,8 +251,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -286,11 +280,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
-      "prix": 1571.0,
-      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
+      "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
+      "prix": 1530.0,
+      "url": "https://www.alternate.fr/PNY/GeForce-RTX-5070-Ti-OC-Carte-graphique/html/product/100115968"
      },
      "moins_cher_hors_stock": null
     },
@@ -305,8 +299,7 @@
       "prix": 1699.95,
       "url": "https://www.ldlc.com/fiche/PB00666550.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -326,13 +319,13 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
-      "nom": "Asus PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition",
-      "prix": 1649.9,
-      "url": "https://www.grosbill.com/asus-prime-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-150479"
-     }
+     "nb_stock": 6,
+     "meilleur": {
+      "nom": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G",
+      "prix": 1649.99,
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16g-151249"
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },
@@ -343,11 +336,11 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 12,
+     "nb_stock": 11,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
-      "prix": 2050.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
+      "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
+      "prix": 2080.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Carte-graphique/html/product/100109388"
      },
      "moins_cher_hors_stock": null
     },
@@ -362,8 +355,7 @@
       "prix": 2229.95,
       "url": "https://www.ldlc.com/fiche/PB00753812.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -383,13 +375,13 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
-      "nom": "Asus TUF Gaming GeForce RTX 5080 16GB GDDR7 OC Edition",
-      "prix": 1829.9,
-      "url": "https://www.grosbill.com/asus-tuf-gaming-geforce-rtx-5080-16gb-gddr7-oc-edition-149590"
-     }
+     "nb_stock": 7,
+     "meilleur": {
+      "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC SFF 16G V2",
+      "prix": 2179.9,
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5080-windforce-oc-sff-16g-v2-169928"
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },
@@ -400,11 +392,11 @@
      "lu": true,
      "erreur": null,
      "nb": 9,
-     "nb_stock": 7,
+     "nb_stock": 6,
      "meilleur": {
-      "nom": "SAPPHIRE Radeon RX 9060 XT PULSE 16 Go OC, Carte graphique",
-      "prix": 835.0,
-      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9060-XT-PULSE-16-Go-OC-Carte-graphique/html/product/100132222"
+      "nom": "ASUS DUAL Radeon RX 9060 XT 16 Go, Carte graphique",
+      "prix": 881.0,
+      "url": "https://www.alternate.fr/ASUS/DUAL-Radeon-RX-9060-XT-16-Go-Carte-graphique/html/product/100148029"
      },
      "moins_cher_hors_stock": null
     },
@@ -419,8 +411,7 @@
       "prix": 1069.95,
       "url": "https://www.ldlc.com/fiche/PB00686779.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -440,13 +431,13 @@
      "lu": true,
      "erreur": null,
      "nb": 3,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
+     "nb_stock": 2,
+     "meilleur": {
       "nom": "Gigabyte Radeon 9060 XT GAMING OC Ice 16Go V1 Blanc",
       "prix": 989.99,
       "url": "https://www.grosbill.com/gigabyte-radeon-9060-xt-gaming-oc-ice-16go-v1-blanc-169567"
-     }
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },
@@ -457,7 +448,7 @@
      "lu": true,
      "erreur": null,
      "nb": 4,
-     "nb_stock": 3,
+     "nb_stock": 2,
      "meilleur": {
       "nom": "ASUS PRIME Radeon RX 9070 OC, Carte graphique",
       "prix": 1039.0,
@@ -476,8 +467,7 @@
       "prix": 1199.95,
       "url": "https://www.ldlc.com/fiche/PB00671036.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -497,11 +487,11 @@
      "lu": true,
      "erreur": null,
      "nb": 6,
-     "nb_stock": 1,
+     "nb_stock": 2,
      "meilleur": {
-      "nom": "SUNBLASTER - R7-8700F/RX9070/32Go/1To",
-      "prix": 2229.99,
-      "url": "https://www.grosbill.com/sunblaster-165932"
+      "nom": "Gigabyte Radeon RX 9070 GAMING OC 16G",
+      "prix": 1099.0,
+      "url": "https://www.grosbill.com/gigabyte-radeon-rx-9070-gaming-oc-16g-150374"
      },
      "moins_cher_hors_stock": null
     }
@@ -516,9 +506,9 @@
      "nb": 31,
      "nb_stock": 23,
      "meilleur": {
-      "nom": "SAPPHIRE Radeon RX 9070 XT Pulse, Carte graphique",
-      "prix": 1145.0,
-      "url": "https://www.alternate.fr/SAPPHIRE/Radeon-RX-9070-XT-Pulse-Carte-graphique/html/product/100108015"
+      "nom": "XFX Radeon RX 9070 XT Swift, Carte graphique",
+      "prix": 1189.0,
+      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-Swift-Carte-graphique/html/product/100117826"
      },
      "moins_cher_hors_stock": null
     },
@@ -533,8 +523,7 @@
       "prix": 1449.95,
       "url": "https://www.ldlc.com/fiche/PB00671204.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -554,13 +543,13 @@
      "lu": true,
      "erreur": null,
      "nb": 11,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
+     "nb_stock": 7,
+     "meilleur": {
       "nom": "Gigabyte Radeon RX 9070 XT GAMING OC 16G V1",
       "prix": 1289.9,
       "url": "https://www.grosbill.com/gigabyte-radeon-rx-9070-xt-gaming-oc-16g-v1-150372"
-     }
+     },
+     "moins_cher_hors_stock": null
     }
    ]
   },
@@ -582,8 +571,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -623,8 +611,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -672,8 +659,7 @@
       "prix": 8454.95,
       "url": "https://www.ldlc.com/fiche/PB00764942.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
