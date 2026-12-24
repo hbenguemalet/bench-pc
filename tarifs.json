@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:39:42Z",
+ "updated": "2026-12-24T18:53:06Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 17,
+     "nb_stock": 18,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -336,11 +336,11 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 12,
+     "nb_stock": 11,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
-      "prix": 2050.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
+      "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
+      "prix": 2080.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Carte-graphique/html/product/100109388"
      },
      "moins_cher_hors_stock": null
     },
@@ -375,7 +375,7 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 7,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC SFF 16G V2",
       "prix": 2179.9,
