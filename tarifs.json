@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:10:11Z",
+ "updated": "2026-12-24T03:25:31Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 15,
+     "nb": 10,
      "nb_stock": 4,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -447,7 +447,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 3,
+     "nb": 4,
      "nb_stock": 3,
      "meilleur": {
       "nom": "ASUS PRIME Radeon RX 9070 OC, Carte graphique",
