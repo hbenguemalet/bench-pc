@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:25:31Z",
+ "updated": "2026-12-24T11:39:42Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 10,
+     "nb": 15,
      "nb_stock": 4,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 18,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -336,11 +336,11 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 11,
+     "nb_stock": 12,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
-      "prix": 2080.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Carte-graphique/html/product/100109388"
+      "nom": "ZOTAC GeForce RTX 5080 SOLID OC White Edition, Carte graphique",
+      "prix": 2050.0,
+      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-OC-White-Edition-Carte-graphique/html/product/100119362"
      },
      "moins_cher_hors_stock": null
     },
@@ -392,7 +392,7 @@
      "lu": true,
      "erreur": null,
      "nb": 9,
-     "nb_stock": 6,
+     "nb_stock": 7,
      "meilleur": {
       "nom": "ASUS DUAL Radeon RX 9060 XT 16 Go, Carte graphique",
       "prix": 881.0,
@@ -504,7 +504,7 @@
      "lu": true,
      "erreur": null,
      "nb": 31,
-     "nb_stock": 23,
+     "nb_stock": 26,
      "meilleur": {
       "nom": "XFX Radeon RX 9070 XT Swift, Carte graphique",
       "prix": 1189.0,
