@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:33:46Z",
+ "updated": "2026-12-25T06:20:28Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 15,
+     "nb": 10,
      "nb_stock": 4,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -47,11 +47,11 @@
      "lu": true,
      "erreur": null,
      "nb": 5,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5060 Ti WINDFORCE MAX OC 16Go",
-      "prix": 999.9,
-      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16go-171332"
+      "nom": "Gigabyte GeForce RTX 5060 Ti EAGLE OC 16G",
+      "prix": 1039.99,
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5060-ti-eagle-oc-16g-152848"
      },
      "moins_cher_hors_stock": null
     }
@@ -103,7 +103,7 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 8,
+     "nb_stock": 7,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
       "prix": 1049.99,
@@ -319,7 +319,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 6,
+     "nb_stock": 5,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G",
       "prix": 1649.99,
@@ -375,11 +375,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 6,
+     "nb_stock": 5,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC SFF 16G V2",
-      "prix": 2179.9,
-      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5080-windforce-oc-sff-16g-v2-169928"
+      "nom": "Gigabyte GeForce RTX 5080 AERO OC SFF 16G",
+      "prix": 2379.9,
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5080-aero-oc-sff-16g-150383"
      },
      "moins_cher_hors_stock": null
     }
@@ -431,11 +431,11 @@
      "lu": true,
      "erreur": null,
      "nb": 3,
-     "nb_stock": 2,
+     "nb_stock": 1,
      "meilleur": {
-      "nom": "Gigabyte Radeon 9060 XT GAMING OC Ice 16Go V1 Blanc",
-      "prix": 989.99,
-      "url": "https://www.grosbill.com/gigabyte-radeon-9060-xt-gaming-oc-ice-16go-v1-blanc-169567"
+      "nom": "Asus Dual Radeon RX 9060 XT 16Go",
+      "prix": 1049.9,
+      "url": "https://www.grosbill.com/asus-dual-radeon-rx-9060-xt-16go-167338"
      },
      "moins_cher_hors_stock": null
     }
@@ -447,7 +447,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 3,
+     "nb": 4,
      "nb_stock": 3,
      "meilleur": {
       "nom": "ASUS PRIME Radeon RX 9070 OC, Carte graphique",
