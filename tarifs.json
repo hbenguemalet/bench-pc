@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:20:28Z",
+ "updated": "2026-12-25T14:52:01Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 10,
+     "nb": 9,
      "nb_stock": 4,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 18,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
@@ -507,8 +507,8 @@
      "nb_stock": 26,
      "meilleur": {
       "nom": "XFX Radeon RX 9070 XT Swift, Carte graphique",
-      "prix": 1189.0,
-      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-Swift-Carte-graphique/html/product/100117826"
+      "prix": 979.0,
+      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-Swift-Carte-graphique/html/product/100117823"
      },
      "moins_cher_hors_stock": null
     },
