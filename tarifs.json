@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:52:01Z",
+ "updated": "2026-12-25T20:37:28Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -64,7 +64,7 @@
      "lu": true,
      "erreur": null,
      "nb": 27,
-     "nb_stock": 17,
+     "nb_stock": 18,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5070 OC, Carte graphique",
       "prix": 944.0,
