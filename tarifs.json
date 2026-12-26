@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:25:48Z",
+ "updated": "2026-12-26T14:57:35Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 10,
+     "nb": 15,
      "nb_stock": 4,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
@@ -448,7 +448,7 @@
      "lu": true,
      "erreur": null,
      "nb": 3,
-     "nb_stock": 2,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "ASUS PRIME Radeon RX 9070 OC, Carte graphique",
       "prix": 1039.0,
@@ -461,11 +461,11 @@
      "lu": true,
      "erreur": null,
      "nb": 4,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
-      "nom": "ASRock AMD Radeon RX 9070 Challenger 16GB - 16 Go GDDR6 - HDMI/Tri-DisplayPort - PCI Express (",
-      "prix": 1199.95,
-      "url": "https://www.ldlc.com/fiche/PB00671036.html"
+      "nom": "Gigabyte Radeon RX 9070 GAMING 16G - 16 Go GDDR6 - Dual HDMI/Dual DisplayPort - PCI Exp",
+      "prix": 1229.95,
+      "url": "https://www.ldlc.com/fiche/PB00757009.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -507,8 +507,8 @@
      "nb_stock": 26,
      "meilleur": {
       "nom": "XFX Radeon RX 9070 XT Swift, Carte graphique",
-      "prix": 979.0,
-      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-Swift-Carte-graphique/html/product/100117823"
+      "prix": 1189.0,
+      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-Swift-Carte-graphique/html/product/100117826"
      },
      "moins_cher_hors_stock": null
     },
