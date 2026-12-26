@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:57:35Z",
+ "updated": "2026-12-26T19:28:14Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -293,11 +293,11 @@
      "lu": true,
      "erreur": null,
      "nb": 18,
-     "nb_stock": 12,
+     "nb_stock": 11,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 1699.95,
-      "url": "https://www.ldlc.com/fiche/PB00666550.html"
+      "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 1719.95,
+      "url": "https://www.ldlc.com/fiche/PB00666545.html"
      },
      "moins_cher_hors_stock": null
     },
