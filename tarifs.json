@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:55:59Z",
+ "updated": "2026-12-27T22:56:50Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 11,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
       "prix": 2080.0,
