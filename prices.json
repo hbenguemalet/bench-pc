@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:56:02Z",
+ "updated": "2026-12-27T13:31:29Z",
  "note": "Valeurs initiales du document. Le workflow bench-prix remplace price/stock/checked quand la lecture réussit.",
  "items": {
   "p1-gpu": {
@@ -7,7 +7,7 @@
    "ref": 1553,
    "price": 1571.0,
    "stock": true,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -63,7 +63,7 @@
    "ref": 1385,
    "price": 1400.0,
    "stock": false,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -86,7 +86,7 @@
    "ref": 1939,
    "price": 2089.0,
    "stock": true,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -146,7 +146,7 @@
    "ref": 2205,
    "price": 2229.0,
    "stock": true,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -218,7 +218,7 @@
    "ref": 119.9,
    "price": 119.9,
    "stock": false,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -233,7 +233,7 @@
    "ref": 144.9,
    "price": 144.9,
    "stock": true,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -248,7 +248,7 @@
    "ref": 162.9,
    "price": 162.9,
    "stock": true,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -263,7 +263,7 @@
    "ref": 169.9,
    "price": 199.9,
    "stock": true,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -282,7 +282,7 @@
    "ref": 379.9,
    "price": 379.9,
    "stock": false,
-   "checked": "2026-12-27T05:56:02Z",
+   "checked": "2026-12-27T13:31:29Z",
    "status": "live",
    "source": "site",
    "hist": [
