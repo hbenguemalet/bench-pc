@@ -1369,7 +1369,7 @@
   },
   "alim": {
    "titre": "Alimentation",
-   "resume": "CX750 gardée, aucun achat immédiat, mais avec une réserve : elle est sous le minimum demandé pour la XFX Swift RX 9070 XT (800 W sur la fiche Alternate.fr, 800 ou 850 W selon les pages XFX vues par la recherche). AMD et Corsair demandent 750 W pour une RX 9070 XT, donc la CX750 est pile au minimum, sans marge. Carte (304 W) et processeur (181 W maximum) font environ 485 W : cela devrait passer sans overclocking, mais ce n'est pas garanti. Pour respecter la consigne XFX : Seasonic G12 GM-850 à 94,95 € (Materiel.net, en stock).",
+   "resume": "CX750 gardée, aucun achat. Elle suffit pour la carte du jour, la RX 9070 ASUS Prime (650 W demandés par AMD, d'après la recherche web). Pour une RX 9070 XT, elle est pile au minimum d'AMD et de Corsair (750 W), et sous la consigne de certains modèles comme la XFX Swift (800 W sur la fiche Alternate.fr) : cela devrait passer sans overclocking (environ 485 W pour la carte et le processeur), sans garantie. Si besoin : Seasonic G12 GM-850 à 94,95 € (Materiel.net, en stock).",
    "meilleur": {
     "nom": "Corsair CX750 gardée",
     "prix": 0,
