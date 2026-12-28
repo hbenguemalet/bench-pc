@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:54:33Z",
+ "updated": "2026-12-28T11:45:41Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -8,7 +8,7 @@
      "lu": true,
      "erreur": null,
      "nb": 11,
-     "nb_stock": 4,
+     "nb_stock": 5,
      "meilleur": {
       "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
       "prix": 896.0,
@@ -336,7 +336,7 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 11,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
       "prix": 2080.0,
@@ -448,7 +448,7 @@
      "lu": true,
      "erreur": null,
      "nb": 3,
-     "nb_stock": 3,
+     "nb_stock": 2,
      "meilleur": {
       "nom": "ASUS PRIME Radeon RX 9070 OC, Carte graphique",
       "prix": 1039.0,
@@ -504,7 +504,7 @@
      "lu": true,
      "erreur": null,
      "nb": 31,
-     "nb_stock": 26,
+     "nb_stock": 27,
      "meilleur": {
       "nom": "XFX Radeon RX 9070 XT Swift, Carte graphique",
       "prix": 1189.0,
@@ -640,11 +640,11 @@
      "lu": true,
      "erreur": null,
      "nb": 30,
-     "nb_stock": 14,
+     "nb_stock": 12,
      "meilleur": {
-      "nom": "ZOTAC GeForce RTX 5090 ARCTICSTORM AIO, Carte graphique",
-      "prix": 8117.0,
-      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5090-ARCTICSTORM-AIO-Carte-graphique/html/product/100146140"
+      "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
+      "prix": 8118.0,
+      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5090-X3-Carte-graphique/html/product/100109380"
      },
      "moins_cher_hors_stock": null
     },
