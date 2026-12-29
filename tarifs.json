@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:41:44Z",
+ "updated": "2026-12-29T13:39:26Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -8,11 +8,11 @@
      "lu": true,
      "erreur": null,
      "nb": 11,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
-      "nom": "ASUS DUAL GeForce RTX 5060 Ti OC 16G, Carte graphique",
-      "prix": 896.0,
-      "url": "https://www.alternate.fr/ASUS/DUAL-GeForce-RTX-5060-Ti-OC-16G-Carte-graphique/html/product/100124310"
+      "nom": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, Carte graphique",
+      "prix": 922.0,
+      "url": "https://www.alternate.fr/GIGABYTE/GeForce-RTX-5060-Ti-WINDFORCE-MAX-OC-16G-Carte-graphique/html/product/100154388"
      },
      "moins_cher_hors_stock": null
     },
@@ -47,11 +47,11 @@
      "lu": true,
      "erreur": null,
      "nb": 5,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5060 Ti EAGLE OC 16G",
-      "prix": 1008.8,
-      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5060-ti-eagle-oc-16g-152848"
+      "nom": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
+      "prix": 969.99,
+      "url": "https://www.grosbill.com/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-152615"
      },
      "moins_cher_hors_stock": null
     }
@@ -77,11 +77,11 @@
      "lu": true,
      "erreur": null,
      "nb": 14,
-     "nb_stock": 9,
+     "nb_stock": 7,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 1119.95,
-      "url": "https://www.ldlc.com/fiche/PB00671172.html"
+      "nom": "Gigabyte GeForce RTX 5070 EAGLE OC SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 1159.95,
+      "url": "https://www.ldlc.com/fiche/PB00671169.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -280,7 +280,7 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 4,
+     "nb_stock": 3,
      "meilleur": {
       "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
       "prix": 1530.0,
@@ -319,7 +319,7 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 5,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G",
       "prix": 1649.99,
@@ -392,7 +392,7 @@
      "lu": true,
      "erreur": null,
      "nb": 9,
-     "nb_stock": 7,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "ASUS DUAL Radeon RX 9060 XT 16 Go, Carte graphique",
       "prix": 881.0,
