@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:39:26Z",
+ "updated": "2026-12-29T21:17:06Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 11,
+     "nb": 10,
      "nb_stock": 3,
      "meilleur": {
       "nom": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, Carte graphique",
@@ -293,11 +293,11 @@
      "lu": true,
      "erreur": null,
      "nb": 18,
-     "nb_stock": 10,
+     "nb_stock": 11,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 1739.95,
-      "url": "https://www.ldlc.com/fiche/PB00666549.html"
+      "nom": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 1699.95,
+      "url": "https://www.ldlc.com/fiche/PB00666550.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -321,9 +321,9 @@
      "nb": 12,
      "nb_stock": 6,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G",
-      "prix": 1649.99,
-      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16g-151249"
+      "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC SFF 16G",
+      "prix": 1679.99,
+      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16g-151250"
      },
      "moins_cher_hors_stock": null
     }
