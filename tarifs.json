@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:28:29Z",
+ "updated": "2026-12-30T17:44:05Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -280,11 +280,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 4,
+     "nb_stock": 2,
      "meilleur": {
-      "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
-      "prix": 1530.0,
-      "url": "https://www.alternate.fr/PNY/GeForce-RTX-5070-Ti-OC-Carte-graphique/html/product/100115968"
+      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
+      "prix": 1571.0,
+      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
      },
      "moins_cher_hors_stock": null
     },
@@ -293,11 +293,11 @@
      "lu": true,
      "erreur": null,
      "nb": 18,
-     "nb_stock": 11,
+     "nb_stock": 10,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
-      "prix": 1699.95,
-      "url": "https://www.ldlc.com/fiche/PB00666550.html"
+      "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 1739.95,
+      "url": "https://www.ldlc.com/fiche/PB00666549.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -336,11 +336,11 @@
      "lu": true,
      "erreur": null,
      "nb": 33,
-     "nb_stock": 10,
+     "nb_stock": 8,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5080 X3 OC WHITE, Carte graphique",
-      "prix": 2080.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5080-X3-OC-WHITE-Carte-graphique/html/product/100109388"
+      "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
+      "prix": 2089.0,
+      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363"
      },
      "moins_cher_hors_stock": null
     },
@@ -503,8 +503,8 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 31,
-     "nb_stock": 25,
+     "nb": 30,
+     "nb_stock": 23,
      "meilleur": {
       "nom": "XFX Radeon RX 9070 XT Swift, Carte graphique",
       "prix": 1189.0,
@@ -640,11 +640,11 @@
      "lu": true,
      "erreur": null,
      "nb": 30,
-     "nb_stock": 11,
+     "nb_stock": 9,
      "meilleur": {
-      "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
+      "nom": "ZOTAC GeForce RTX 5090 AMP Extreme INFINITY, Carte graphique",
       "prix": 8118.0,
-      "url": "https://www.alternate.fr/Inno3D/GeForce-RTX-5090-X3-Carte-graphique/html/product/100109380"
+      "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5090-AMP-Extreme-INFINITY-Carte-graphique/html/product/100110080"
      },
      "moins_cher_hors_stock": null
     },
