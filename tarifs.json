@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:44:05Z",
+ "updated": "2026-12-30T23:43:11Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 12,
+     "nb": 15,
      "nb_stock": 3,
      "meilleur": {
       "nom": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, Carte graphique",
@@ -640,7 +640,7 @@
      "lu": true,
      "erreur": null,
      "nb": 30,
-     "nb_stock": 9,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5090 AMP Extreme INFINITY, Carte graphique",
       "prix": 8118.0,
