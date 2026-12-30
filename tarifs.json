@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:59:10Z",
+ "updated": "2026-12-30T09:28:29Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 11,
+     "nb": 12,
      "nb_stock": 3,
      "meilleur": {
       "nom": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, Carte graphique",
@@ -76,9 +76,13 @@
      "site": "LDLC",
      "lu": true,
      "erreur": null,
-     "nb": 0,
-     "nb_stock": 0,
-     "meilleur": null,
+     "nb": 14,
+     "nb_stock": 7,
+     "meilleur": {
+      "nom": "Gigabyte GeForce RTX 5070 EAGLE OC SFF 12G - 12 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
+      "prix": 1159.95,
+      "url": "https://www.ldlc.com/fiche/PB00671169.html"
+     },
      "moins_cher_hors_stock": null
     },
     {
@@ -276,7 +280,7 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
       "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
       "prix": 1530.0,
@@ -636,7 +640,7 @@
      "lu": true,
      "erreur": null,
      "nb": 30,
-     "nb_stock": 10,
+     "nb_stock": 11,
      "meilleur": {
       "nom": "INNO3D GeForce RTX 5090 X3, Carte graphique",
       "prix": 8118.0,
