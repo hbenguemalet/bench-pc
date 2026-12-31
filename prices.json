@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30T23:42:37Z",
+ "updated": "2026-12-31T06:40:27Z",
  "note": "Valeurs initiales du document. Le workflow bench-prix remplace price/stock/checked quand la lecture réussit.",
  "items": {
   "p1-gpu": {
    "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973",
    "ref": 1553,
-   "price": 1571.0,
+   "price": 1581.0,
    "stock": true,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -22,6 +22,10 @@
     [
      "2026-12-15T19:38:26Z",
      1571.0
+    ],
+    [
+     "2026-12-31T06:40:27Z",
+     1581.0
     ]
    ]
   },
@@ -31,7 +35,7 @@
    "price": 119.95,
    "stock": true,
    "checked": "2026-12-30T23:42:37Z",
-   "status": "live",
+   "status": "stale",
    "source": "site",
    "hist": [
     [
@@ -46,7 +50,8 @@
      "2026-12-22T01:33:28Z",
      119.95
     ]
-   ]
+   ],
+   "erreur": "URLError"
   },
   "p1-paste": {
    "url": null,
@@ -60,9 +65,9 @@
   "p1-alt": {
    "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5070-Ti-SOLID-OC-SFF-Carte-graphique/html/product/100123137",
    "ref": 1385,
-   "price": 1400.0,
+   "price": 1409.0,
    "stock": false,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -77,15 +82,19 @@
     [
      "2026-12-15T19:38:26Z",
      1400.0
+    ],
+    [
+     "2026-12-31T06:40:27Z",
+     1409.0
     ]
    ]
   },
   "p2-gpu": {
    "url": "https://www.alternate.fr/ZOTAC/GeForce-RTX-5080-SOLID-CORE-OC-Carte-graphique/html/product/100119363",
    "ref": 1939,
-   "price": 2089.0,
+   "price": 2102.0,
    "stock": true,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -104,6 +113,10 @@
     [
      "2026-12-15T19:38:26Z",
      2089.0
+    ],
+    [
+     "2026-12-31T06:40:27Z",
+     2102.0
     ]
    ]
   },
@@ -113,7 +126,7 @@
    "price": 119.95,
    "stock": true,
    "checked": "2026-12-30T23:42:37Z",
-   "status": "live",
+   "status": "stale",
    "source": "site",
    "hist": [
     [
@@ -128,7 +141,8 @@
      "2026-12-22T01:33:28Z",
      119.95
     ]
-   ]
+   ],
+   "erreur": "URLError"
   },
   "p2-paste": {
    "url": null,
@@ -142,9 +156,9 @@
   "p2-alt": {
    "url": "https://www.alternate.fr/ASUS/PRIME-GeForce-RTX-5080-OC-Carte-graphique/html/product/100108203",
    "ref": 2205,
-   "price": 2229.0,
+   "price": 2243.0,
    "stock": true,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -159,6 +173,10 @@
     [
      "2026-12-15T19:38:26Z",
      2229.0
+    ],
+    [
+     "2026-12-31T06:40:27Z",
+     2243.0
     ]
    ]
   },
@@ -168,14 +186,15 @@
    "price": 9199.99,
    "stock": false,
    "checked": "2026-12-30T23:42:37Z",
-   "status": "live",
+   "status": "stale",
    "source": "site",
    "hist": [
     [
      "2026-11-27T21:23:34Z",
      9199.99
     ]
-   ]
+   ],
+   "erreur": "URLError"
   },
   "p3-psu": {
    "url": "https://www.ldlc.com/fiche/PB00652458.html",
@@ -183,7 +202,7 @@
    "price": 119.95,
    "stock": true,
    "checked": "2026-12-30T23:42:37Z",
-   "status": "live",
+   "status": "stale",
    "source": "site",
    "hist": [
     [
@@ -198,7 +217,8 @@
      "2026-12-22T01:33:28Z",
      119.95
     ]
-   ]
+   ],
+   "erreur": "URLError"
   },
   "p3-paste": {
    "url": null,
@@ -214,7 +234,7 @@
    "ref": 119.9,
    "price": 119.9,
    "stock": false,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -229,7 +249,7 @@
    "ref": 144.9,
    "price": 144.9,
    "stock": true,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -244,7 +264,7 @@
    "ref": 162.9,
    "price": 162.9,
    "stock": true,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -259,7 +279,7 @@
    "ref": 169.9,
    "price": 169.99,
    "stock": true,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
@@ -282,7 +302,7 @@
    "ref": 379.9,
    "price": 379.9,
    "stock": false,
-   "checked": "2026-12-30T23:42:37Z",
+   "checked": "2026-12-31T06:40:27Z",
    "status": "live",
    "source": "site",
    "hist": [
