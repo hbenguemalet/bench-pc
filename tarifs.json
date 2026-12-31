@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:42:42Z",
+ "updated": "2026-12-31T15:24:33Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 12,
+     "nb": 15,
      "nb_stock": 3,
      "meilleur": {
       "nom": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, Carte graphique",
@@ -27,8 +27,7 @@
       "prix": 1044.95,
       "url": "https://www.ldlc.com/fiche/PB00761500.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -84,8 +83,7 @@
       "prix": 1159.95,
       "url": "https://www.ldlc.com/fiche/PB00671169.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -133,8 +131,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -174,8 +171,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -215,8 +211,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -256,8 +251,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -286,11 +280,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 2,
+     "nb_stock": 3,
      "meilleur": {
-      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
-      "prix": 1581.0,
-      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
+      "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
+      "prix": 1530.0,
+      "url": "https://www.alternate.fr/PNY/GeForce-RTX-5070-Ti-OC-Carte-graphique/html/product/100115968"
      },
      "moins_cher_hors_stock": null
     },
@@ -305,8 +299,7 @@
       "prix": 1739.95,
       "url": "https://www.ldlc.com/fiche/PB00666549.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -342,7 +335,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 33,
+     "nb": 34,
      "nb_stock": 8,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
@@ -362,8 +355,7 @@
       "prix": 2229.95,
       "url": "https://www.ldlc.com/fiche/PB00753812.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -383,11 +375,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 4,
+     "nb_stock": 8,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5080 AERO OC SFF 16G",
-      "prix": 2379.9,
-      "url": "https://www.grosbill.com/gigabyte-geforce-rtx-5080-aero-oc-sff-16g-150383"
+      "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC 16Go",
+      "prix": 2149.99,
+      "url": "https://www.grosbill.com/zotac-geforce-rtx-5080-solid-core-oc-16go-171811"
      },
      "moins_cher_hors_stock": null
     }
@@ -419,8 +411,7 @@
       "prix": 1069.95,
       "url": "https://www.ldlc.com/fiche/PB00686779.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -470,14 +461,13 @@
      "lu": true,
      "erreur": null,
      "nb": 4,
-     "nb_stock": 3,
+     "nb_stock": 4,
      "meilleur": {
-      "nom": "Gigabyte Radeon RX 9070 GAMING 16G - 16 Go GDDR6 - Dual HDMI/Dual DisplayPort - PCI Exp",
-      "prix": 1229.95,
-      "url": "https://www.ldlc.com/fiche/PB00757009.html"
+      "nom": "ASRock AMD Radeon RX 9070 Challenger 16GB - 16 Go GDDR6 - HDMI/Tri-DisplayPort - PCI Express (",
+      "prix": 1199.95,
+      "url": "https://www.ldlc.com/fiche/PB00671036.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -533,8 +523,7 @@
       "prix": 1449.95,
       "url": "https://www.ldlc.com/fiche/PB00671204.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -582,8 +571,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -623,8 +611,7 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
@@ -672,8 +659,7 @@
       "prix": 8454.95,
       "url": "https://www.ldlc.com/fiche/PB00764942.html"
      },
-     "moins_cher_hors_stock": null,
-     "ancien": true
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Materiel.net",
