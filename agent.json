@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:47:24+00:00",
+ "updated": "2026-12-31T14:34:29+00:00",
  "source": "session Claude Code (sans clé API)",
  "ordre": [
   "gpu",
@@ -37,42 +37,42 @@
    },
    {
     "mission": "ventirad",
-    "nom": "DeepCool AG400 Digital Plus (plan B : Thermalright Assassin X 120 R Digital ARGB, 29,99 € TopAchat sans code)",
+    "nom": "DeepCool AG400 Digital Plus (plan B : Thermalright Assassin X 120 R Digital ARGB, 29,99 € TopAchat)",
     "prix": null,
     "site": "Darty en magasin (~35 €, prix non lu sur fiche)",
     "illicado": true
    },
    {
     "mission": "pate",
-    "nom": "Arctic MX-4, 4 g (6,99 € sans code)",
-    "prix": 6.64,
-    "site": "TopAchat (code ETRENNES, −5 %, fin le 31/12 à midi)",
+    "nom": "Arctic MX-4, 4 g (souvent fournie avec le ventirad)",
+    "prix": 6.99,
+    "site": "TopAchat",
     "illicado": false
    },
    {
     "mission": "ecran",
-    "nom": "AOC Q27G4ZR 27\" 1440p 240 Hz (199,95 € chez LDLC sans code)",
-    "prix": 189.99,
-    "site": "TopAchat (code ETRENNES, −5 %, fin le 31/12 à midi)",
+    "nom": "AOC Q27G4ZR 27\" 1440p 240 Hz",
+    "prix": 199.95,
+    "site": "LDLC / Materiel.net (code ETRENNES expiré)",
     "illicado": false
    },
    {
     "mission": "souris",
-    "nom": "Logitech G203 LIGHTSYNC blanche",
+    "nom": "Logitech G203 LIGHTSYNC (Blanc)",
     "prix": 22.19,
     "site": "Alternate.fr (+ 9,90 € de port)",
     "illicado": false
    }
   ],
-  "total": 1393.81,
-  "illicado_utilise": 0.0,
-  "reste_a_payer": 1393.81,
-  "conseil": "Le code ETRENNES de TopAchat s'arrête aujourd'hui 31/12 à midi : ensuite, compte 10,31 € de plus pour l'écran et la pâte. Pour la carte graphique, attends : nouvelles offres de la semaine chez Alternate.fr demain 1er janvier à 9 h, puis soldes d'hiver le 6 janvier. Total hors frais de port."
+  "total": 1404.12,
+  "illicado_utilise": 0,
+  "reste_a_payer": 1404.12,
+  "conseil": "Le code ETRENNES a expiré à midi : écran et pâte coûtent environ 10 € de plus qu'à ce matin. La carte graphique est le gros poste : mieux vaut attendre les offres de la semaine du 1er janvier et les soldes d'hiver du 6 janvier ; la carte Illicado de 137 € reste à placer (ventirad Darty en magasin, prix à confirmer). Total hors frais de port."
  },
  "missions": {
   "gpu": {
    "titre": "Carte graphique",
-   "resume": "Même choix qu'hier : l'ASUS PRIME RX 9070 OC 16 Go, à 1 045 € (+9,90 € de port) chez Alternate.fr, soit 6 € de plus. La RX 9070 XT la moins chère en France, la XFX Swift blanche, passe à 1 196 € : 151 € de plus pour 12 % de FPS en plus. En Allemagne, des RX 9070 XT sont affichées à 1 029 € (alza.de) et 1 049 € (Amazon.de, Galaxus.de), moins cher que la RX 9070 française, mais la livraison en France reste à confirmer. Si l'achat peut attendre un jour, regarder les nouvelles offres d'Alternate.fr vendredi 1er janvier à 9 h.",
+   "resume": "Même choix qu'hier : l'ASUS PRIME RX 9070 OC 16 Go, à 1 045 € (+9,90 € de port) chez Alternate.fr, prix inchangé (tarifs.json du 31/12 à 06:42 UTC). La RX 9070 XT la moins chère en France reste la XFX Swift blanche à 1 196 € : 151 € de plus pour 12 % de FPS en plus. En Allemagne, des RX 9070 XT sont affichées à 1 029 à 1 049 € (relevés billiger.de de ce matin), mais la livraison en France reste à confirmer. Espagne : aucun prix actuel fiable lu (PcComponentes, Coolmod et Amazon.es illisibles ou instantanés anciens), donc aucune offre ES retenue.",
    "meilleur": {
     "nom": "ASUS PRIME Radeon RX 9070 OC 16 Go (RX 9070 neuve la moins chère en France)",
     "prix": 1045,
@@ -245,9 +245,9 @@
      "pays": "DE"
     }
    ],
-   "etranger_resume": "Oui, si la livraison en France est confirmée : RX 9070 XT dès 1 029 € (alza.de) ou 1 049 € (Amazon.de, Galaxus.de) contre 1 196 € en France, et RX 9070 dès 944 € (Amazon.de, vendeur tiers) contre 1 045 €. Prix allemands lus sur billiger.de, port vers la France inconnu. Espagne : aucune offre active confirmée.",
+   "etranger_resume": "Allemagne : RX 9070 XT dès 1 029 € (alza.de), 1 049 € (Amazon.de, Galaxus.de), port vers la France non lu. Espagne : aucun prix actuel fiable (seulement des extraits de recherche anciens, 720 à 770 €, non datés), donc rien retenu.",
    "occasions": [],
-   "compare_au_choix_actuel": "Même choix qu'hier : la RX 9070, choix de base d'Hugo, à 1 045 € (+6 €). La hausse est légère et générale chez Alternate.fr : XFX Swift RX 9070 XT blanche 1 196 € (+7 €), noire 1 232 € (+7 €), Sapphire Pulse XT 1 446 € (+10 €), RTX 5070 949 € (+5 €), RX 9070 GRE 828 € (+5 €). La RX 9070 XT coûte 151 € de plus : l'écart n'est pas faible et le prix par FPS est un peu moins bon (10,27 € contre 10,05 €). La RTX 5070 et la GRE ont un prix par FPS un peu meilleur, mais 12 Go de mémoire seulement.",
+   "compare_au_choix_actuel": "Identique à hier : la RX 9070 à 1 045 € (choix de base d'Hugo), prix inchangé. La RX 9070 XT coûte 151 € de plus (1 196 €) : l'écart n'est pas faible, et le prix par FPS est un peu moins bon (10,27 € contre 10,05 €).",
    "avertissements": [
     "Offres de la semaine d'Alternate.fr : la promo sur la XFX Swift RX 9070 XT noire est épuisée (0 % au prix réduit), la carte est vendue 1 232 €. L'action se termine vendredi 1er janvier vers 9 h, heure des nouvelles offres attendues : à regarder avant d'acheter.",
     "Dealabs, vu via WebSearch seulement : la Gigabyte RX 9070 Gaming OC est passée à 842,97 € chez Amazon.fr (payable avec Illicado), offre expirée, date exacte non lue : https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-radeon-rx-9070-gaming-oc-16g-3488334. Le prix Amazon.fr du jour n'a pas pu être lu : à vérifier à la main avant de payer 1 045 €.",
@@ -257,9 +257,11 @@
     "Bloqués par un anti-robot ou illisibles le 31/12 : Vinted, geizhals.de, caseking.de, mindfactory.de, pccomponentes.com, galaxus.fr et la fiche Grosbill ; Amazon.fr et Amazon.es (page vide) ; Coolmod (redirection) ; TopAchat (aucun prix exploité). Alternate.fr a répondu puis bloqué le robot en fin de relevé. Les prix Grosbill et Materiel.net viennent de tarifs.json.",
     "Bons plans : mydealz.de et chollometro.com lus, aucune RX 9070 ou 9070 XT seule en promotion active. En décembre, des promotions expirées sont descendues à 768,88 € (RX 9070) et 869,99 € (RX 9070 XT) sur mydealz. Si Hugo n'est pas pressé, surveiller ces sites peut faire gagner 150 € ou plus.",
     "Occasion : aucune annonce retenue, car Vinted n'a pas pu être relu le 31/12. Les deux annonces d'hier (Sapphire Pulse RX 9070 XT à 998,20 €, ASRock Challenger RX 9070 XT à 945,70 €) sont donc retirées, leur disponibilité est inconnue. LDLC vend des RX 9070 XT d'occasion dès 1 359,96 €, plus cher que le neuf. Rien de récent et de daté sur Leboncoin ou Back Market via WebSearch.",
-    "FPS : rastérisation 1440p Ultra de Tom's Hardware, sans upscaling. Prix par FPS calculé hors port. Tests repris des jours précédents ; pour la vidéo YouTube, seul le titre a été lu."
+    "FPS : rastérisation 1440p Ultra de Tom's Hardware, sans upscaling. Prix par FPS calculé hors port. Tests repris des jours précédents ; pour la vidéo YouTube, seul le titre a été lu.",
+    "Mise à jour de 14:30 UTC : tarifs.json relu (31/12 06:42 UTC), prix Alternate, Grosbill et LDLC inchangés. WebSearch Espagne : PcComponentes, Coolmod (via Klarna) et Amazon.es ne donnent que des extraits anciens ou non datés (RX 9070 XT vers 720 à 770 €, mentions de livraisons en juillet/août) : non retenus, à vérifier à la main si Hugo veut tenter l'Espagne (port vers la France à contrôler).",
+    "Occasion : WebSearch ne montre aucune annonce Leboncoin datée de moins de 7 jours ; les prix d'occasion vus (LDLC, Dealabs, 580 à 800 €) sont anciens ou expirés, donc aucune occasion retenue."
    ],
-   "verifie": "2026-12-31T05:46:21+00:00",
+   "verifie": "2026-12-31T14:33:47+00:00",
    "erreur": null,
    "etranger_verifie": "2026-12-31T05:46:21+00:00"
   },
@@ -275,9 +277,10 @@
     "stock": "non lu : fiche Grosbill en 403 le 31/12 (non contourné), fiche Cybertek non retentée. Un extrait WebSearch Cybertek vu le 28/12, à la date incertaine, indiquait plusieurs magasins sans stock et « dernière pièce » à Anglet : stock possiblement faible.",
     "livraison_france": "à confirmer au panier : aucune information de livraison lue le 31/12. Port non lu.",
     "points_forts": "Fiche Grosbill relevée par Hugo le 16/12 : moyen tour ATX / Micro-ATX / Mini-ITX. Longueur de carte graphique max 400 mm, hauteur de ventirad max 160 mm, alimentation jusqu'à 180 mm. 7 ventilateurs ARGB 120 mm fournis (contrôleur NOVA by M.RED). Façade et côté en verre trempé, radiateurs 360 mm en haut et en bas, USB 3.0 + 2.0. L'AG400 Digital Plus (152,7 mm) passe. Choisi par Hugo pour le look.",
-    "points_faibles": "Plus cher que l'Antec C5 (11 € avec le code TopAchat, 5 € chez LDLC) et que le Y6 vu en Allemagne (33 €). Pas d'USB-C. Alimentation limitée à 180 mm (la CX750, 140 mm, passe). Pas une enseigne Illicado. Prix non relu sur fiche le 31/12 (donné par Hugo ; un extrait Cybertek indexé, non daté, vu le 30/12, affichait aussi 129,99 €). Longueur de carte à revérifier : un extrait Grosbill vu un jour précédent indiquait 420 mm, la fiche relevée par Hugo 400 mm (valeur prudente gardée). Aucun test indépendant trouvé pour cette référence « Air ».",
+    "points_faibles": "Plus cher que l'Antec C5 (11 € avec le code TopAchat, 5 € chez LDLC) et que le Y6 vu en Allemagne (33 €). Pas d'USB-C. Alimentation limitée à 180 mm (la CX750, 140 mm, passe). Pas une enseigne Illicado. Prix non relu sur fiche le 31/12 (extrait Cybertek indexé à 129,99 € revu par WebSearch) (donné par Hugo ; un extrait Cybertek indexé, non daté, vu le 30/12, affichait aussi 129,99 €). Longueur de carte à revérifier : un extrait Grosbill vu un jour précédent indiquait 420 mm, la fiche relevée par Hugo 400 mm (valeur prudente gardée). Aucun test indépendant trouvé pour cette référence « Air ».",
     "sources_tests": [
      "Fiche technique Grosbill M.RED Crystal Sea Air Black (relevée par Hugo le 16/12)",
+     "WebSearch du 31/12 (relance) : extrait Cybertek indexé affichant 129,99 € (réf. 01502918), sans stock ; fiche Grosbill 169614 trouvée sans prix",
      "WebSearch du 31/12 : fiches Grosbill et Cybertek trouvées, sans prix ni stock. Extrait Cybertek non daté vu le 30/12 : 129,99 €",
      "YouTube, DomiTech Hardware, RESULTAT FINAL DANS LE BOITIER M-RED CRYSTAL SEA (Partie 2/2), https://www.youtube.com/watch?v=mVOZ_XwTqGE (modèle Crystal Sea proche, pas l'Air Black ; seuls titre et chaîne lus)",
      "YouTube, DomiTech Hardware, UNBOXING DU BOITIER GAMER RGB M-RED CHRISTAL SEA avec 7 ventilateurs inclus (Partie 2/2), https://www.youtube.com/watch?v=SNVgNu7zQnI (modèle Crystal Sea proche ; seuls titre et chaîne lus)"
@@ -330,9 +333,10 @@
     "Un extrait WebSearch de Dealabs, non daté, cite un boîtier DeepCool avec 7 ventilateurs ARGB à 54,99 € : modèle et validité non lus, non retenu (https://www.dealabs.com/bons-plans/boiter-pc-deepcool-3319119).",
     "Aucun port vers la France n'a pu être lu pour l'étranger ; port TopAchat, Grosbill et LDLC non lu non plus : tous les « port » valent null.",
     "Vidéos YouTube : seuls le titre et la chaîne ont été lus (jours précédents). Aucune mesure de température trouvée pour l'Air Black, le Y6 ou le C5.",
-    "Occasion : Vinted est en 403 le 31/12, l'annonce du Y6 blanc à 60 € n'a pas pu être relue. WebSearch cite aussi des Y6 à 3 ventilateurs à 35 et 65 € sur Vinted, non datés, non retenus. Rien trouvé via WebSearch pour l'Air Black ou le C5 sur Leboncoin, eBay et Back Market."
+    "Occasion : Vinted est en 403 le 31/12, l'annonce du Y6 blanc à 60 € n'a pas pu être relue. WebSearch cite aussi des Y6 à 3 ventilateurs à 35 et 65 € sur Vinted, non datés, non retenus. Rien trouvé via WebSearch pour l'Air Black ou le C5 sur Leboncoin, eBay et Back Market.",
+    "Relance WebSearch du 31/12 : aucun prix Amazon.fr trouvé pour le Y6 noir (résultats mélangeant plusieurs versions, 3 à 7 ventilateurs) ; C5 noir toujours à 124,95 € LDLC, 124,99 € TopAchat, 126,95 € Materiel.net (extraits) ; un extrait LDLC Luxembourg à 104,13 € non daté, non retenu. Aucun nouveau site testé en direct."
    ],
-   "verifie": "2026-12-31T05:45:28+00:00",
+   "verifie": "2026-12-31T14:33:51+00:00",
    "erreur": null,
    "etranger": [
     {
@@ -502,7 +506,7 @@
     }
    ],
    "etranger_resume": "Le M.RED Crystal Sea Air Black n'existe qu'en France. Le MUSETEX Y6 noir 7 ARGB est à 96,99 € chez Amazon.de (billiger.de, délai « sofort »), 33 € sous l'Air Black, si Amazon.de livre en France (non lu). Antec C5 ARGB : voelkner 108,99 € (dispo le 04/01), reichelt.de 114,90 € hors port, Galaxus.de et Conrad 114,99 €, LDLC Espagne/Italie 116,95 €, contre 118,74 € chez TopAchat avec code jusqu'à midi, puis 124,95 € chez LDLC.fr ; port vers la France non lu.",
-   "etranger_verifie": "2026-12-31T05:45:28+00:00",
+   "etranger_verifie": "2026-12-31T14:33:51+00:00",
    "carte_max_mm": {
     "M.RED Crystal Sea Air Black": 400,
     "MUSETEX Y6": 410,
@@ -617,7 +621,7 @@
     "Code ETRENNES : la fin aujourd'hui 31/12 à midi vient de la consigne du bench ; elle n'est pas écrite sur les fiches lues et une WebSearch du 31/12 ne l'a pas trouvée. D'après l'aide TopAchat (vue le 30/12), les codes ne se cumulent pas et sont limités à un par foyer : ne pas le gaspiller sur une petite commande s'il peut servir à une grosse. Application au panier non vérifiée.",
     "Les bons plans mydealz et Chollometro de plus de deux semaines portent l'avertissement du site « peut ne plus être disponible » : prix à revérifier avant tout achat."
    ],
-   "verifie": "2026-12-31T05:45:35+00:00",
+   "verifie": "2026-12-31T14:33:51+00:00",
    "erreur": null,
    "etranger": [
     {
@@ -871,9 +875,10 @@
     "Prix Darty 34,99 € : relevé du 01/07/2026 vu dans l'index, non relu sur fiche, donc prix = null.",
     "Ne pas confondre : AG400 Digital (1 ventilateur), AG400 ARGB V2, AG400 G2 et AG400 Plus sont d'autres modèles. L'Assassin X 120 Refined SE ARGB à 19,75 € chez LDLC (PB00744012) n'est annoncé que pour AMD AM4/AM5 : ne pas l'acheter pour le 14600KF.",
     "Aucun test chiffré avec un i5-14600K trouvé pour l'AG400 ni l'Assassin X 120 R Digital (WebSearch du 31/12, YouTube compris).",
-    "Hauteurs pour un boîtier limité à 160 mm : Assassin X 120 R Digital 151 mm, AG400 Digital Plus 152,7 mm, PA120 SE 155 mm, Freezer 36 159 mm (limite), PA120 Digital 162 mm (ne passe pas)."
+    "Hauteurs pour un boîtier limité à 160 mm : Assassin X 120 R Digital 151 mm, AG400 Digital Plus 152,7 mm, PA120 SE 155 mm, Freezer 36 159 mm (limite), PA120 Digital 162 mm (ne passe pas).",
+    "Recherche WebSearch du 31/12 : prix Darty AG400 Digital Plus toujours seulement 34,99 € (comparateur-gamer.fr, relevé du 01/07/2026) ; TopAchat Assassin X 120 R Digital ARGB indexé à 29,99 € sans code (cohérent avec 28,49 € avec ETRENNES). Aucun site bloqué réessayé."
    ],
-   "verifie": "2026-12-31T05:46:01+00:00",
+   "verifie": "2026-12-31T14:33:50+00:00",
    "erreur": null
   },
   "pate": {
@@ -881,11 +886,11 @@
    "resume": "À n'acheter que s'il n'y a pas de pâte avec l'AG400 Digital Plus : c'est probable (TopAchat l'indique pour l'AG400 Digital ARGB, modèle voisin) mais toujours pas confirmé, regarder au retrait chez Darty. Sinon l'Arctic MX-4 4 g reste le bon choix : 6,64 € chez TopAchat avec le code ETRENNES, annoncé jusqu'à aujourd'hui 31/12 à midi, puis 6,99 € sans code. Inutile de se presser pour 0,35 €. Elle est à 4,59 € chez Alternate.fr, mais avec au moins 9,90 € de port : seulement en l'ajoutant à une autre commande.",
    "meilleur": {
     "nom": "Arctic MX-4, 4 g",
-    "prix": 6.64,
+    "prix": 6.99,
     "port": null,
     "site": "TopAchat",
     "url": "https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_path_puis_ref_est_in10118287.html",
-    "stock": "en stock (fiche TopAchat lue le 31/12 : 6,64 € avec le code ETRENNES, 6,99 € sans)",
+    "stock": "en stock (fiche TopAchat lue le 31/12 : code ETRENNES expiré à midi : 6,99 €)",
     "livraison_france": "oui (site français)",
     "points_forts": "référence des tests (la plupart des pâtes classiques sont à ±3 °C de la MX-4 selon Club386), non conductrice, 4 g = plusieurs applications ; 1,26 € de moins que chez Materiel.net/LDLC",
     "points_faibles": "code ETRENNES à saisir, annoncé jusqu'au 31/12 à midi (6,99 € ensuite) ; un peu derrière Kryonaut ou NT-H2 ; TopAchat n'est pas une enseigne Illicado (frais de port non lus pour un petit article) ; inutile si une pâte est dans la boîte de l'AG400",
@@ -970,9 +975,10 @@
     "TopAchat, Materiel.net, LDLC et Alternate.fr ne sont pas des enseignes Illicado.",
     "Code ETRENNES : la fin aujourd'hui 31/12 à midi vient de la consigne du bench ; elle n'est pas écrite sur les fiches lues et une WebSearch du 31/12 ne l'a pas trouvée. D'après l'aide TopAchat (vue le 30/12), les codes ne se cumulent pas et sont limités à un par foyer : ne pas le gaspiller sur une petite commande s'il peut servir à une grosse. Application au panier non vérifiée.",
     "Les bons plans mydealz et Chollometro de plus de deux semaines portent l'avertissement du site « peut ne plus être disponible » : prix à revérifier avant tout achat.",
-    "LDLC n'affiche plus l'AG400 Digital Plus à la vente (« n'est plus en vente », dernier prix 42,95 €, fiche lue le 30/12) ; sa fiche ne dit rien sur la pâte. Vérifier le stock Darty."
+    "LDLC n'affiche plus l'AG400 Digital Plus à la vente (« n'est plus en vente », dernier prix 42,95 €, fiche lue le 30/12) ; sa fiche ne dit rien sur la pâte. Vérifier le stock Darty.",
+    "Code ETRENNES expiré à midi (31/12) : prix du panier relevé à 6,99 €."
    ],
-   "verifie": "2026-12-31T05:45:35+00:00",
+   "verifie": "2026-12-31T14:33:50+00:00",
    "erreur": null,
    "etranger": [
     {
@@ -1011,14 +1017,14 @@
   },
   "ecran": {
    "titre": "Écran 27\" 1440p",
-   "resume": "Choix confirmé, prix inchangés : AOC Q27G4ZR (240 Hz) à 189,99 € chez TopAchat avec le code ETRENNES (-5 %), valable jusqu'à aujourd'hui, jeudi 31/12, à midi. Sans le code : 199,99 € chez TopAchat, 199,95 € chez LDLC et Materiel.net, soit 10 € de plus : pas de drame si l'heure est passée. C'est le seul de la sélection avec plusieurs vrais tests. Pour dépenser moins : AOC Q27G42XE (180 Hz) à 113,95 € chez TopAchat avec le code, 119,95 € sans (promo qui finit aujourd'hui), mais sans test indépendant trouvé et avec un pied seulement inclinable.",
+   "resume": "Choix confirmé : AOC Q27G4ZR (240 Hz), désormais 199,95 € chez LDLC / Materiel.net et 199,99 € chez TopAchat, le code ETRENNES (189,99 €) ayant expiré ce midi (31/12) : 10 € de plus que ce matin, pas de quoi changer de choix. C'est le seul de la sélection avec plusieurs vrais tests. Moins cher : AOC Q27G42ZE 240 Hz à 168,98 € chez Électro Dépôt (payable avec Illicado, livraison à confirmer) ; AOC Q27G42XE (180 Hz) à environ 119,95 € sans le code, sans test indépendant.",
    "meilleur": {
     "nom": "AOC Q27G4ZR (27\", Fast IPS, 1440p, 240 Hz / 260 Hz OC, 1 ms GtG, DisplayHDR 400, pied réglable en hauteur et pivot)",
-    "prix": 189.99,
+    "prix": 199.95,
     "port": null,
-    "site": "TopAchat (189,99 € avec le code ETRENNES), LDLC / Materiel.net (199,95 €)",
-    "url": "https://www.topachat.com/pages/detail2_cat_est_peripheriques_puis_rubrique_est_w_moni_puis_ref_est_in20028246.html",
-    "stock": "en stock (lu le 31/12/2026 : fiches TopAchat, LDLC et Materiel.net InStock). 189,99 € avec le code ETRENNES (-5 %, jusqu'à aujourd'hui, jeudi 31/12, à midi), 199,99 € sans le code",
+    "site": "LDLC / Materiel.net (199,95 €), TopAchat (199,99 € : le code ETRENNES -5 % a expiré à midi)",
+    "url": "https://www.ldlc.com/fiche/PB00691382.html",
+    "stock": "en stock (relu le 31/12/2026 vers 15 h : LDLC 199,95 € InStock, TopAchat 199,99 € InStock). Code ETRENNES (189,99 € chez TopAchat) expiré à midi",
     "livraison_france": "oui (port non lu)",
     "points_forts": "Le seul 240 Hz de la sélection avec plusieurs vrais tests : 9/10 chez KitGuru, 8/10 chez Creative Bloq, Delta E moyen 0,52 mesuré par Club386, overdrive propre sauf au réglage le plus fort. Pied réglable en hauteur et pivot, garantie 5 ans si acheté chez LDLC.",
     "points_faibles": "Pas de RGB. Couleurs moins étendues que d'autres IPS (86 % DCI-P3 mesurés par Club386). HDMI 2.0 : DisplayPort nécessaire pour 240 Hz. Des avis acheteurs LDLC citent un sifflement électrique et des écrans noirs de 1 à 2 s sur certains exemplaires (vu via WebSearch). Pas vendu ici par une enseigne Illicado.",
@@ -1033,11 +1039,11 @@
    "alternatives": [
     {
      "nom": "AOC Q27G42XE (27\", Fast IPS, 1440p, 180 Hz, 1 ms GtG, HDR10, haut-parleurs)",
-     "prix": 113.95,
+     "prix": 119.95,
      "port": null,
-     "site": "TopAchat (113,95 €), LDLC / Materiel.net (119,95 €)",
+     "site": "TopAchat (119,95 € sans le code, expiré), LDLC / Materiel.net (119,95 €)",
      "url": "https://www.topachat.com/pages/detail2_cat_est_peripheriques_puis_rubrique_est_w_moni_puis_ref_est_in20028241.html",
-     "stock": "en stock (lu le 31/12/2026 : fiche TopAchat InStock, recherches LDLC et Materiel.net « En stock »). TopAchat : vente flash qui finit ce soir, 119,95 € sans le code, 113,95 € avec le code ETRENNES (jusqu'à midi). Materiel.net : promo jusqu'au 31/12 inclus, 129,95 € barré : le prix peut remonter demain",
+     "stock": "en stock (lu ce matin le 31/12/2026) ; le prix sans code vient de la fiche du matin, vente flash qui finit ce soir : non relu à 15 h",
      "livraison_france": "oui (port non lu)",
      "points_forts": "76 € de moins que le Q27G4ZR et au-dessus du minimum de 165 Hz. 49 avis acheteurs chez Materiel.net, garantie 5 ans si acheté chez LDLC.",
      "points_faibles": "180 Hz au lieu de 240. Pied sans réglage en hauteur ni pivot (VESA 100 x 100). 144 Hz max en HDMI : DisplayPort pour 180 Hz. Aucun test indépendant trouvé. Le seul avis TopAchat signale un écran instable sur son pied, un plastique qui paraît fragile et un pixel mort à la livraison. Pas de RGB. Pas Illicado.",
@@ -1100,11 +1106,11 @@
     },
     {
      "nom": "Gigabyte G27Q26 (27\", SuperSpeed IPS, 1440p, 260 Hz / 275 Hz OC, 1 ms, pied réglable en hauteur et pivot)",
-     "prix": 189.99,
+     "prix": 199.99,
      "port": null,
-     "site": "TopAchat (189,99 € avec le code ETRENNES), LDLC / Materiel.net (199,95 €)",
+     "site": "TopAchat (199,99 €, code ETRENNES expiré), LDLC / Materiel.net (199,95 €)",
      "url": "https://www.topachat.com/pages/detail2_cat_est_peripheriques_puis_rubrique_est_w_moni_puis_ref_est_in20033181.html",
-     "stock": "en stock (lu le 31/12/2026 : fiche TopAchat, recherches LDLC et Materiel.net). 189,99 € avec le code ETRENNES (-5 %, jusqu'à aujourd'hui, jeudi 31/12, à midi), 199,99 € sans le code",
+     "stock": "en stock (lu le 31/12/2026). Code ETRENNES expiré à midi",
      "livraison_france": "oui (port TopAchat non lu)",
      "points_forts": "Le plus rapide de la sélection (260 Hz natifs), grande marque, pied complet (130 mm de hauteur, pivot).",
      "points_faibles": "Aucun test indépendant trouvé. Pas de RGB. Pas Illicado.",
@@ -1220,11 +1226,11 @@
      "remarque": "Fiche relue le 31/12, en stock. LDLC indique « pièce abimée » sans préciser le défaut : le demander avant d'acheter. 27 € de moins que le même modèle neuf chez Alternate.fr (hors port), mais 6 € de plus que l'AOC Q27G42XE neuf (180 Hz)."
     }
    ],
-   "compare_au_choix_actuel": "Choix actuel MSI MAG 274QF X24 : pas livrable avant le 09/02/2027 chez LDLC (174,95 €), Grosbill illisible. Le 274QFDE X24, très proche, est en stock chez Alternate.fr, à 208,90 € port compris. L'AOC Q27G4ZR à 189,99 € reste préférable : en stock, testé et réglable en hauteur.",
+   "compare_au_choix_actuel": "Choix actuel MSI MAG 274QF X24 : pas livrable avant le 09/02/2027 chez LDLC (174,95 €), Grosbill illisible (403). L'AOC Q27G4ZR à 199,95 € (189,99 € avant midi avec le code) reste préférable : en stock, testé et réglable en hauteur. Le 274QFDE X24 d'Alternate.fr coûte 208,90 € port compris.",
    "avertissements": [
     "Refusés par le réseau : labonneconfig.fr, gpuprix.com, www.idealo.fr, www.ledenicheur.fr, www.comparateur-gamer.fr, www.dealabs.com (Dealabs vu via WebSearch seulement), www.rueducommerce.fr. Boulanger : connexion échouée.",
     "Anti-robot (403) : Grosbill, geizhals.de, Vinted. Non tentés aujourd'hui : Galaxus.fr, Mindfactory, Caseking, Amazon.fr, Fnac, Cdiscount, PcComponentes, Amazon.es, fiches Coolmod, Coolblue et MediaMarkt. Leboncoin et eBay : aucune annonce trouvée via WebSearch.",
-    "Prix TopAchat : 189,99 € et 113,95 € incluent la remise de 5 % ETRENNES, qui s'arrête aujourd'hui, jeudi 31/12, à midi ; ensuite 199,99 € et 119,95 € (ce dernier jusqu'à ce soir). Remise lue sur les pages TopAchat, non essayée au panier.",
+    "Code ETRENNES expiré à midi (31/12) : prix TopAchat relus à 199,99 € vers 15 h (AOC Q27G4ZR). Les prix à 189,99 € / 113,95 € du matin ne sont plus valables ; le prix à 119,95 € du Q27G42XE et ceux des autres fiches non relues sont ceux du matin.",
     "Électro Dépôt : livraison à domicile ou retrait seul de l'AOC Q27G42ZE toujours non lisible ; vérifier au panier avec le code postal.",
     "Notes et mesures des tests de l'AOC Q27G4ZR : lues dans des extraits de recherche, pas dans les articles complets. Aucune vidéo YouTube trouvée sur ce modèle.",
     "Aucun test indépendant trouvé pour l'AOC Q27G42XE, le Fox Spirit, le Cooler Master, les Gigabyte G27Q26 et G27Q20T, le MSI 274QFDE X24. Vidéos YouTube du MSI 274QF X24 et de l'Acer : titres seuls (repris).",
@@ -1233,9 +1239,10 @@
     "Vinted illisible aujourd'hui (403) : aucune annonce de particulier vérifiée.",
     "Occasions LDLC écartées : AOC Q27G4ZR à 179,96 €, Gigabyte G27Q26 à 179,95 €, Acer VG272UW2 à 161,95 € et Fox Spirit PGQ27 à 170,96 € (moins de 15 % sous le meilleur neuf), MSI 274QF X24 à 197,95 € (plus cher que le neuf).",
     "OLED écarté car environ deux fois plus cher : le moins cher vu en stock est l'AOC Q27G4ZDR (26,5\", QD-OLED, 240 Hz) à 399,95 € chez Materiel.net. Le Gigabyte GO27Q24G (419,95 € LDLC, 419,99 € TopAchat) est en rupture.",
-    "Acer Nitro XF273UW2bmiiprx (240 Hz, 179,95 € au lieu de 249,95 €) repéré via Dealabs : en rupture chez TopAchat, LDLC et Materiel.net le 31/12."
+    "Acer Nitro XF273UW2bmiiprx (240 Hz, 179,95 € au lieu de 249,95 €) repéré via Dealabs : en rupture chez TopAchat, LDLC et Materiel.net le 31/12.",
+    "WebSearch du 31/12 : extraits non datés et contradictoires (AOC Q27G4ZR à 149,95 € chez LDLC, 164 € Cdiscount avec code COCORICO15 chez un vendeur tiers, 189,99 € Fnac) : non confirmés, la fiche LDLC lue en direct affiche 199,95 €. Offre à 149,95 € ignorée."
    ],
-   "verifie": "2026-12-31T05:46:24+00:00",
+   "verifie": "2026-12-31T14:35:00+00:00",
    "erreur": null
   },
   "clavier": {
@@ -1439,9 +1446,10 @@
     "Remboursement Logitech (jusqu'à 100 €) : dernier jour aujourd'hui 31/12. Selon bonne-promo.com (WebSearch du 30/12), il faut au moins 79,99 € sur une même facture : la G203 seule n'y donne pas droit. Conditions officielles non lues (PDF refusé par le réseau) : https://www.ldlc.com/operations/o23275/",
     "Vinted : prix et disponibilité relus le 31/12, mais dates de mise en ligne non lues (deux annonces au moins déjà vues le 28/12) : moins de 7 jours non garanti.",
     "Tests lus via les résumés de recherche ; aucune vidéo YouTube trouvée.",
-    "Soldes d'hiver du 6 janvier 2027 (2 janvier en Meurthe-et-Moselle, Meuse, Moselle et Vosges), dates vues via WebSearch : https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027"
+    "Soldes d'hiver du 6 janvier 2027 (2 janvier en Meurthe-et-Moselle, Meuse, Moselle et Vosges), dates vues via WebSearch : https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027",
+    "Relu vers 15 h le 31/12 : G203 blanche Alternate.fr 22,19 € InStock et G203 noire LDLC 36,95 € InStock, inchangées. WebSearch : aucun prix Cdiscount, Amazon.fr ou Boulanger pour la G203 ; boutique Logitech 39,99 € (lilas)."
    ],
-   "verifie": "2026-12-31T05:47:06+00:00",
+   "verifie": "2026-12-31T14:35:00+00:00",
    "erreur": null
   },
   "alim": {
@@ -1544,9 +1552,10 @@
     "Fiches Neobyte, Aquatuning, Amazon.de non lues : prix des bons plans seulement, port vers la France inconnu.",
     "Aucun test (YouTube compris) trouvé d'une RX 9070 XT avec un 14600K et une alim 750 W : les 485 W sont une addition des puissances annoncées, pas une mesure.",
     "Materiel.net et Alternate.fr ne sont pas des enseignes Illicado.",
-    "Les bons plans mydealz et Chollometro de plus de deux semaines portent l'avertissement du site « peut ne plus être disponible » : prix à revérifier avant tout achat."
+    "Les bons plans mydealz et Chollometro de plus de deux semaines portent l'avertissement du site « peut ne plus être disponible » : prix à revérifier avant tout achat.",
+    "Recherche WebSearch du 31/12 : ASUS (FAQ alim) et MSI confirment 650 W pour une RX 9070 avec un Core i5 (750 W avec un i7), donc la CX750 suffit pour la PRIME RX 9070 OC avec le 14600KF."
    ],
-   "verifie": "2026-12-31T05:45:35+00:00",
+   "verifie": "2026-12-31T14:33:50+00:00",
    "erreur": null,
    "etranger": [
     {
