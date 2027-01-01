@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:49:49Z",
+ "updated": "2027-01-01T11:19:05Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 11,
+     "nb": 12,
      "nb_stock": 3,
      "meilleur": {
       "nom": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, Carte graphique",
@@ -280,11 +280,11 @@
      "lu": true,
      "erreur": null,
      "nb": 21,
-     "nb_stock": 3,
+     "nb_stock": 2,
      "meilleur": {
-      "nom": "PNY GeForce RTX 5070 Ti OC, Carte graphique",
-      "prix": 1530.0,
-      "url": "https://www.alternate.fr/PNY/GeForce-RTX-5070-Ti-OC-Carte-graphique/html/product/100115968"
+      "nom": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC, Carte graphique",
+      "prix": 1581.0,
+      "url": "https://www.alternate.fr/MSI/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC-Carte-graphique/html/product/100111973"
      },
      "moins_cher_hors_stock": null
     },
@@ -374,8 +374,8 @@
      "site": "Grosbill",
      "lu": true,
      "erreur": null,
-     "nb": 21,
-     "nb_stock": 8,
+     "nb": 23,
+     "nb_stock": 10,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC 16Go",
       "prix": 2149.99,
@@ -506,9 +506,9 @@
      "nb": 30,
      "nb_stock": 23,
      "meilleur": {
-      "nom": "XFX Radeon RX 9070 XT Swift, Carte graphique",
-      "prix": 1196.0,
-      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-Swift-Carte-graphique/html/product/100117826"
+      "nom": "XFX Radeon RX 9070 XT OC Mercury RGB Magnetic Air, Carte graphique",
+      "prix": 1149.0,
+      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-OC-Mercury-RGB-Magnetic-Air-Carte-graphique/html/product/100117803"
      },
      "moins_cher_hors_stock": null
     },
