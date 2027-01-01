@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:55:26Z",
+ "updated": "2027-01-01T02:49:49Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 15,
+     "nb": 11,
      "nb_stock": 3,
      "meilleur": {
       "nom": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, Carte graphique",
@@ -34,11 +34,11 @@
      "lu": true,
      "erreur": null,
      "nb": 12,
-     "nb_stock": 1,
+     "nb_stock": 10,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5060 Ti AERO OC 16G",
-      "prix": 1099.95,
-      "url": "https://www.materiel.net/produit/202504090021.html"
+      "nom": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
+      "prix": 1049.95,
+      "url": "https://www.materiel.net/produit/202504010049.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -90,11 +90,11 @@
      "lu": true,
      "erreur": null,
      "nb": 14,
-     "nb_stock": 2,
+     "nb_stock": 7,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 AERO OC 12G",
-      "prix": 1189.95,
-      "url": "https://www.materiel.net/produit/202503030095.html"
+      "nom": "Gigabyte GeForce RTX 5070 EAGLE OC SFF 12G",
+      "prix": 1159.95,
+      "url": "https://www.materiel.net/produit/202503030096.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -306,11 +306,11 @@
      "lu": true,
      "erreur": null,
      "nb": 18,
-     "nb_stock": 1,
+     "nb_stock": 10,
      "meilleur": {
-      "nom": "Gigabyte AORUS GeForce RTX 5070 Ti INFINITY 16G",
-      "prix": 1879.95,
-      "url": "https://www.materiel.net/produit/202609300009.html"
+      "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G",
+      "prix": 1739.95,
+      "url": "https://www.materiel.net/produit/202502100015.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -335,7 +335,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 34,
+     "nb": 33,
      "nb_stock": 8,
      "meilleur": {
       "nom": "ZOTAC GeForce RTX 5080 SOLID CORE OC, Carte graphique",
@@ -362,7 +362,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 8,
+     "nb_stock": 17,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G",
       "prix": 2229.95,
@@ -417,12 +417,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 4,
-     "nb_stock": 2,
+     "nb": 6,
+     "nb_stock": 6,
      "meilleur": {
-      "nom": "Asus Prime Radeon RX 9060 XT 16G GDDR6 OC Edition",
-      "prix": 1111.45,
-      "url": "https://www.materiel.net/produit/202609070019.html"
+      "nom": "Gigabyte Radeon RX 9060 XT GAMING OC 16G",
+      "prix": 1099.95,
+      "url": "https://www.materiel.net/produit/202505060024.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -447,7 +447,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 4,
+     "nb": 3,
      "nb_stock": 2,
      "meilleur": {
       "nom": "ASUS PRIME Radeon RX 9070 OC, Carte graphique",
@@ -474,13 +474,13 @@
      "lu": true,
      "erreur": null,
      "nb": 4,
-     "nb_stock": 0,
-     "meilleur": null,
-     "moins_cher_hors_stock": {
+     "nb_stock": 4,
+     "meilleur": {
       "nom": "ASRock AMD Radeon RX 9070 Challenger 16GB",
       "prix": 1199.95,
       "url": "https://www.materiel.net/produit/202501090009.html"
-     }
+     },
+     "moins_cher_hors_stock": null
     },
     {
      "site": "Grosbill",
@@ -529,12 +529,12 @@
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
-     "nb": 11,
-     "nb_stock": 3,
+     "nb": 14,
+     "nb_stock": 14,
      "meilleur": {
-      "nom": "ASRock AMD Radeon RX 9070 XT Challenger 16GB",
-      "prix": 1599.95,
-      "url": "https://www.materiel.net/produit/202511190089.html"
+      "nom": "Gigabyte AORUS Radeon RX 9070 XT ELITE 16G",
+      "prix": 1449.95,
+      "url": "https://www.materiel.net/produit/202501200049.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -666,7 +666,7 @@
      "lu": true,
      "erreur": null,
      "nb": 16,
-     "nb_stock": 4,
+     "nb_stock": 14,
      "meilleur": {
       "nom": "Gigabyte AORUS GeForce RTX 5090 MASTER 32G",
       "prix": 8454.95,
