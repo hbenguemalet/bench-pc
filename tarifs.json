@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:19:05Z",
+ "updated": "2027-01-01T19:58:14Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -349,7 +349,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 17,
+     "nb_stock": 16,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G - 16 Go GDDR7 - HDMI/Tri DisplayPort - DLSS 4 - PCI ",
       "prix": 2229.95,
@@ -362,7 +362,7 @@
      "lu": true,
      "erreur": null,
      "nb": 23,
-     "nb_stock": 17,
+     "nb_stock": 16,
      "meilleur": {
       "nom": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G",
       "prix": 2229.95,
@@ -543,7 +543,7 @@
      "lu": true,
      "erreur": null,
      "nb": 11,
-     "nb_stock": 7,
+     "nb_stock": 6,
      "meilleur": {
       "nom": "Gigabyte Radeon RX 9070 XT GAMING OC 16G V1",
       "prix": 1289.9,
