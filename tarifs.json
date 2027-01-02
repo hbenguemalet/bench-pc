@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:15:48Z",
+ "updated": "2027-01-02T07:54:41Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -7,7 +7,7 @@
      "site": "Alternate",
      "lu": true,
      "erreur": null,
-     "nb": 12,
+     "nb": 11,
      "nb_stock": 3,
      "meilleur": {
       "nom": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, Carte graphique",
@@ -27,7 +27,8 @@
       "prix": 1044.95,
       "url": "https://www.ldlc.com/fiche/PB00761500.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -83,7 +84,8 @@
       "prix": 1159.95,
       "url": "https://www.ldlc.com/fiche/PB00671169.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -131,7 +133,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -171,7 +174,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -211,7 +215,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -251,7 +256,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -299,18 +305,19 @@
       "prix": 1739.95,
       "url": "https://www.ldlc.com/fiche/PB00666549.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
      "lu": true,
      "erreur": null,
      "nb": 18,
-     "nb_stock": 10,
+     "nb_stock": 11,
      "meilleur": {
-      "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G",
-      "prix": 1739.95,
-      "url": "https://www.materiel.net/produit/202502100015.html"
+      "nom": "Gigabyte GeForce RTX 5070 Ti EAGLE OC SFF 16G",
+      "prix": 1719.95,
+      "url": "https://www.materiel.net/produit/202502100016.html"
      },
      "moins_cher_hors_stock": null
     },
@@ -355,7 +362,8 @@
       "prix": 2229.95,
       "url": "https://www.ldlc.com/fiche/PB00753812.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -411,7 +419,8 @@
       "prix": 1069.95,
       "url": "https://www.ldlc.com/fiche/PB00686779.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -467,7 +476,8 @@
       "prix": 1199.95,
       "url": "https://www.ldlc.com/fiche/PB00671036.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -506,9 +516,9 @@
      "nb": 30,
      "nb_stock": 23,
      "meilleur": {
-      "nom": "XFX Radeon RX 9070 XT OC Mercury RGB Magnetic Air, Carte graphique",
-      "prix": 1149.0,
-      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-OC-Mercury-RGB-Magnetic-Air-Carte-graphique/html/product/100117803"
+      "nom": "XFX Radeon RX 9070 XT Swift, Carte graphique",
+      "prix": 1196.0,
+      "url": "https://www.alternate.fr/XFX/Radeon-RX-9070-XT-Swift-Carte-graphique/html/product/100117826"
      },
      "moins_cher_hors_stock": null
     },
@@ -523,7 +533,8 @@
       "prix": 1449.95,
       "url": "https://www.ldlc.com/fiche/PB00671204.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -571,7 +582,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -611,7 +623,8 @@
      "nb": 0,
      "nb_stock": 0,
      "meilleur": null,
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
@@ -659,7 +672,8 @@
       "prix": 8454.95,
       "url": "https://www.ldlc.com/fiche/PB00764942.html"
      },
-     "moins_cher_hors_stock": null
+     "moins_cher_hors_stock": null,
+     "ancien": true
     },
     {
      "site": "Materiel.net",
