@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:58:14Z",
+ "updated": "2027-01-02T01:15:48Z",
  "cartes": {
   "RTX 5060 Ti 16 Go": {
    "offres": [
@@ -682,9 +682,9 @@
      "nb_stock": 0,
      "meilleur": null,
      "moins_cher_hors_stock": {
-      "nom": "Gigabyte AORUS GeForce RTX 5090 XTREME WATERFORCE WB 32G",
+      "nom": "Gigabyte AORUS GeForce RTX 5090 XTREME WATERFORCE 32G",
       "prix": 7999.0,
-      "url": "https://www.grosbill.com/gigabyte-aorus-geforce-rtx-5090-xtreme-waterforce-wb-32g-151327"
+      "url": "https://www.grosbill.com/gigabyte-aorus-geforce-rtx-5090-xtreme-waterforce-32g-151330"
      }
     }
    ]
